@@ -1,0 +1,598 @@
+{
+  "codex": "Tyranids (Epic UK)",
+  "version_date": "280425",
+  "versions": {
+    "wip": {
+      "label": "Tyranid WiP (280425)",
+      "global_rules": [
+        "A maximum of a third of the points available to the army may be spent on Tyranid Rare Formations.",
+        "Up to one Support Formation may be taken for each Core Formation taken.",
+        "Swarms can come in two sizes, normal and big. The number of core units refers to the number of units in a normal formation. If the points are paid for a big formation then the number of units is doubled.",
+        "A Tyranid formation may include any of the extra units listed under upgrades. You may include any number of extra units in a formation unless it is specifically noted otherwise. If there is a limitation then the limit is doubled for a big formation."
+      ],
+      "army_limits": {
+        "max_upgrades_per_formation": 99,
+        "max_support_per_core": 1,
+        "max_special_points_fraction": 0.3333333333333333
+      },
+      "categories": {
+        "tyranid_core_formations": {
+          "name": "Tyranid Core Formations",
+          "formations": [
+            {
+              "id": "assault_swarm",
+              "name": "Assault Swarm",
+              "options": [
+                {
+                  "description": "Normal: Two Tyranid Warrior units and eight Termagant units",
+                  "points_cost": 225,
+                  "base_units": [
+                    {
+                      "unit": "Tyranid Warriors",
+                      "count": 2
+                    },
+                    {
+                      "unit": "Termagants",
+                      "count": 8
+                    }
+                  ]
+                },
+                {
+                  "description": "Big: Four Tyranid Warrior units and sixteen Termagant units",
+                  "points_cost": 400,
+                  "base_units": [
+                    {
+                      "unit": "Tyranid Warriors",
+                      "count": 4
+                    },
+                    {
+                      "unit": "Termagants",
+                      "count": 16
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "replace_termagants_with_hormagaunts",
+                "add_termagants",
+                "add_gargoyles_up_to_5",
+                "add_biovores_up_to_3",
+                "add_hive_tyrant",
+                "add_carnifex_up_to_3",
+                "add_hierodule_1",
+                "add_raveners_zoanthropes_up_to_3",
+                "add_exocrines_malefactors_haruspexes_up_to_3"
+              ]
+            },
+            {
+              "id": "brute_swarm",
+              "name": "Brute Swarm",
+              "options": [
+                {
+                  "description": "Normal: One Hive Tyrant and three units chosen from Exocrines, Haruspexes, Malefactors",
+                  "points_cost": 175,
+                  "base_units": [
+                    {
+                      "unit": "Hive Tyrant",
+                      "count": 1
+                    },
+                    {
+                      "unit_pool": [
+                        "Exocrine",
+                        "Haruspex",
+                        "Malefactor"
+                      ],
+                      "count": 3,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Big: Two Hive Tyrants and six units chosen from Exocrines, Haruspexes, Malefactors",
+                  "points_cost": 300,
+                  "base_units": [
+                    {
+                      "unit": "Hive Tyrant",
+                      "count": 2
+                    },
+                    {
+                      "unit_pool": [
+                        "Exocrine",
+                        "Haruspex",
+                        "Malefactor"
+                      ],
+                      "count": 6,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "add_termagants",
+                "add_biovores_up_to_3",
+                "add_dactylis_up_to_4",
+                "add_hierodules_up_to_2",
+                "add_any_exocrines_haruspexes_malefactors_zoanthropes_raveners",
+                "replace_heavy_with_carnifex_up_to_6"
+              ]
+            },
+            {
+              "id": "dominatrix",
+              "name": "0-2 Dominatrix",
+              "limit": {
+                "min": 0,
+                "max": 2
+              },
+              "points_cost": 500,
+              "base_units": [
+                {
+                  "unit": "Dominatrix",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": [
+                "add_termagants",
+                "add_hierodules_up_to_4",
+                "add_dactylis_up_to_6",
+                "add_carnifex_up_to_6",
+                "add_heavy_or_infantry_up_to_3"
+              ]
+            },
+            {
+              "id": "hybrid_swarm",
+              "name": "Hybrid Swarm",
+              "options": [
+                {
+                  "description": "Normal: One Tyranid Warrior, three Termagants and two units chosen from Exocrines, Haruspexes, Malefactors",
+                  "points_cost": 175,
+                  "base_units": [
+                    {
+                      "unit": "Tyranid Warriors",
+                      "count": 1
+                    },
+                    {
+                      "unit": "Termagants",
+                      "count": 3
+                    },
+                    {
+                      "unit_pool": [
+                        "Exocrine",
+                        "Haruspex",
+                        "Malefactor"
+                      ],
+                      "count": 2,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Big: Two Tyranid Warriors, six Termagants and four units chosen from Exocrines, Haruspexes, Malefactors",
+                  "points_cost": 300,
+                  "base_units": [
+                    {
+                      "unit": "Tyranid Warriors",
+                      "count": 2
+                    },
+                    {
+                      "unit": "Termagants",
+                      "count": 6
+                    },
+                    {
+                      "unit_pool": [
+                        "Exocrine",
+                        "Haruspex",
+                        "Malefactor"
+                      ],
+                      "count": 4,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "add_termagants",
+                "add_biovores_up_to_3",
+                "add_any_exocrines_haruspexes_malefactors_zoanthropes_raveners",
+                "replace_heavy_with_carnifex_up_to_6",
+                "add_gargoyles_up_to_2"
+              ]
+            }
+          ]
+        },
+        "tyranid_support_formations": {
+          "name": "Tyranid Support Formations",
+          "notes": "Up to one for each Core formation taken.",
+          "formations": [
+            {
+              "id": "lictor_swarm",
+              "name": "Lictor Swarm",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Lictors",
+                  "count": 5
+                }
+              ],
+              "allowed_upgrades": [
+                "add_lictors_up_to_3"
+              ]
+            },
+            {
+              "id": "genestealers",
+              "name": "Genestealers",
+              "points_cost": 150,
+              "base_units": [
+                {
+                  "unit": "Genestealers",
+                  "count": 6
+                }
+              ],
+              "allowed_upgrades": [
+                "add_genestealers_up_to_3"
+              ]
+            },
+            {
+              "id": "nest_swarm",
+              "name": "Nest Swarm",
+              "points_cost": 175,
+              "base_units": [
+                {
+                  "unit": "Hive Nest",
+                  "count": 1
+                },
+                {
+                  "unit_pool": [
+                    "Termagants",
+                    "Hormagaunt"
+                  ],
+                  "count": 4,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "allowed_upgrades": [
+                "add_termagants",
+                "add_biovores_up_to_4",
+                "add_exocrines_up_to_4",
+                "add_dactylis_up_to_4",
+                "add_any_zoanthropes_raveners"
+              ]
+            }
+          ]
+        },
+        "tyranid_rare_formations": {
+          "name": "Tyranid Rare Formations",
+          "notes": "A maximum of a third of the points available to the army may be spent on Tyranid Rare Formations.",
+          "formations": [
+            {
+              "id": "spore_mine_swarm",
+              "name": "Spore Mine Swarm",
+              "points_cost": 150,
+              "base_units": [
+                {
+                  "unit": "Spore Mine Cluster",
+                  "count": 6
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "harassment_swarm",
+              "name": "Harassment Swarm",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Harridan",
+                  "count": 1
+                },
+                {
+                  "unit": "Gargoyles",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": [
+                "add_four_gargoyles"
+              ]
+            },
+            {
+              "id": "hierophant",
+              "name": "Hierophant",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Hierophant",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "hydraphant",
+              "name": "Hydraphant",
+              "points_cost": 450,
+              "base_units": [
+                {
+                  "unit": "Hydraphant",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "subterranean_swarm",
+              "name": "Subterranean Swarm",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Trygon",
+                  "count": 1
+                },
+                {
+                  "unit": "Raveners",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": [
+                "add_raveners_up_to_4"
+              ]
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "replace_termagants_with_hormagaunts": {
+          "name": "Hormagaunts Swap",
+          "unit": "Hormagaunt",
+          "replaces_unit": "Termagants",
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 0,
+          "total_points": null,
+          "description": "Replace up to six Termagants with Hormagaunts (doubled for big)"
+        },
+        "add_termagants": {
+          "name": "Termagants",
+          "unit": "Termagants",
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 15,
+          "total_points": null,
+          "description": "Add any number of Termagants"
+        },
+        "add_gargoyles_up_to_5": {
+          "name": "Gargoyles (up to 5)",
+          "unit": "Gargoyles",
+          "min_count": 1,
+          "max_count": 5,
+          "points_per_unit": 20,
+          "total_points": null,
+          "description": "Add up to five Gargoyles (doubled for big)"
+        },
+        "add_gargoyles_up_to_2": {
+          "name": "Gargoyles (up to 2)",
+          "unit": "Gargoyles",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 20,
+          "total_points": null,
+          "description": "Add up to two Gargoyles (doubled for big)"
+        },
+        "add_four_gargoyles": {
+          "name": "Four Gargoyles",
+          "unit": "Gargoyles",
+          "min_count": 4,
+          "max_count": 4,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Add four Gargoyles"
+        },
+        "add_biovores_up_to_3": {
+          "name": "Biovores (up to 3)",
+          "unit": "Biovore",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Add up to three Biovores (doubled for big)"
+        },
+        "add_biovores_up_to_4": {
+          "name": "Biovores (up to 4)",
+          "unit": "Biovore",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Add up to four Biovores"
+        },
+        "add_hive_tyrant": {
+          "name": "Hive Tyrant",
+          "unit": "Hive Tyrant",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add one Hive Tyrant (doubled for big)"
+        },
+        "add_carnifex_up_to_3": {
+          "name": "Carnifex (up to 3)",
+          "unit": "Carnifex",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 40,
+          "total_points": null,
+          "description": "Add up to three Carnifex (doubled for big)"
+        },
+        "add_carnifex_up_to_6": {
+          "name": "Carnifex (up to 6)",
+          "unit": "Carnifex",
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 40,
+          "total_points": null,
+          "description": "Add up to six Carnifex"
+        },
+        "add_hierodule_1": {
+          "name": "Hierodule (1)",
+          "unit": "Hierodule",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 125,
+          "total_points": null,
+          "description": "Add one Hierodule (doubled for big)"
+        },
+        "add_hierodules_up_to_2": {
+          "name": "Hierodules (up to 2)",
+          "unit": "Hierodule",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 125,
+          "total_points": null,
+          "description": "Add up to two Hierodules (doubled for big)"
+        },
+        "add_hierodules_up_to_4": {
+          "name": "Hierodules (up to 4)",
+          "unit": "Hierodule",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 125,
+          "total_points": null,
+          "description": "Add up to four Hierodules"
+        },
+        "add_raveners_zoanthropes_up_to_3": {
+          "name": "Raveners / Zoanthropes (up to 3)",
+          "unit": [
+            "Raveners",
+            "Zoanthrope"
+          ],
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add up to three from the following: Raveners, Zoanthropes (doubled for big)"
+        },
+        "add_exocrines_malefactors_haruspexes_up_to_3": {
+          "name": "Exocrines / Malefactors / Haruspexes (up to 3)",
+          "unit": [
+            "Exocrine",
+            "Malefactor",
+            "Haruspex"
+          ],
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add up to three from the following: Exocrines, Malefactors, Haruspexes (doubled for big)"
+        },
+        "add_dactylis_up_to_4": {
+          "name": "Dactylis (up to 4)",
+          "unit": "Dactylis",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to four Dactylis (doubled for big)"
+        },
+        "add_dactylis_up_to_6": {
+          "name": "Dactylis (up to 6)",
+          "unit": "Dactylis",
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to six Dactylis"
+        },
+        "add_any_exocrines_haruspexes_malefactors_zoanthropes_raveners": {
+          "name": "Exocrines / Haruspexes / Malefactors / Zoanthropes / Raveners (any)",
+          "unit": [
+            "Exocrine",
+            "Haruspex",
+            "Malefactor",
+            "Zoanthrope",
+            "Raveners"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add any number from the following: Exocrines, Haruspexes, Malefactors, Zoanthropes, Raveners"
+        },
+        "replace_heavy_with_carnifex_up_to_6": {
+          "name": "Carnifex Replacement (up to 6)",
+          "unit": "Carnifex",
+          "replaces_unit": [
+            "Exocrine",
+            "Haruspex",
+            "Malefactor"
+          ],
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 5,
+          "total_points": null,
+          "description": "Replace up to six from the following with Carnifex: Exocrines, Haruspexes, Malefactors (doubled for big)"
+        },
+        "add_heavy_or_infantry_up_to_3": {
+          "name": "Exocrines / Haruspexes / Malefactors / Raveners / Zoanthropes (up to 3)",
+          "unit": [
+            "Exocrine",
+            "Haruspex",
+            "Malefactor",
+            "Raveners",
+            "Zoanthrope"
+          ],
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add up to three from the following: Exocrines, Haruspexes, Malefactors, Raveners, Zoanthropes"
+        },
+        "add_lictors_up_to_3": {
+          "name": "Lictors (up to 3)",
+          "unit": "Lictors",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add up to three Lictors"
+        },
+        "add_genestealers_up_to_3": {
+          "name": "Genestealers (up to 3)",
+          "unit": "Genestealers",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Add up to three Genestealers"
+        },
+        "add_exocrines_up_to_4": {
+          "name": "Exocrines (up to 4)",
+          "unit": "Exocrine",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add up to four Exocrines"
+        },
+        "add_any_zoanthropes_raveners": {
+          "name": "Zoanthropes / Raveners (any)",
+          "unit": [
+            "Zoanthrope",
+            "Raveners"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add any number from the following: Zoanthropes, Raveners"
+        },
+        "add_raveners_up_to_4": {
+          "name": "Raveners (up to 4)",
+          "unit": "Raveners",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add up to four Raveners"
+        }
+      }
+    }
+  }
+}

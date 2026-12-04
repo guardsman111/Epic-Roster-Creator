@@ -1,0 +1,650 @@
+{
+  "codex": "Tyranids (Epic UK)",
+  "version_date": "280425",
+  "versions": {
+    "wip": {
+      "label": "Tyranid WiP (280425)",
+      "strategy_rating": 1,
+      "initiative": "2+",
+      "units": [
+        {
+          "id": "hive_tyrant",
+          "name": "Hive Tyrant",
+          "type": "AV",
+          "speed": "20cm (30cm)",
+          "armour": "4+ (5+)",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Venom Cannon",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Scything Talons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Commander",
+            "Fearless",
+            "Synapse",
+            "Reinforced Armour",
+            "Leader",
+            "May have wings - 30cm speed, Jump Pack, armour 5+"
+          ],
+          "raw_notes": "Commander, Fearless, Synapse, Reinforced Armour, Leader May have wings - 30cm speed, Jump Pack, armour 5+"
+        },
+        {
+          "id": "tyranid_warriors",
+          "name": "Tyranid Warriors",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Venom Cannon",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Death Spitters",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Rending Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +1A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Synapse",
+            "Leader"
+          ],
+          "raw_notes": "Fearless, Synapse, Leader"
+        },
+        {
+          "id": "termagants",
+          "name": "Termagants",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Fleshborers",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "hormagaunt",
+          "name": "Hormagaunt",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": null,
+          "cc": "5+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Talons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +1A"
+            }
+          ],
+          "notes": [
+            "Infiltrators"
+          ],
+          "raw_notes": "Infiltrators"
+        },
+        {
+          "id": "gargoyles",
+          "name": "Gargoyles",
+          "type": "Inf",
+          "speed": "30cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Fleshborers",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Swarm strike",
+              "range": "15cm",
+              "firepower": "AA6+"
+            }
+          ],
+          "notes": [
+            "Jump Packs"
+          ],
+          "raw_notes": "Jump Packs"
+        },
+        {
+          "id": "genestealers",
+          "name": "Genestealers",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "4+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Rending Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +1A"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "First Strike",
+            "Scout",
+            "Synapse"
+          ],
+          "raw_notes": "Infiltrators, First Strike, Scout, Synapse"
+        },
+        {
+          "id": "lictors",
+          "name": "Lictors",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Scything Talons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "First Strike",
+            "Scout",
+            "Teleport",
+            "Commander"
+          ],
+          "raw_notes": "Infiltrators, First Strike, Scout, Teleport, Commander"
+        },
+        {
+          "id": "raveners",
+          "name": "Raveners",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "3+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Death Spitters",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Scything Talons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "Teleport"
+          ],
+          "raw_notes": "Infiltrators, Teleport"
+        },
+        {
+          "id": "biovore",
+          "name": "Biovore",
+          "type": "LV",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "5+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Spore Mines",
+              "range": "30cm",
+              "firepower": "1BP, Disrupt, Indirect"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "spore_mine_cluster",
+          "name": "Spore Mine Cluster",
+          "type": "LV",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Explosive Spores",
+              "range": "15cm",
+              "firepower": "AP5+/AT5+/AA5+"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Scout"
+          ],
+          "raw_notes": "Skimmer, Scout"
+        },
+        {
+          "id": "carnifex",
+          "name": "Carnifex",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Spore Cysts",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Scything Talons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour"
+        },
+        {
+          "id": "zoanthrope",
+          "name": "Zoanthrope",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Warp Blast",
+              "range": "30cm",
+              "firepower": "MW5+/AA6+, MW",
+              "choice_group": "and"
+            },
+            {
+              "name": "Warp Blast",
+              "range": "(15cm)",
+              "firepower": "Small Arms, MW",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Leader",
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Skimmer, Leader, Reinforced Armour"
+        },
+        {
+          "id": "dactylis",
+          "name": "Dactylis",
+          "type": "AV",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Heavy Spore Mines",
+              "range": "45cm",
+              "firepower": "1BP, Disrupt, Indirect"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Reinforced Armour"
+        },
+        {
+          "id": "exocrine",
+          "name": "Exocrine",
+          "type": "AV",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Heavy Venom Cannon",
+              "range": "30cm",
+              "firepower": "4 x AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Reinforced Armour"
+        },
+        {
+          "id": "haruspex",
+          "name": "Haruspex",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "2 x Scything Talons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Reinforced Armour"
+        },
+        {
+          "id": "malefactor",
+          "name": "Malefactor",
+          "type": "AV",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Spine Arms",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +2A"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Transport (2) Warriors, Termagant, Hormagaunt"
+          ],
+          "raw_notes": "Reinforced Armour, Transport (2) Warriors, Termagant, Hormagaunt"
+        },
+        {
+          "id": "trygon",
+          "name": "Trygon",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Bio-electric field",
+              "range": "15cm",
+              "firepower": "2 x AP3+/AT6+, Forward"
+            },
+            {
+              "name": "Scything Talons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Infiltrator",
+            "Reinforced Armour",
+            "Teleport",
+            "Synapse",
+            "Dam Cap: 2",
+            "Crit: Killed"
+          ],
+          "raw_notes": "Fearless, Infiltrator, Reinforced Armour, Teleport, Synapse Dam Cap: 2, Crit: Killed"
+        },
+        {
+          "id": "hierodule",
+          "name": "Hierodule",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Bio-cannon",
+              "range": "45cm",
+              "firepower": "2 x AP3+/AT4+, Forward"
+            },
+            {
+              "name": "Crushing Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Dam Cap: 3",
+            "Crit: Killed"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour Dam Cap: 3, Crit: Killed"
+        },
+        {
+          "id": "harridan",
+          "name": "Harridan",
+          "type": "WE",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Bio-cannon",
+              "range": "45cm",
+              "firepower": "2 x AP3+/AT4+, FF"
+            },
+            {
+              "name": "Crushing Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Leader",
+            "Synapse",
+            "Skimmer",
+            "Transport (Up to six Gargoyles)",
+            "Dam Cap: 3",
+            "Crit: Killed"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Leader, Synapse, Skimmer Transport (Up to six Gargoyles) Dam Cap: 3, Crit: Killed"
+        },
+        {
+          "id": "hive_nest",
+          "name": "Hive Nest",
+          "type": "WE",
+          "speed": "0cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Ripper Swarms",
+              "range": "(15cm)",
+              "firepower": "Small Arms",
+              "choice_group": "and"
+            },
+            {
+              "name": "Ripper Swarms",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +1A",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Leader",
+            "Synapse",
+            "Thick Rear Armour",
+            "Dam Cap: 3",
+            "Crit: Killed"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Leader, Synapse, Thick Rear Armour Dam Cap: 3, Crit: Killed"
+        },
+        {
+          "id": "hierophant",
+          "name": "Hierophant",
+          "type": "WE",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "2 x Bio-cannon",
+              "range": "45cm",
+              "firepower": "2 x AP3+/AT4+, Forward"
+            },
+            {
+              "name": "Massive Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +3A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Invulnerable Save",
+            "Synapse",
+            "Dam Cap: 4",
+            "Crit: 1: MW6+ base, 2-5 +1 Dam, 6: D3 Damage",
+            "May step over units and impassable terrain that is lower than its knees and up to 2cm wide"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Invulnerable Save, Synapse Dam Cap: 4, Crit: 1: MW6+ base, 2-5 +1 Dam, 6: D3 Damage (May step over units and impassable terrain that is lower than its knees and up to 2cm wide)"
+        },
+        {
+          "id": "hydraphant",
+          "name": "Hydraphant",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "2 x Bio-cannon",
+              "range": "45cm",
+              "firepower": "2 x AP3+/AT4+, Forward"
+            },
+            {
+              "name": "Bio-Acid",
+              "range": "15cm",
+              "firepower": "3BP, IC, Forward"
+            },
+            {
+              "name": "Massive Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +3A"
+            },
+            {
+              "name": "Ripper Tentacles",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +2A, TK (D3)"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Invulnerable Save",
+            "Synapse",
+            "Dam Cap: 6",
+            "Crit: 1: MW6+ base, 2-5 +1 Dam, 6: D3 Damage",
+            "May step over units and impassable terrain that is lower than its knees and up to 2cm wide"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Invulnerable Save, Synapse Dam Cap: 6, Crit: 1: MW6+ base, 2-5 +1 Dam, 6: D3 Damage (May step over units and impassable terrain that is lower than its knees and up to 2cm wide)"
+        },
+        {
+          "id": "dominatrix",
+          "name": "Dominatrix",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Bio-cannon",
+              "range": "45cm",
+              "firepower": "2 x AP3+/AT4+, FF"
+            },
+            {
+              "name": "Bio-Acid",
+              "range": "15cm",
+              "firepower": "3BP, IC, Forward"
+            },
+            {
+              "name": "Energy Pulse",
+              "range": "30cm",
+              "firepower": "AP4+/AT4+/AA5+",
+              "choice_group": "and"
+            },
+            {
+              "name": "Energy Pulse",
+              "range": "(15cm)",
+              "firepower": "Small Arms, MW, +1A",
+              "choice_group": "and"
+            },
+            {
+              "name": "Massive Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +3A"
+            }
+          ],
+          "notes": [
+            "Commander",
+            "Fearless",
+            "Leader",
+            "Reinforced Armour",
+            "Invulnerable Save",
+            "Synapse",
+            "Dam Cap: 6",
+            "Crit: 1: MW6+ base, 2-5 +1 Dam, 6: D3 Damage",
+            "May re-roll a single failed Initiative test (of any type) once per turn",
+            "May step over units and impassable terrain that is lower than its knees and up to 2cm wide"
+          ],
+          "raw_notes": "Commander, Fearless, Leader, Reinforced Armour, Invulnerable Save, Synapse Dam Cap: 6, Crit: 1: MW6+ base, 2-5 +1 Dam, 6: D3 Damage (May re-roll a single failed Initiative test (of any type) once per turn. May step over units and impassable terrain that is lower its knees and up to 2cm wide)"
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "synapse",
+          "name": "Synapse",
+          "text": "Synapse units are more directly influenced by the Tyranid Hive Mind. A formation that has any Synapse units in it can capture objectives. If a formation has lost all its Synapse units or did not start with any then it may only contest objectives. Formations that include at least one Synapse unit don't receive blast markers for Gargoyle, Hormagaunt or Termagant units that are killed, and don't count Gargoyle, Hormagaunt or Termagant units that are lost in an assault when working out who has won the combat."
+        },
+        {
+          "id": "the_hunger",
+          "name": "The Hunger",
+          "text": "All Tyranid formations receive a +1 modifier to the dice roll when attempting to make an engage action or when rolling to rally in the end phase."
+        },
+        {
+          "id": "fast_and_slithering",
+          "name": "Fast and Slithering",
+          "text": "Tyranid creatures can cover terrain very easily. Tyranid war engines, armoured vehicles and light vehicles use a different set of terrain rules. Tyranid war engines, armoured vehicles, and light vehicles treat buildings as difficult terrain instead of impassable, and must take terrain tests if attempting to move through these. Tyranid war engines, armoured vehicles, and light vehicles treat all other dangerous terrain as no effect. Tyranid units are affected by minefields and must test when crossing these."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1101 @@
+{
+  "codex": "Biel-Tan Craftworld Eldar (Epic UK)",
+  "version_date": "131125",
+  "versions": {
+    "og": {
+      "label": "Biel-Tan (131125)",
+      "strategy_rating": 4,
+      "initiative": "2+",
+      "units": [
+        {
+          "id": "eldar_autarch",
+          "name": "Eldar Autarch",
+          "type": "CH",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Autarch Ranged Weapon",
+              "range": "(15cm)",
+              "firepower": "Small Arms, EA (+1)"
+            },
+            {
+              "name": "Eldar Power Weapon",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, MW, EA (+1)"
+            }
+          ],
+          "notes": [
+            "Inspiring",
+            "Invulnerable Save",
+            "Supreme Commander"
+          ],
+          "raw_notes": "Inspiring, Invulnerable Save, Supreme Commander"
+        },
+        {
+          "id": "eldar_exarch",
+          "name": "Eldar Exarch",
+          "type": "CH",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Diresword",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, MW, EA (+1)",
+              "choice_group": "or"
+            },
+            {
+              "name": "Exarch Ranged Weapon",
+              "range": "(15cm)",
+              "firepower": "Small Arms, EA (+1)",
+              "choice_group": "or"
+            },
+            {
+              "name": "Exarch Close Combat Weapon",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, EA (+1)",
+              "choice_group": "or"
+            },
+            {
+              "name": "Executioner",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, EA (+1), First Str",
+              "choice_group": "or"
+            },
+            {
+              "name": "Firepike",
+              "range": "(15cm)",
+              "firepower": "Small Arms, MW, EA (+1)",
+              "choice_group": "or"
+            },
+            {
+              "name": "Starlance",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, EA (+1), Lance",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Inspiring",
+            "Dire Avengers have a Diresword; Striking Scorpions have an Exarch Close Combat Weapon. Swooping Hawk, Warp Spider & Dark Reapers have Exarch Ranged Weapons. Fire Dragons have a Firepike, Howling Banshees have an Executioner and Shining Spears have a Starlance."
+          ],
+          "raw_notes": "Inspiring Dire Avengers have a Diresword; Striking Scorpions have an Exarch Close Combat Weapon. Swooping Hawk, Warp Spider & Dark Reapers have Exarch Ranged Weapons. Fire Dragons have a Firepike, Howling Banshees have an Executioner and Shining Spears have a Starlance."
+        },
+        {
+          "id": "eldar_farseer",
+          "name": "Eldar Farseer",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Witch Blades",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, MW, EA (+1)"
+            },
+            {
+              "name": "Shuriken Pistols",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Commander",
+            "Invulnerable Save",
+            "Farsight",
+            "Farseer units can summon the Avatar"
+          ],
+          "raw_notes": "Commander, Invulnerable Save, Farsight Farseer units can summon the Avatar"
+        },
+        {
+          "id": "eldar_guardians",
+          "name": "Eldar Guardians",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Shuriken Catapults",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_heavy_weapon_platforms",
+          "name": "Eldar Heavy Weapon Platforms",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Scatter Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_support_weapon_platforms",
+          "name": "Eldar Support Weapon Platforms",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Distort Cannon",
+              "range": "30cm",
+              "firepower": "MW5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_rangers",
+          "name": "Eldar Rangers",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Shuriken Pistols",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Long Rifles",
+              "range": "30cm",
+              "firepower": "AP5+, Sniper"
+            }
+          ],
+          "notes": [
+            "Scouts"
+          ],
+          "raw_notes": "Scouts"
+        },
+        {
+          "id": "eldar_jetbikes",
+          "name": "Eldar Jetbikes",
+          "type": "Inf",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Twin Shuriken Catapults",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Mounted",
+            "Skimmer"
+          ],
+          "raw_notes": "Mounted, Skimmer"
+        },
+        {
+          "id": "eldar_dire_avenger_aspect_warriors",
+          "name": "Eldar Dire Avenger Aspect Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "4+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Avenger Shuriken Catapults",
+              "range": "(15cm)",
+              "firepower": "Small Arms, EA (+1)"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_fire_dragon_aspect_warriors",
+          "name": "Eldar Fire Dragon Aspect Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "4+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Fusion Guns",
+              "range": "(15cm)",
+              "firepower": "Small Arms, MW",
+              "choice_group": "and"
+            },
+            {
+              "name": "Fusion Guns",
+              "range": "15cm",
+              "firepower": "MW5+",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_dark_reaper_aspect_warriors",
+          "name": "Eldar Dark Reaper Aspect Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "3+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "2 x Reaper Missile Launchers",
+              "range": "45cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_striking_scorpion_aspect_warriors",
+          "name": "Eldar Striking Scorpion Aspect Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "5+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Mandiblasters",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, EA (+1)"
+            },
+            {
+              "name": "Shuriken Pistols",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_howling_banshee_aspect_warriors",
+          "name": "Eldar Howling Banshee Aspect Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "2+",
+          "ff": "5+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Shuriken Pistols",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Banshee Mask",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, First Str"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_shining_spear_aspect_warriors",
+          "name": "Eldar Shining Spear Aspect Warriors",
+          "type": "Inf",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "5+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Twin Shuriken Catapults",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Power Lances",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, Lance"
+            }
+          ],
+          "notes": [
+            "Mounted",
+            "Skimmer"
+          ],
+          "raw_notes": "Mounted, Skimmer"
+        },
+        {
+          "id": "eldar_swooping_hawk_aspect_warriors",
+          "name": "Eldar Swooping Hawk Aspect Warriors",
+          "type": "Inf",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "4+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Lasblasters",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Jump Packs",
+            "Scouts",
+            "Teleports"
+          ],
+          "raw_notes": "Jump Packs, Scouts, Teleports"
+        },
+        {
+          "id": "eldar_warp_spider_aspect_warriors",
+          "name": "Eldar Warp Spider Aspect Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "5+",
+          "ff": "4+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Deathspinners",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "First Strike",
+            "Infiltrators",
+            "Jump Packs"
+          ],
+          "raw_notes": "First Strike, Infiltrators, Jump Packs"
+        },
+        {
+          "id": "eldar_wraithguard",
+          "name": "Eldar Wraithguard",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Wraith Cannons",
+              "range": "15cm",
+              "firepower": "2 x MW5+",
+              "choice_group": "and"
+            },
+            {
+              "name": "Wraith Cannons",
+              "range": "(15cm)",
+              "firepower": "Small Arms, MW, EA (+1)",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour"
+        },
+        {
+          "id": "eldar_war_walker",
+          "name": "Eldar War Walker",
+          "type": "LV",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Scatter Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+"
+            },
+            {
+              "name": "Bright Lance",
+              "range": "30cm",
+              "firepower": "AT5+, Lance"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Scout",
+            "Walker"
+          ],
+          "raw_notes": "Reinforced Armour, Scout, Walker"
+        },
+        {
+          "id": "eldar_vyper",
+          "name": "Eldar Vyper",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Scatter Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+"
+            },
+            {
+              "name": "Twin Shuriken Catapults",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "eldar_wraithlord",
+          "name": "Eldar Wraithlord",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Bright Lance",
+              "range": "30cm",
+              "firepower": "AT5+, Lance"
+            },
+            {
+              "name": "Eldar Power Fist",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, MW, EA (+1)"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker"
+        },
+        {
+          "id": "eldar_falcon",
+          "name": "Eldar Falcon",
+          "type": "AV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Pulse Laser",
+              "range": "45cm",
+              "firepower": "2 x AT4+"
+            },
+            {
+              "name": "Scatter Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Transport (One: Farseer, Guardian, Howling Banshee, Striking Scorpion, Fire Dragon, Dire Avenger, Dark Reaper, Swooping Hawk units)."
+          ],
+          "raw_notes": "Skimmer, Transport (One: Farseer, Guardian, Howling Banshee, Striking Scorpion, Fire Dragon, Dire Avenger, Dark Reaper, Swooping Hawk units)."
+        },
+        {
+          "id": "eldar_wave_serpent",
+          "name": "Eldar Wave Serpent",
+          "type": "AV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Twin Shuriken Cannon",
+              "range": "30cm",
+              "firepower": "AP4+"
+            },
+            {
+              "name": "Twin Shuriken Catapults",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Reinforced Armour",
+            "Transport (Up to two: Farseer, Guardian, Heavy Weapons, Howling Banshee, Striking Scorpion, Fire Dragon, Dire Avenger, Dark Reaper, Swooping Hawk units)."
+          ],
+          "raw_notes": "Skimmer, Reinforced Armour, Transport (Up to two: Farseer, Guardian, Heavy Weapons, Howling Banshee, Striking Scorpion, Fire Dragon, Dire Avenger, Dark Reaper, Swooping Hawk units)."
+        },
+        {
+          "id": "eldar_firestorm",
+          "name": "Eldar Firestorm",
+          "type": "AV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Firestorm Battery",
+              "range": "45cm",
+              "firepower": "2 x AP5+/AT5+/AA4+"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "eldar_fire_prism",
+          "name": "Eldar Fire Prism",
+          "type": "AV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Prism Cannon",
+              "range": "75cm",
+              "firepower": "AP4+/AT4+/AA5+, Lance"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "eldar_night_spinner",
+          "name": "Eldar Night Spinner",
+          "type": "AV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Night Spinner",
+              "range": "45cm",
+              "firepower": "1BP, Disrupt, Indirect Fire"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "eldar_scorpion",
+          "name": "Eldar Scorpion",
+          "type": "WE",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Pulsars",
+              "range": "75cm",
+              "firepower": "2 x MW2+"
+            },
+            {
+              "name": "Shuriken Cannon",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Reinforced Armour",
+            "Dam Cap: 3",
+            "Crit: Destroyed, models within 5cm hit on 6+"
+          ],
+          "raw_notes": "Skimmer, Reinforced Armour Dam Cap: 3, Crit: Destroyed, models within 5cm hit on 6+"
+        },
+        {
+          "id": "eldar_storm_serpent",
+          "name": "Eldar Storm Serpent",
+          "type": "WE",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Twin Pulse Lasers",
+              "range": "45cm",
+              "firepower": "2 x AT3+"
+            },
+            {
+              "name": "Scatter Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Reinforced Armour",
+            "Webway Portal",
+            "Dam Cap: 3",
+            "Crit: Destroyed, models within 5cm hit on 6+"
+          ],
+          "raw_notes": "Skimmer, Reinforced Armour, Webway Portal Dam Cap: 3, Crit: Destroyed, models within 5cm hit on 6+"
+        },
+        {
+          "id": "eldar_cobra",
+          "name": "Eldar Cobra",
+          "type": "WE",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Cobra D-Cannon",
+              "range": "30cm",
+              "firepower": "MW3+, TK (D6), FFA",
+              "choice_group": "or"
+            },
+            {
+              "name": "Cobra D-Cannon",
+              "range": "30cm",
+              "firepower": "3BP, MW, Ignore Cover, FFA",
+              "choice_group": "or"
+            },
+            {
+              "name": "Eldar Missile Launcher",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+/AA6+"
+            },
+            {
+              "name": "Shuriken Cannon",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Reinforced Armour",
+            "Dam Cap: 3",
+            "Crit: Destroyed, models within 5cm hit on 6+"
+          ],
+          "raw_notes": "Skimmer, Reinforced Armour Dam Cap: 3, Crit: Destroyed, models within 5cm hit on 6+"
+        },
+        {
+          "id": "eldar_void_spinner",
+          "name": "Eldar Void Spinner",
+          "type": "WE",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Void Spinner",
+              "range": "60cm",
+              "firepower": "3BP, Disrupt, Indirect Fire"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Reinforced Armour",
+            "Dam Cap: 3",
+            "Crit: Destroyed, models within 5cm hit on 6+"
+          ],
+          "raw_notes": "Skimmer, Reinforced Armour Dam Cap: 3, Crit: Destroyed, models within 5cm hit on 6+"
+        },
+        {
+          "id": "eldar_avatar_and_court_of_the_young_king",
+          "name": "Eldar Avatar & Court of the Young King",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "3+",
+          "cc": "2+",
+          "ff": "4+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Wailing Doom",
+              "range": "30cm",
+              "firepower": "MW5+",
+              "choice_group": "and"
+            },
+            {
+              "name": "Wailing Doom",
+              "range": "(base contact)",
+              "firepower": "Assault Wpn, MW, EA (+1)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Court of the Young King",
+              "range": "(base contact)",
+              "firepower": "Assault Wpn, MW, EA (+1)"
+            }
+          ],
+          "notes": [
+            "Commander",
+            "Fearless",
+            "Inspiring",
+            "Invulnerable Save",
+            "Walker",
+            "Dam Cap: 3",
+            "Crit: Dest, blast marker to Eldar formations in LOS"
+          ],
+          "raw_notes": "Commander, Fearless, Inspiring, Invulnerable Save, Walker Dam Cap: 3, Crit: Dest, blast marker to Eldar formations in LOS"
+        },
+        {
+          "id": "eldar_revenant_titan",
+          "name": "Eldar Revenant Titan",
+          "type": "WE",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": "4+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "2 x Revenant Pulsar",
+              "range": "45cm",
+              "firepower": "2 x MW3+"
+            },
+            {
+              "name": "2 x Eldar Missile Launcher",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+/AA6+"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Jump Pack",
+            "Holofield",
+            "Walker",
+            "Dam Cap: 3",
+            "Crit: Holofield destroyed, further crit additional damage point"
+          ],
+          "raw_notes": "Fearless, Jump Pack, Holofield, Walker Dam Cap: 3 Crit: Holofield destroyed, further crit additional damage point"
+        },
+        {
+          "id": "eldar_phantom_titan",
+          "name": "Eldar Phantom Titan",
+          "type": "WE",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "3+",
+          "ff": "3+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "1-2 x Titan Pulsar",
+              "range": "75cm",
+              "firepower": "2 x MW2, TK (1)"
+            },
+            {
+              "name": "Eldar Titan Power Fist",
+              "range": "30cm",
+              "firepower": "6 x AP4+/AT4+",
+              "choice_group": "and"
+            },
+            {
+              "name": "Eldar Titan Power Fist",
+              "range": "(15cm)",
+              "firepower": "Small Arms, EA (+3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Eldar Titan Power Fist",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, EA (+2), TK (D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "2 x Twin Eldar Missile Launchers",
+              "range": "45cm",
+              "firepower": "AP4+/AT5+/AA5+"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Holofield",
+            "Leader",
+            "Reinforced Armour",
+            "Walker",
+            "Dam Cap: 6",
+            "Crit: Holofield destroyed, further crit additional damage point",
+            "May be armed with one Titan Pulsar and 1 Titan Power Fist or 2 Titan Pulsars."
+          ],
+          "raw_notes": "Fearless, Holofield, Leader, Reinforced Armour, Walker Dam Cap: 6 Crit: Holofield destroyed, further crit additional damage point May be armed with one Titan Pulsar and 1 Titan Power Fist or 2 Titan Pulsars."
+        },
+        {
+          "id": "eldar_warlock_titan",
+          "name": "Eldar Warlock Titan",
+          "type": "WE",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "3+",
+          "ff": "3+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Psychic Lance",
+              "range": "30cm",
+              "firepower": "3BP, Disrupt, Ignore Cover, TK (D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Psychic Lance",
+              "range": "(15cm)",
+              "firepower": "Small Arms, EA (+2), TK (D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Eldar Titan Power Fist",
+              "range": "30cm",
+              "firepower": "6 x AP4+/AT4+",
+              "choice_group": "and"
+            },
+            {
+              "name": "Eldar Titan Power Fist",
+              "range": "(15cm)",
+              "firepower": "Small Arms, EA (+3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Eldar Titan Power Fist",
+              "range": "(base contact)",
+              "firepower": "Assault Wpns, EA (+2), TK (D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "2 x Twin Eldar Missile Launchers",
+              "range": "45cm",
+              "firepower": "AP4+/AT5+/AA5+"
+            }
+          ],
+          "notes": [
+            "Farsight",
+            "Fearless",
+            "Holofield",
+            "Inspiring",
+            "Leader",
+            "Reinforced Armour",
+            "Walker",
+            "Dam Cap: 6",
+            "Crit: Holofield destroyed, further crit additional damage point"
+          ],
+          "raw_notes": "Farsight, Fearless, Holofield, Inspiring, Leader, Reinforced Armour, Walker Dam Cap: 6 Crit: Holofield destroyed, further crit additional damage point"
+        },
+        {
+          "id": "eldar_nightwing_interceptor",
+          "name": "Eldar Nightwing Interceptor",
+          "type": "Aircraft",
+          "speed": "Fighter",
+          "armour": "4+",
+          "cc": null,
+          "ff": null,
+          "initiative": "2+",
+          "weapons": [
+            {
+              "name": "Twin Shuriken Cannons",
+              "range": "30cm",
+              "firepower": "AP4+/AA5+, FFA"
+            },
+            {
+              "name": "Twin Bright Lances",
+              "range": "30cm",
+              "firepower": "AT4+/AA5+, Lance, FFA"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_phoenix_bomber",
+          "name": "Eldar Phoenix Bomber",
+          "type": "Aircraft",
+          "speed": "Fighter Bomber",
+          "armour": "5+",
+          "cc": null,
+          "ff": null,
+          "initiative": "2+",
+          "weapons": [
+            {
+              "name": "Twin Shuriken Cannons",
+              "range": "30cm",
+              "firepower": "AP4+/AA5+, FFA"
+            },
+            {
+              "name": "Pulse Laser",
+              "range": "45cm",
+              "firepower": "2 x AT4+, FFA"
+            },
+            {
+              "name": "Spinner Array",
+              "range": "15cm",
+              "firepower": "1BP, Disrupt, FFA"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Reinforced Armour"
+        },
+        {
+          "id": "eldar_vampire_raider",
+          "name": "Eldar Vampire Raider",
+          "type": "WE Aircraft",
+          "speed": "Bomber",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "initiative": "2+",
+          "weapons": [
+            {
+              "name": "Scatter Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+/AA5+, FFA"
+            },
+            {
+              "name": "2 x Pulse Laser",
+              "range": "45cm",
+              "firepower": "2 x AT4+, FFA"
+            }
+          ],
+          "notes": [
+            "Planetfall",
+            "Reinforced Armour",
+            "Transport (Eight: Farseer, Guardian, Howling Banshee, Striking Scorpion, Fire Dragon, Dire Avenger, Dark Reaper, Swooping Hawk, Warp Spider, Wraithguard, Ranger, Heavy Weapon and Support Weapon units).",
+            "Dam Cap: 2",
+            "Crit: Destroyed"
+          ],
+          "raw_notes": "Planetfall, Reinforced Armour, Transport (Eight: Farseer, Guardian, Howling Banshee, Striking Scorpion, Fire Dragon, Dire Avenger, Dark Reaper, Swooping Hawk, Warp Spider, Wraithguard, Ranger, Heavy Weapon and Support Weapon units). Dam Cap: 2, Crit: Destroyed"
+        },
+        {
+          "id": "eldar_wraithship",
+          "name": "Eldar Wraithship",
+          "type": "Spacecraft",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "initiative": "2+",
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "4BP, MW",
+              "choice_group": "or"
+            },
+            {
+              "name": "Pin-point Attack",
+              "range": null,
+              "firepower": "MW2+, TK (D3)",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "eldar_dragonship",
+          "name": "Eldar Dragonship",
+          "type": "Spacecraft",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "initiative": "2+",
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "8BP, MW",
+              "choice_group": "or"
+            },
+            {
+              "name": "2 x Pin-point Attack",
+              "range": null,
+              "firepower": "MW2+, TK (D3)",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Transport (12 Vampires and transported units)"
+          ],
+          "raw_notes": "Transport (12 Vampires and transported units)"
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "farsight",
+          "name": "Farsight",
+          "text": "Eldar formations that include a unit with the farsight ability may ignore the -1 penalty to Action test rolls when attempting to retain the initiative. In addition once per turn the Eldar player may attempt to retain the initiative twice in a row (i.e. allowing the Eldar player to take 3 activations in a row). Any Eldar formation may be selected, including those without a unit with farsight, but at least one unit with the farsight ability must be in play on the battlefield. The formation selected must still carry out an action test with a -1 modifier, unless the selected formation has a unit with the farsight ability."
+        },
+        {
+          "id": "hit_and_run",
+          "name": "Hit and Run",
+          "text": "Eldar formations that select an advance or double action may choose to shoot either before or after each move, but may still only shoot once. If the formation chooses to double the -1 to hit penalty applies even if the shot is taken before moving. Eldar formations that win an assault may consolidate up to their speed value rather than the normal 5cms."
+        },
+        {
+          "id": "holofields",
+          "name": "Holofields",
+          "text": "Holofields provide Eldar Titans with a 3+ saving throw. This save may always be taken even against weapons with the macro weapon or titan killer abilities. If an Eldar Titan has reinforced armour it may use its re-roll unless hit by a lance, macro weapon or titan killer attack but the re-roll uses the Titan's armour value. Hits saved by the holofield do not generate blast markers, even if they have the disrupt ability. Against titan killer attacks that cause extra damage make one holofield save roll, if this is successful the Eldar Titan takes no damage, if the roll fails the Titan suffers all the damage. Holofield saves can be reduced by modifiers such as the -1 to saves from a cross fire and weapons with the sniper ability."
+        },
+        {
+          "id": "lance",
+          "name": "Lance",
+          "text": "When units with reinforced armour are hit by a weapon with the lance ability they do not get to re-roll failed armour saves."
+        },
+        {
+          "id": "webway_portal",
+          "name": "Webway Portal",
+          "text": "A Craftworld Eldar army that includes any webway portals may place up to three formations in reserve for each webway portal included in the army, infantry units in these reserve formations may count as mounted in their transports. These formations may enter play by activating and moving onto the table through a friendly webway portal during the game, measuring their first move from any part of the position the portal occupies on the battlefield. A webway portal may only be used once per turn, and if the formation fails to activate and chooses not to enter play this still counts as using the portal that turn. Only infantry, light vehicles or armoured vehicles with the walker ability may use webway portals."
+        },
+        {
+          "id": "may_not_garrison",
+          "name": "May Not Garrison",
+          "text": "Only Eldar Ranger and War Walker troupes may set up using the tournament game garrison rule (6.1.5)."
+        },
+        {
+          "id": "spirit_stones",
+          "name": "Spirit Stones",
+          "text": "Formations that purchase the Spirit Stone upgrade gain the Leader ability. This is a formation wide ability and is not tied to any one unit within the formation."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "codex": "Ghazgkhull Mag Uruk Thraka's War Horde (Epic UK)",
+  "version_date": "230226",
+  "versions": {
+    "og": {
+      "label": "Ghazgkhull's War Horde (230226)",
+      "global_rules": [
+        "Some Ork formations may be available as normal, big and uge formations for the costs indicated.",
+        "A normal formation comes with the core units listed. A big formation comes with double the number of core units and an uge formation with triple the number of core units.",
+        "Formations may include any of the units listed under extras. Limits to the number of units are doubled for big formations and tripled for uge formations. For example a big Blitz Brigade may include two Oddboyz and an uge Blitz Brigade may include three Oddboyz.",
+        "A maximum of up to a third of the points available to the army may be spent on Gargants and Aircraft."
+      ],
+      "army_limits": {
+        "max_upgrades_per_formation": 99,
+        "max_support_per_core": 99,
+        "max_special_points_fraction": 0.3333333333333333
+      },
+      "categories": {
+        "war_horde_formations": {
+          "name": "War Horde Formations",
+          "formations": [
+            {
+              "id": "warband",
+              "name": "Warband",
+              "options": [
+                {
+                  "description": "Normal: Two Nobz units, six Boyz units and two Grotz units",
+                  "points_cost": 200,
+                  "base_units": [
+                    {
+                      "unit": "Ork Nobz",
+                      "count": 2
+                    },
+                    {
+                      "unit": "Ork Boyz",
+                      "count": 6
+                    },
+                    {
+                      "unit": "Grotz",
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "description": "Big: Four Nobz units, twelve Boyz units and four Grotz units",
+                  "points_cost": 350,
+                  "base_units": [
+                    {
+                      "unit": "Ork Nobz",
+                      "count": 4
+                    },
+                    {
+                      "unit": "Ork Boyz",
+                      "count": 12
+                    },
+                    {
+                      "unit": "Grotz",
+                      "count": 4
+                    }
+                  ]
+                },
+                {
+                  "description": "Uge: Six Nobz units, eighteen Boyz units and six Grotz units",
+                  "points_cost": 500,
+                  "base_units": [
+                    {
+                      "unit": "Ork Nobz",
+                      "count": 6
+                    },
+                    {
+                      "unit": "Ork Boyz",
+                      "count": 18
+                    },
+                    {
+                      "unit": "Grotz",
+                      "count": 6
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "warband_extras_25",
+                "warband_extras_35",
+                "warband_up_to_two_nobz",
+                "oddboyz",
+                "stompas",
+                "battlefortress",
+                "gunfortress"
+              ]
+            },
+            {
+              "id": "blood_axe_horde",
+              "name": "Blood Axe Horde",
+              "points_cost": 150,
+              "base_units": [
+                {
+                  "unit_pool": [
+                    "Ork Stormboyz",
+                    "Ork Kommandos"
+                  ],
+                  "count": 6,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "allowed_upgrades": [
+                "blood_axe_extras_25",
+                "deth_koptas"
+              ]
+            },
+            {
+              "id": "kult_of_speed",
+              "name": "Kult of Speed",
+              "options": [
+                {
+                  "description": "Normal: Any eight chosen from Buggies/Wartraks, Warbikes, Skorchas",
+                  "points_cost": 200,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Ork Buggies / Wartraks",
+                        "Ork Warbikes",
+                        "Ork Skorcha"
+                      ],
+                      "count": 8,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Big: Any sixteen chosen from Buggies/Wartraks, Warbikes, Skorchas",
+                  "points_cost": 350,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Ork Buggies / Wartraks",
+                        "Ork Warbikes",
+                        "Ork Skorcha"
+                      ],
+                      "count": 16,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Uge: Any twenty-four chosen from Buggies/Wartraks, Warbikes, Skorchas",
+                  "points_cost": 500,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Ork Buggies / Wartraks",
+                        "Ork Warbikes",
+                        "Ork Skorcha"
+                      ],
+                      "count": 24,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "speed_extras_25",
+                "speed_extras_35",
+                "oddboyz"
+              ]
+            },
+            {
+              "id": "blitz_brigade",
+              "name": "Blitz Brigade",
+              "options": [
+                {
+                  "description": "Normal: Any four chosen from Gunwagonz, Deth Koptas, Flakwagonz",
+                  "points_cost": 150,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Ork Gunwagonz",
+                        "Ork Deth Kopta",
+                        "Ork Flakwagonz"
+                      ],
+                      "count": 4,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Big: Any eight chosen from Gunwagonz, Deth Koptas, Flakwagonz",
+                  "points_cost": 250,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Ork Gunwagonz",
+                        "Ork Deth Kopta",
+                        "Ork Flakwagonz"
+                      ],
+                      "count": 8,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Uge: Any twelve chosen from Gunwagonz, Deth Koptas, Flakwagonz",
+                  "points_cost": 350,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Ork Gunwagonz",
+                        "Ork Deth Kopta",
+                        "Ork Flakwagonz"
+                      ],
+                      "count": 12,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "speed_extras_25",
+                "speed_extras_35",
+                "oddboyz",
+                "gunfortress"
+              ]
+            },
+            {
+              "id": "mekboy_stompamob",
+              "name": "Mekboy Stompamob",
+              "points_cost": 175,
+              "base_units": [
+                {
+                  "unit": "Ork Stompa",
+                  "count": 3
+                }
+              ],
+              "allowed_upgrades": [
+                "killa_kans",
+                "stompamob_extras_35",
+                "stompas",
+                "supa_stompa"
+              ]
+            },
+            {
+              "id": "mekboy_gunzmob",
+              "name": "Mekboy Gunzmob",
+              "options": [
+                {
+                  "description": "Normal: Five Big Gunz units",
+                  "points_cost": 125,
+                  "base_units": [
+                    {
+                      "unit": "Ork Big Gunz",
+                      "count": 5
+                    }
+                  ]
+                },
+                {
+                  "description": "Big: Ten Big Gunz units",
+                  "points_cost": 225,
+                  "base_units": [
+                    {
+                      "unit": "Ork Big Gunz",
+                      "count": 10
+                    }
+                  ]
+                },
+                {
+                  "description": "Uge: Fifteen Big Gunz units",
+                  "points_cost": 325,
+                  "base_units": [
+                    {
+                      "unit": "Ork Big Gunz",
+                      "count": 15
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "gunzmob_extras_25",
+                "flakwagonz",
+                "gunzmob_up_to_one_nobz",
+                "oddboyz"
+              ]
+            },
+            {
+              "id": "fighta_sqwadron",
+              "name": "Fighta Sqwadron",
+              "points_cost": 150,
+              "base_units": [
+                {
+                  "unit": "Ork Fighta-Bommers",
+                  "count": 3
+                }
+              ],
+              "allowed_upgrades": [
+                "fighta_bommers_extras"
+              ]
+            },
+            {
+              "id": "landa",
+              "name": "Landa",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Ork Landa",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "gargant",
+              "name": "Gargant",
+              "points_cost": 650,
+              "base_units": [
+                {
+                  "unit": "Ork Gargant",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "great_gargant",
+              "name": "Great Gargant",
+              "points_cost": 850,
+              "base_units": [
+                {
+                  "unit": "Ork Great Gargant",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "kroozer",
+              "name": "0-1 Kroozer",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "points_cost": 100,
+              "base_units": [
+                {
+                  "unit": "Ork Kill Kroozer",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": [
+                "battle_kroozer"
+              ]
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "warband_extras_25": {
+          "name": "Warband Light Extras (+25 each)",
+          "unit": [
+            "Ork Boyz",
+            "Grotz",
+            "Ork Stormboyz",
+            "Ork Kommandos",
+            "Ork Battlewagonz",
+            "Ork Buggies / Wartraks",
+            "Ork Warbikes",
+            "Ork Skorcha",
+            "Ork Big Gunz",
+            "Ork Killa Kan"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Any number of Boyz (each with optional Grotz), Stormboyz, Kommandos, Battlewagonz, Buggies/Wartraks, Warbikes, Skorchas, Big Gunz, Killa Kans"
+        },
+        "warband_extras_35": {
+          "name": "Warband Medium Extras (+35 each)",
+          "unit": [
+            "Ork Deth Kopta",
+            "Ork Dreadnought",
+            "Ork Flakwagonz",
+            "Ork Gunwagonz"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Any number of Deth Koptas, Dreadnoughts, Flakwagonz, Gunwagonz"
+        },
+        "warband_up_to_two_nobz": {
+          "name": "Nobz (up to 2)",
+          "unit": "Ork Nobz",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Up to two Nobz (limit doubled for big, tripled for uge)"
+        },
+        "oddboyz": {
+          "name": "Oddboyz Character",
+          "unit": "Ork Oddboyz",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to one Oddboyz character (limit doubled for big, tripled for uge)"
+        },
+        "stompas": {
+          "name": "Stompas",
+          "unit": "Ork Stompa",
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Any number of Stompas"
+        },
+        "battlefortress": {
+          "name": "Battlefortress",
+          "unit": "Ork Battlefortress",
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 115,
+          "total_points": null,
+          "description": "Any number of Battlefortress"
+        },
+        "gunfortress": {
+          "name": "Gunfortress",
+          "unit": "Ork Gunfortress",
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 125,
+          "total_points": null,
+          "description": "Any number of Gunfortress"
+        },
+        "blood_axe_extras_25": {
+          "name": "Blood Axe Extras (+25 each)",
+          "unit": [
+            "Ork Stormboyz",
+            "Ork Kommandos",
+            "Ork Buggies / Wartraks",
+            "Ork Warbikes",
+            "Ork Skorcha"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Any number of Stormboyz, Kommandos, Buggies/Wartraks, Warbikes, Skorchas"
+        },
+        "deth_koptas": {
+          "name": "Deth Koptas",
+          "unit": "Ork Deth Kopta",
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Any number of Deth Koptas"
+        },
+        "speed_extras_25": {
+          "name": "Speed/Blitz Light Extras (+25 each)",
+          "unit": [
+            "Ork Buggies / Wartraks",
+            "Ork Warbikes",
+            "Ork Skorcha"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Any number of Buggies/Wartraks, Warbikes, Skorchas"
+        },
+        "speed_extras_35": {
+          "name": "Speed/Blitz Medium Extras (+35 each)",
+          "unit": [
+            "Ork Deth Kopta",
+            "Ork Flakwagonz",
+            "Ork Gunwagonz"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Any number of Deth Koptas, Flakwagonz, Gunwagonz"
+        },
+        "killa_kans": {
+          "name": "Killa Kans",
+          "unit": "Ork Killa Kan",
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Any number of Killa Kans"
+        },
+        "stompamob_extras_35": {
+          "name": "Stompamob Medium Extras (+35 each)",
+          "unit": [
+            "Ork Dreadnought",
+            "Ork Flakwagonz"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Any number of Dreadnoughts, Flakwagonz"
+        },
+        "supa_stompa": {
+          "name": "Supa-Stompa",
+          "unit": "Ork Supa-Stompa",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 300,
+          "description": "Up to one Supa-Stompa"
+        },
+        "gunzmob_extras_25": {
+          "name": "Gunzmob Extras (+25 each)",
+          "unit": [
+            "Ork Battlewagonz",
+            "Ork Big Gunz"
+          ],
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Any number of Battlewagonz, Big Gunz"
+        },
+        "flakwagonz": {
+          "name": "Flakwagonz",
+          "unit": "Ork Flakwagonz",
+          "min_count": 1,
+          "max_count": 99,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Any number of Flakwagonz"
+        },
+        "gunzmob_up_to_one_nobz": {
+          "name": "Nobz (up to 1)",
+          "unit": "Ork Nobz",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Up to one Nobz (limit doubled for big, tripled for uge)"
+        },
+        "fighta_bommers_extras": {
+          "name": "Additional Fighta-Bommers",
+          "unit": "Ork Fighta-Bommers",
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Up to six Fighta-Bommers"
+        },
+        "battle_kroozer": {
+          "name": "Battle Kroozer",
+          "unit": "Ork Battle Kroozer",
+          "replaces_unit": "Ork Kill Kroozer",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "May be upgraded to a Battle Kroozer"
+        }
+      }
+    }
+  }
+}

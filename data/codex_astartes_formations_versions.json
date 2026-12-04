@@ -1,0 +1,484 @@
+{
+  "codex": "Codex Astartes (Epic UK)",
+  "version_date": "090625",
+  "versions": {
+    "og": {
+      "label": "Codex Astartes (090625)",
+      "global_rules": [
+        "A maximum of up to a third of the points available to the army may be spent on Thunderhawk, Imperial Navy and Titan formations.",
+        "Each allowed upgrade may be taken once per formation."
+      ],
+      "army_limits": {
+        "max_upgrades_per_formation": 99,
+        "max_support_per_core": 99,
+        "max_special_points_fraction": 0.3333333333333333
+      },
+      "categories": {
+        "space_marine_detachments": {
+          "name": "Space Marine Detachments",
+          "notes": "Each allowed upgrade may be taken once per formation.",
+          "formations": [
+            {
+              "id": "assault",
+              "name": "Assault",
+              "points_cost": 175,
+              "base_units": [
+                {
+                  "unit": "Assault",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "vindicator"
+              ]
+            },
+            {
+              "id": "bike",
+              "name": "Bike",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Bike",
+                  "count": 5
+                }
+              ],
+              "allowed_upgrades": [
+                "attack_bike",
+                "commander",
+                "supreme_commander"
+              ]
+            },
+            {
+              "id": "devastator",
+              "name": "Devastator",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Devastator",
+                  "count": 4
+                }
+              ],
+              "special_rules": "Plus transport",
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "dreadnought",
+                "hunter",
+                "land_raiders",
+                "razorbacks",
+                "vindicator"
+              ]
+            },
+            {
+              "id": "land_raider",
+              "name": "Land Raider",
+              "points_cost": 350,
+              "base_units": [
+                {
+                  "unit": "Land Raider",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "hunter",
+                "vindicator"
+              ]
+            },
+            {
+              "id": "land_speeder",
+              "name": "Land Speeder",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Land Speeder",
+                  "count": 5
+                }
+              ],
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "tornado",
+                "typhoon"
+              ]
+            },
+            {
+              "id": "landing_craft",
+              "name": "Landing Craft",
+              "points_cost": 350,
+              "base_units": [
+                {
+                  "unit": "Landing Craft",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "predator",
+              "name": "Predator",
+              "points_cost": 225,
+              "base_units": [
+                {
+                  "unit": "Predator Destructor",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "annihilators_2",
+                "annihilators_4",
+                "commander",
+                "supreme_commander",
+                "hunter",
+                "vindicator"
+              ]
+            },
+            {
+              "id": "scout",
+              "name": "Scout",
+              "points_cost": 150,
+              "base_units": [
+                {
+                  "unit": "Scout",
+                  "count": 4
+                }
+              ],
+              "special_rules": "Plus transport",
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "razorbacks",
+                "snipers"
+              ]
+            },
+            {
+              "id": "strike_cruiser",
+              "name": "0-1 Strike Cruiser",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Strike Cruiser",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": [
+                "battle_barge"
+              ]
+            },
+            {
+              "id": "tactical",
+              "name": "Tactical",
+              "points_cost": 300,
+              "base_units": [
+                {
+                  "unit": "Tactical",
+                  "count": 6
+                }
+              ],
+              "special_rules": "Plus transport",
+              "allowed_upgrades": [
+                "dreadnought",
+                "hunter",
+                "commander",
+                "supreme_commander",
+                "razorbacks",
+                "vindicator"
+              ]
+            },
+            {
+              "id": "terminator",
+              "name": "Terminator",
+              "points_cost": 350,
+              "base_units": [
+                {
+                  "unit": "Terminator",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "dreadnought",
+                "land_raiders",
+                "vindicator"
+              ]
+            },
+            {
+              "id": "thunderhawk",
+              "name": "Thunderhawk",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Thunderhawk",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "vindicator",
+              "name": "Vindicator",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Vindicator",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "hunter"
+              ]
+            },
+            {
+              "id": "whirlwind",
+              "name": "Whirlwind",
+              "points_cost": 300,
+              "base_units": [
+                {
+                  "unit": "Whirlwind",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "commander",
+                "supreme_commander",
+                "hunter"
+              ]
+            }
+          ]
+        },
+        "imperial_navy_aircraft": {
+          "name": "Imperial Navy Aircraft",
+          "notes": "Counts towards the 1/3 points limit on Thunderhawk, Imperial Navy and Titan formations.",
+          "formations": [
+            {
+              "id": "thunderbolt_fighters",
+              "name": "Two Thunderbolt Fighters",
+              "points_cost": 150,
+              "base_units": [
+                {
+                  "unit": "Thunderbolt",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "marauder_bombers",
+              "name": "Two Marauder Bombers",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Marauder Bomber",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "titan_legion_battlegroups": {
+          "name": "Titan Legion Battlegroups",
+          "notes": "Counts towards the 1/3 points limit on Thunderhawk, Imperial Navy and Titan formations.",
+          "formations": [
+            {
+              "id": "warlord_titan",
+              "name": "One Warlord Class Battle Titan",
+              "points_cost": 850,
+              "base_units": [
+                {
+                  "unit": "Warlord Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "reaver_titan",
+              "name": "One Reaver Class Battle Titan",
+              "points_cost": 650,
+              "base_units": [
+                {
+                  "unit": "Reaver Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "warhound_pack",
+              "name": "Formation of two Warhound Class Scout Titans",
+              "points_cost": 500,
+              "base_units": [
+                {
+                  "unit": "Warhound Titan",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "warhound_scout",
+              "name": "One Warhound Class Scout Titan",
+              "points_cost": 275,
+              "base_units": [
+                {
+                  "unit": "Warhound Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "annihilators_2": {
+          "name": "Annihilators (2)",
+          "unit": "Predator Annihilator",
+          "replaces_unit": "Predator Destructor",
+          "min_count": 2,
+          "max_count": 2,
+          "points_per_unit": null,
+          "total_points": 25,
+          "description": "Replace Two Predator Destructors with Two Predator Annihilators"
+        },
+        "annihilators_4": {
+          "name": "Annihilators (4)",
+          "unit": "Predator Annihilator",
+          "replaces_unit": "Predator Destructor",
+          "min_count": 4,
+          "max_count": 4,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Replace Four Predator Destructors with Four Predator Annihilators"
+        },
+        "attack_bike": {
+          "name": "Attack Bike",
+          "unit": "Attack Bike",
+          "replaces_unit": "Bike",
+          "min_count": 1,
+          "max_count": 5,
+          "points_per_unit": 0,
+          "total_points": null,
+          "description": "Replace any number of Bike units with one Attack Bike each"
+        },
+        "battle_barge": {
+          "name": "Battle Barge",
+          "unit": "Battle Barge",
+          "replaces_unit": "Strike Cruiser",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 150,
+          "description": "Replace the Strike Cruiser with a Battle Barge"
+        },
+        "commander": {
+          "name": "Commander",
+          "unit": [
+            "Captain",
+            "Chaplain",
+            "Librarian"
+          ],
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Add one Space Marine Captain, Chaplain or Librarian character to a unit in the formation"
+        },
+        "supreme_commander": {
+          "name": "Supreme Commander",
+          "unit": "Supreme Commander",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 100,
+          "description": "Add one Space Marine Supreme Commander character to a unit in the formation (Max One Per Army)"
+        },
+        "dreadnought": {
+          "name": "Dreadnought",
+          "unit": "Dreadnought",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add one or two Dreadnoughts"
+        },
+        "hunter": {
+          "name": "Hunter",
+          "unit": "Hunter",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 75,
+          "description": "Add one Hunter"
+        },
+        "land_raiders": {
+          "name": "Land Raiders",
+          "unit": "Land Raider",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 75,
+          "total_points": null,
+          "description": "Add one to four Land Raiders"
+        },
+        "razorbacks": {
+          "name": "Razorbacks",
+          "unit": "Razorback",
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Add up to one Razorback for each infantry unit in the formation (see Space Marine transport rule)"
+        },
+        "snipers": {
+          "name": "Snipers",
+          "unit": "Snipers",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "All Scout units in the formation gain the Sniper ability"
+        },
+        "tornado": {
+          "name": "Land Speeder Tornado",
+          "unit": "Land Speeder Tornado",
+          "replaces_unit": "Land Speeder",
+          "min_count": 1,
+          "max_count": 5,
+          "points_per_unit": 0,
+          "total_points": null,
+          "description": "Replace any number of Land Speeders with one Land Speeder Tornado or Typhoon each (0 per Tornado)"
+        },
+        "typhoon": {
+          "name": "Land Speeder Typhoon",
+          "unit": "Land Speeder Typhoon",
+          "replaces_unit": "Land Speeder",
+          "min_count": 1,
+          "max_count": 5,
+          "points_per_unit": 10,
+          "total_points": null,
+          "description": "Replace any number of Land Speeders with one Land Speeder Tornado or Typhoon each (10 per Typhoon)"
+        },
+        "vindicator": {
+          "name": "Vindicator",
+          "unit": "Vindicator",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add one or two Vindicators"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "codex": "Biel-Tan Craftworld Eldar (Epic UK)",
+  "version_date": "131125",
+  "versions": {
+    "og": {
+      "label": "Biel-Tan (131125)",
+      "global_rules": [
+        "A maximum of up to a third of the points available to the army may be spent on Aircraft, Spacecraft and Titans.",
+        "Up to three Troupes may be taken for each Biel-Tan Warhost taken.",
+        "Each different allowed upgrade may be taken once per formation."
+      ],
+      "army_limits": {
+        "max_upgrades_per_formation": 99,
+        "max_support_per_core": 3,
+        "max_special_points_fraction": 0.3333333333333333
+      },
+      "categories": {
+        "biel_tan_individuals": {
+          "name": "Biel-Tan Individuals",
+          "formations": [
+            {
+              "id": "avatar",
+              "name": "0-1 Avatar",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "points_cost": 0,
+              "base_units": [
+                {
+                  "unit": "Eldar Avatar & Court of the Young King",
+                  "count": 1
+                }
+              ],
+              "special_rules": "The Avatar and Court of the Young King must begin the game in reserve. In the Strategy Phase of any turn, before the strategy roll place the Avatar and Court of the Young King within 15cm of a Farseer unit. The Avatar and Court of the Young King counts as its own formation and may only enter play in this manner. In the End Phase of that turn it is removed from play before rallying formations. Once removed it may not return.",
+              "allowed_upgrades": []
+            },
+            {
+              "id": "wraithgate",
+              "name": "0-1 Wraithgate",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "points_cost": 50,
+              "base_units": [],
+              "special_rules": "Replace one objective marker in the Eldar players half of the table with a Wraithgate, this counts as an objective marker and a webway portal which may not be attacked or damaged in any way.",
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "biel_tan_warhosts": {
+          "name": "Biel-Tan Warhosts",
+          "formations": [
+            {
+              "id": "aspect_warrior_warhost",
+              "name": "Aspect Warrior Warhost",
+              "points_cost": 300,
+              "base_units": [
+                {
+                  "unit_pool": [
+                    "Eldar Dark Reaper Aspect Warriors",
+                    "Eldar Dire Avenger Aspect Warriors",
+                    "Eldar Fire Dragon Aspect Warriors",
+                    "Eldar Howling Banshee Aspect Warriors",
+                    "Eldar Shining Spear Aspect Warriors",
+                    "Eldar Striking Scorpion Aspect Warriors",
+                    "Eldar Swooping Hawk Aspect Warriors",
+                    "Eldar Warp Spider Aspect Warriors"
+                  ],
+                  "count": 8,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "allowed_upgrades": [
+                "autarch",
+                "exarchs",
+                "transport",
+                "transport_falcons"
+              ]
+            },
+            {
+              "id": "guardian_warhost",
+              "name": "Guardian Warhost",
+              "points_cost": 150,
+              "base_units": [
+                {
+                  "unit": "Eldar Farseer",
+                  "count": 1
+                },
+                {
+                  "unit": "Eldar Guardians",
+                  "count": 7
+                }
+              ],
+              "special_rules": "Allowed upgrades: Heavy Weapons, Support Weapons, Wraithguard, Wraithlord OR Heavy Weapons, Transport",
+              "allowed_upgrades": [
+                "heavy_weapons",
+                "support_weapons",
+                "wraithguard",
+                "wraithlord",
+                "transport"
+              ]
+            }
+          ]
+        },
+        "biel_tan_troupes": {
+          "name": "Biel-Tan Troupes",
+          "notes": "Up to three for each Biel-Tan Warhost taken.",
+          "formations": [
+            {
+              "id": "engine_of_vaul_troupe",
+              "name": "Engine of Vaul Troupe",
+              "options": [
+                {
+                  "description": "One Engine of Vaul (Cobra, Scorpion, or Storm Serpent)",
+                  "points_cost": 250,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Eldar Cobra",
+                        "Eldar Scorpion",
+                        "Eldar Storm Serpent"
+                      ],
+                      "count": 1,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Two Engines of Vaul (Cobra, Scorpion, or Storm Serpent)",
+                  "points_cost": 450,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Eldar Cobra",
+                        "Eldar Scorpion",
+                        "Eldar Storm Serpent"
+                      ],
+                      "count": 2,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                },
+                {
+                  "description": "Three Engines of Vaul (Cobra, Scorpion, or Storm Serpent)",
+                  "points_cost": 650,
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Eldar Cobra",
+                        "Eldar Scorpion",
+                        "Eldar Storm Serpent"
+                      ],
+                      "count": 3,
+                      "selection_type": "any_mix"
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": [
+                "spirit_stones"
+              ]
+            },
+            {
+              "id": "falcon_troupe",
+              "name": "Falcon Troupe",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Eldar Falcon",
+                  "count": 5
+                }
+              ],
+              "allowed_upgrades": [
+                "firestorms",
+                "spirit_stones"
+              ]
+            },
+            {
+              "id": "fire_prism_troupe",
+              "name": "Fire Prism Troupe",
+              "points_cost": 250,
+              "base_units": [
+                {
+                  "unit": "Eldar Fire Prism",
+                  "count": 3
+                }
+              ],
+              "allowed_upgrades": [
+                "spirit_stones"
+              ]
+            },
+            {
+              "id": "night_spinner_troupe",
+              "name": "Night Spinner Troupe",
+              "points_cost": 175,
+              "base_units": [
+                {
+                  "unit": "Eldar Night Spinner",
+                  "count": 3
+                }
+              ],
+              "allowed_upgrades": [
+                "spirit_stones"
+              ]
+            },
+            {
+              "id": "ranger_troupe",
+              "name": "Ranger Troupe",
+              "points_cost": 100,
+              "base_units": [
+                {
+                  "unit": "Eldar Rangers",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "add_rangers"
+              ]
+            },
+            {
+              "id": "void_spinner_troupe",
+              "name": "Void Spinner Troupe",
+              "points_cost": 275,
+              "base_units": [
+                {
+                  "unit": "Eldar Void Spinner",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": [
+                "spirit_stones"
+              ]
+            },
+            {
+              "id": "war_walker_troupe",
+              "name": "War Walker Troupe",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Eldar War Walker",
+                  "count": 6
+                }
+              ],
+              "allowed_upgrades": [
+                "spirit_stones"
+              ]
+            },
+            {
+              "id": "wind_rider_troupe",
+              "name": "Wind Rider Troupe",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Eldar Jetbikes",
+                  "count": 6
+                }
+              ],
+              "allowed_upgrades": [
+                "spirit_stones",
+                "vypers"
+              ]
+            }
+          ]
+        },
+        "aircraft_spacecraft_and_titans": {
+          "name": "Aircraft, Spacecraft and Titans",
+          "notes": "A maximum of up to a third of the points available to the army may be spent on Aircraft, Spacecraft and Titans.",
+          "formations": [
+            {
+              "id": "nightwing_interceptors",
+              "name": "Nightwing Interceptors",
+              "points_cost": 300,
+              "base_units": [
+                {
+                  "unit": "Eldar Nightwing Interceptor",
+                  "count": 3
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "phoenix_bombers",
+              "name": "Phoenix Bombers",
+              "points_cost": 300,
+              "base_units": [
+                {
+                  "unit": "Eldar Phoenix Bomber",
+                  "count": 3
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "spacecraft",
+              "name": "0-1 Spacecraft",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "options": [
+                {
+                  "description": "One Eldar Wraithship",
+                  "points_cost": 150,
+                  "base_units": [
+                    {
+                      "unit": "Eldar Wraithship",
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "description": "One Eldar Dragonship",
+                  "points_cost": 300,
+                  "base_units": [
+                    {
+                      "unit": "Eldar Dragonship",
+                      "count": 1
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "vampire",
+              "name": "Vampire",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Eldar Vampire Raider",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "revenants",
+              "name": "Revenants",
+              "points_cost": 650,
+              "base_units": [
+                {
+                  "unit": "Eldar Revenant Titan",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "phantom_titan",
+              "name": "Phantom Titan",
+              "points_cost": 750,
+              "base_units": [
+                {
+                  "unit": "Eldar Phantom Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "warlock_titan",
+              "name": "0-1 Warlock Titan",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "points_cost": 850,
+              "base_units": [
+                {
+                  "unit": "Eldar Warlock Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "autarch": {
+          "name": "0-1 Autarch",
+          "unit": "Eldar Autarch",
+          "replaces_unit": "Eldar Exarch",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Replace one Eldar Exarch character with an Eldar Autarch character"
+        },
+        "exarchs": {
+          "name": "Exarchs",
+          "unit": "Eldar Exarch",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Add one or two Eldar Exarch characters to Eldar Aspect Warrior units"
+        },
+        "firestorms": {
+          "name": "Firestorms",
+          "unit": "Eldar Firestorm",
+          "replaces_unit": "Eldar Falcon",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 0,
+          "total_points": null,
+          "description": "Replace up to two Eldar Falcons with Eldar Firestorms"
+        },
+        "heavy_weapons": {
+          "name": "Heavy Weapons",
+          "unit": "Eldar Heavy Weapon Platforms",
+          "replaces_unit": "Eldar Guardians",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 0,
+          "total_points": null,
+          "description": "Replace up to three Eldar Guardian units with Eldar Heavy Weapon Platform units"
+        },
+        "support_weapons": {
+          "name": "Support Weapons",
+          "unit": "Eldar Support Weapon Platforms",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Add three Eldar Support Weapon Platform units"
+        },
+        "spirit_stones": {
+          "name": "Spirit Stones",
+          "unit": "Spirit Stones",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 25,
+          "description": "Grants the formation the Spirit Stones ability"
+        },
+        "transport": {
+          "name": "Transport (Wave Serpents)",
+          "unit": "Eldar Wave Serpent",
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add enough Wave Serpents to transport all the units in the formation with no transport spaces left over if at all possible after any upgrades have been added to the formation."
+        },
+        "transport_falcons": {
+          "name": "Transport (Falcons Swap)",
+          "unit": "Eldar Falcon",
+          "replaces_unit": "Eldar Wave Serpent",
+          "min_count": 2,
+          "max_count": 8,
+          "points_per_unit": null,
+          "total_points": 75,
+          "description": "Aspect Warrior Warhosts may replace any number of these Wave Serpents with two Eldar Falcons each, for 75 points each Wave Serpent replaced."
+        },
+        "vypers": {
+          "name": "Vypers",
+          "unit": "Eldar Vyper",
+          "replaces_unit": "Eldar Jetbikes",
+          "min_count": 1,
+          "max_count": 6,
+          "points_per_unit": 0,
+          "total_points": null,
+          "description": "Replace any number of Eldar Jetbike units with Eldar Vypers"
+        },
+        "wraithguard": {
+          "name": "Wraithguard",
+          "unit": "Eldar Wraithguard",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 150,
+          "description": "Add three Eldar Wraithguard units"
+        },
+        "wraithlord": {
+          "name": "Wraithlord",
+          "unit": "Eldar Wraithlord",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 175,
+          "description": "Add three Eldar Wraithlords"
+        },
+        "add_rangers": {
+          "name": "Additional Rangers",
+          "unit": "Eldar Rangers",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Add one to four additional Ranger units for 25 points each"
+        }
+      }
+    }
+  }
+}

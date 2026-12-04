@@ -1,0 +1,881 @@
+{
+  "codex": "Codex Astartes (Epic UK)",
+  "version_date": "090625",
+  "versions": {
+    "og": {
+      "label": "Codex Astartes (090625)",
+      "strategy_rating": 5,
+      "initiative": "1+",
+      "units": [
+        {
+          "id": "assault",
+          "name": "Assault",
+          "type": "Inf",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Bolt Pistol",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Chainsword",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Jump Packs"
+          ],
+          "raw_notes": "Jump Packs"
+        },
+        {
+          "id": "attack_bike",
+          "name": "Attack Bike",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "5+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "battle_barge",
+          "name": "Battle Barge",
+          "type": "Spaceship",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "14BP, MW"
+            }
+          ],
+          "notes": [
+            "Slow and Steady",
+            "Transport (60 units + vehicles + 9 Thunderhawks)"
+          ],
+          "raw_notes": "Slow and Steady"
+        },
+        {
+          "id": "bike",
+          "name": "Bike",
+          "type": "Inf",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Bolt Pistol",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Chainsword",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Mounted"
+          ],
+          "raw_notes": "Mounted"
+        },
+        {
+          "id": "captain",
+          "name": "Captain",
+          "type": "CH",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Power Weapon",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Inv Save",
+            "Leader",
+            "Commander"
+          ],
+          "raw_notes": "Inv Save, Leader, Commander"
+        },
+        {
+          "id": "chaplain",
+          "name": "Chaplain",
+          "type": "CH",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Power Weapon",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Inv Save",
+            "Leader",
+            "Inspiring"
+          ],
+          "raw_notes": "Inv Save, Leader, Inspiring"
+        },
+        {
+          "id": "devastator",
+          "name": "Devastator",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "5+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "2 x Missile Launcher",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "dreadnought",
+          "name": "Dreadnought",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Missile Launcher",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+",
+              "choice_group": "or"
+            },
+            {
+              "name": "Twin Lascannon",
+              "range": "45cm",
+              "firepower": "AT4+",
+              "choice_group": "or"
+            },
+            {
+              "name": "Power Fist",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Assault Cannon",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Walker"
+          ],
+          "raw_notes": "Walker"
+        },
+        {
+          "id": "drop_pod",
+          "name": "Drop Pod",
+          "type": "na",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Deathwind",
+              "range": "15cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "One Shot",
+            "Transport"
+          ],
+          "raw_notes": "One Shot, Transport"
+        },
+        {
+          "id": "hunter",
+          "name": "Hunter",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Hunter-Killer",
+              "range": "60cm",
+              "firepower": "AT4+/AA4+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "landing_craft",
+          "name": "Landing Craft",
+          "type": "WE",
+          "speed": "Bomber",
+          "armour": "4+",
+          "cc": "5+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "2 x Twin Lascannon",
+              "range": "45cm",
+              "firepower": "AT4+"
+            },
+            {
+              "name": "3 x Twin Heavy Bolter",
+              "range": "15cm",
+              "firepower": "AP4+/AA5+"
+            },
+            {
+              "name": "Storm Bolter",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Planetfall",
+            "Fearless",
+            "Reinforced Armour",
+            "Transport",
+            "DC 4",
+            "Crit - Destroyed (hit on units in 5cm)"
+          ],
+          "raw_notes": "Planetfall, Fearless, Reinforced Armour, Transport DC 4, Crit - Destroyed (hit on units in 5cm)"
+        },
+        {
+          "id": "librarian",
+          "name": "Librarian",
+          "type": "CH",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Smite",
+              "range": "(15cm)",
+              "firepower": "Small Arms, MW +1A"
+            },
+            {
+              "name": "Power Weapon",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW +1A"
+            }
+          ],
+          "notes": [
+            "Inv Save",
+            "Leader"
+          ],
+          "raw_notes": "Inv Save, Leader"
+        },
+        {
+          "id": "land_raider",
+          "name": "Land Raider",
+          "type": "AV",
+          "speed": "25cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "2 x Twin Lascannon",
+              "range": "45cm",
+              "firepower": "AT4+"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP4+"
+            }
+          ],
+          "notes": [
+            "Reinforced armour",
+            "Thick rear armour",
+            "Transport"
+          ],
+          "raw_notes": "Reinforced armour, Thick rear armour, Transport"
+        },
+        {
+          "id": "land_speeder",
+          "name": "Land Speeder",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Multi-Melta",
+              "range": "15cm",
+              "firepower": "MW5+, Small Arms MW"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Scout"
+          ],
+          "raw_notes": "Skimmer, Scout"
+        },
+        {
+          "id": "land_speeder_tornado",
+          "name": "Land Speeder Tornado",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Assault Cannon",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Scout"
+          ],
+          "raw_notes": "Skimmer, Scout"
+        },
+        {
+          "id": "land_speeder_typhoon",
+          "name": "Land Speeder Typhoon",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Typhoon Missiles",
+              "range": "45cm",
+              "firepower": "AP3+/AT5+"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Scout"
+          ],
+          "raw_notes": "Skimmer, Scout"
+        },
+        {
+          "id": "predator_annihilator",
+          "name": "Predator Annihilator",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Lascannon",
+              "range": "45cm",
+              "firepower": "AT4+"
+            },
+            {
+              "name": "2 x Lascannon",
+              "range": "45cm",
+              "firepower": "AT5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "predator_destructor",
+          "name": "Predator Destructor",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Autocannon",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "2 x Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "razorback",
+          "name": "Razorback",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP4+",
+              "choice_group": "or"
+            },
+            {
+              "name": "Twin Lascannon",
+              "range": "45cm",
+              "firepower": "AT4+",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Transport"
+          ],
+          "raw_notes": "Transport"
+        },
+        {
+          "id": "rhino",
+          "name": "Rhino",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Storm Bolter",
+              "range": "15cm",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Transport"
+          ],
+          "raw_notes": "Transport"
+        },
+        {
+          "id": "scout",
+          "name": "Scout",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Shotgun",
+              "range": "15cm",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Scout",
+            "Infiltrate"
+          ],
+          "raw_notes": "Scout, Infiltrate"
+        },
+        {
+          "id": "strike_cruiser",
+          "name": "Strike Cruiser",
+          "type": "Spaceship",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "5BP, MW"
+            }
+          ],
+          "notes": [
+            "Transport (20 units + vehicles + 6 Thunderhawks)"
+          ],
+          "raw_notes": ""
+        },
+        {
+          "id": "supreme_commander",
+          "name": "Supreme Commander",
+          "type": "CH",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Power Weapon",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Supreme Commander",
+            "Inv Save"
+          ],
+          "raw_notes": "Supreme Commander, Inv Save"
+        },
+        {
+          "id": "tactical",
+          "name": "Tactical",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Bolters",
+              "range": "15cm",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Missile Launcher",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "terminator",
+          "name": "Terminator",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Storm Bolter",
+              "range": "15cm",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "2 x Assault Cannon",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+"
+            },
+            {
+              "name": "Power Weapon",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Reinforced armour",
+            "Thick rear armour",
+            "Teleport"
+          ],
+          "raw_notes": "Reinforced armour, Thick rear armour, Teleport"
+        },
+        {
+          "id": "thunderhawk",
+          "name": "Thunderhawk",
+          "type": "WE",
+          "speed": "Bomber",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Battle Cannon",
+              "range": "75cm",
+              "firepower": "AP4+/AT4+ FxF"
+            },
+            {
+              "name": "2 x Twin Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP4+/AA5+ FxF"
+            },
+            {
+              "name": "Twin Heavy Bolter",
+              "range": "15cm",
+              "firepower": "AP4+/AA5+ Right Arc"
+            },
+            {
+              "name": "Twin Heavy Bolter",
+              "range": "15cm",
+              "firepower": "AP4+/AA5+ Left Arc"
+            }
+          ],
+          "notes": [
+            "Planetfall",
+            "Reinforced Armour",
+            "Transport",
+            "DC 2",
+            "Crit - Destroyed"
+          ],
+          "raw_notes": "Planetfall, Reinforced Armour, Transport DC 2, Crit - Destroyed"
+        },
+        {
+          "id": "vindicator",
+          "name": "Vindicator",
+          "type": "AV",
+          "speed": "25cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Demolisher",
+              "range": "30cm",
+              "firepower": "AP3+/AT4+ Ignore Cover"
+            }
+          ],
+          "notes": [
+            "Walker"
+          ],
+          "raw_notes": "Walker"
+        },
+        {
+          "id": "whirlwind",
+          "name": "Whirlwind",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Whirlwind",
+              "range": "45cm",
+              "firepower": "1BP, Indirect Fire"
+            }
+          ],
+          "notes": [
+            "Indirect Fire"
+          ],
+          "raw_notes": "indirect Fire"
+        },
+        {
+          "id": "marauder_bomber",
+          "name": "Marauder Bomber",
+          "type": "AC",
+          "speed": "Bomber",
+          "armour": "3+",
+          "cc": null,
+          "ff": null,
+          "initiative": "2+",
+          "weapons": [
+            {
+              "name": "2 x Twin Heavy Bolters",
+              "range": "15cm",
+              "firepower": "AA5+"
+            },
+            {
+              "name": "Twin Lascannon",
+              "range": "45cm",
+              "firepower": "AT4+/AA4+ FxF"
+            },
+            {
+              "name": "Bomb Racks",
+              "range": "15cm",
+              "firepower": "3BP FxF"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "thunderbolt",
+          "name": "Thunderbolt",
+          "type": "AC",
+          "speed": "Fighter Bomber",
+          "armour": "6+",
+          "cc": null,
+          "ff": null,
+          "initiative": "2+",
+          "weapons": [
+            {
+              "name": "Storm Bolter",
+              "range": "15cm",
+              "firepower": "AP4+/AA5+ FxF"
+            },
+            {
+              "name": "Multilaser",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+/AA5+ FxF"
+            },
+            {
+              "name": "Underwing Rockets",
+              "range": "30cm",
+              "firepower": "AT4+ FxF"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "reaver_titan",
+          "name": "Reaver Titan",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "3+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "2 x Turbo-laser Destructors",
+              "range": "60cm",
+              "firepower": "4 x AP5+/AT3+ Fwd"
+            },
+            {
+              "name": "Rocket Launcher",
+              "range": "60cm",
+              "firepower": "3BP FxF"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "DC 6",
+            "4 Void Shields",
+            "Crit: see Titan critical table"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker DC 6, 4 Void Shields - Crit: see Titan critical table"
+        },
+        {
+          "id": "warhound_titan",
+          "name": "Warhound Titan",
+          "type": "WE",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": "4+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Vulcan Mega-Bolter",
+              "range": "45cm",
+              "firepower": "4 x AP3+/AT5+ Fwd"
+            },
+            {
+              "name": "Plasma Blastgun",
+              "range": "45cm",
+              "firepower": "2 x MW2+ Slow Firing, Fwd"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "DC 3",
+            "2 Void Shields",
+            "Crit: 1 Dam, D6cm stagger"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker DC3, 2 Void Shields - Crit: 1 Dam, D6cm stagger"
+        },
+        {
+          "id": "warlord_titan",
+          "name": "Warlord Titan",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "2+",
+          "ff": "3+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "2 x Turbo-laser Destructors",
+              "range": "60cm",
+              "firepower": "4 x AP5+/AT3+ FxF"
+            },
+            {
+              "name": "Gatling Blaster",
+              "range": "60cm",
+              "firepower": "4 x AP4+/AT4+ Fwd"
+            },
+            {
+              "name": "Volcano Cannon",
+              "range": "90cm",
+              "firepower": "MW2+, TK(D3) Fwd"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "Thick Rear Armour",
+            "DC 8",
+            "6 Void Shields",
+            "Crit: see Titan critical table"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker, Thick Rear Armour DC 8, 6 Void Shields - Crit: see Titan critical table"
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "they_shall_know_no_fear",
+          "name": "They Shall Know No Fear",
+          "text": "It takes two blast markers to suppress a Space Marine unit. Space Marine formations are only broken if they have two blast markers per unit. Space Marine formations count as having half the number of blast markers (rounding down to a minimum of one) for assault resolution purposes. Broken formations receive one blast marker per unit when rallying. Space Marine Leaders remove two blast markers when rallying."
+        },
+        {
+          "id": "superior_tactics",
+          "name": "Superior Tactics",
+          "text": "The Space Marine army is a highly flexible and tactical army. Before each tournament game the Space Marine player may choose which formations with the 'plus transport' aspect are deployed in Rhinos, Drop Pods or on foot. If the formation has any units unable to deploy in Drop Pods then that option cannot be selected."
+        },
+        {
+          "id": "space_marine_transport",
+          "name": "Space Marine Transport",
+          "text": "Space Marines are a highly mobile army. Because of this, the points cost of a detachment usually includes enough Rhino transport vehicles to transport it and any upgrades that have been taken. The number of Rhinos will always be the minimum needed to carry the formation; you can't take extras along to cover any losses! Note that many formations don't receive Rhinos, usually because they can't fit into them. Detachments that come with Rhinos will be noted as having 'plus transport' in the units section of the army list. To work out a formation's transport: Add any infantry upgrades to the formation. Add Land Raiders to the formation. Add Razorbacks to the formation, up to the number of Infantry units not transportable by Land Raiders. If there are still infantry units in the formation without transport add the minimum number of Rhinos required for all units in the formation to be transported. Note - Terminators and Dreadnoughts take up 2 transport spaces each in aircraft"
+        },
+        {
+          "id": "titan_critical",
+          "name": "Titan Critical",
+          "text": "Roll D6 in the end phase for each critical: 1 Titan Destroyed; 2-3 One additional point of damage; 4+ Repaired with no damage. If the titan explodes any units in 5cm are hit on a 5+ (Reaver) or 4+ (Warlord)"
+        },
+        {
+          "id": "transport_capacity",
+          "name": "Transport Capacity",
+          "text": "Battle Barge: Sixty Tactical, Assault, Devastator, Scout, Attack Bike, Bike, Terminator or Dreadnought units. Plus sixty Rhinos, Land Raiders, Razorbacks, Hunters, Whirlwinds, Predators or Vindicators plus nine Thunderhawks and enough drop pods or landing craft to carry any other units on board. Drop Pod: Tactical, Devastator and Dreadnought units may enter play in Drop pods. Landing Craft: Twelve Tactical, Assault, Devastator, Scout, Attack Bike, Bike, Terminator or Dreadnought units. Plus four Land Raiders or six of the following Rhino, Razorback, Hunter, Whirlwind, Predator or Vindicator. Land Raider: One Terminator or Two Tactical, Devastator or Scout units. Razorback: One Tactical, Devastator or Scout units. Rhino: Two Tactical, Devastator or Scout units. Strike Cruiser: Twenty Tactical, Assault, Devastator, Scout, Attack Bike, Bike, Terminator or Dreadnought units, plus twenty Rhinos, Land Raiders, Razorbacks, Hunters, Whirlwinds, Predators or Vindicators, plus six Thunderhawks and enough drop pods or landing craft to carry other units on board. Thunderhawk: Eight Tactical, Assault, Devastator, Scout, Attack Bike, Bike, Terminator or Dreadnought units."
+        }
+      ]
+    }
+  }
+}

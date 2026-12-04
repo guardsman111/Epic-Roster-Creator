@@ -1,0 +1,745 @@
+{
+  "codex": "Ghazgkhull Mag Uruk Thraka's War Horde (Epic UK)",
+  "version_date": "230226",
+  "versions": {
+    "og": {
+      "label": "Ghazgkhull's War Horde (230226)",
+      "strategy_rating": 3,
+      "initiative": "3+",
+      "units": [
+        {
+          "id": "ork_warlord",
+          "name": "Ork Warlord",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Massive Choppas",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Supreme Commander"
+          ],
+          "raw_notes": "Supreme Commander"
+        },
+        {
+          "id": "ork_oddboyz",
+          "name": "Ork Oddboyz",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Supa-Zzap Gun",
+              "range": "60cm",
+              "firepower": "MW3+, TK (D3)",
+              "choice_group": "or"
+            },
+            {
+              "name": "Soopagun",
+              "range": "60cm",
+              "firepower": "2BP, MW",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "May be added to Gunwagon, Gunfortress or Big Gunz unit",
+            "Upgrades Big Gun to Supa-Zzap Gun or Soopagun",
+            "Or add to a Gunfortress or Battlefortress for D3+1 powerfields"
+          ],
+          "raw_notes": "May be added to Gunwagon, Gunfortress or Big Gunz unit. Upgrades Big Gun to Supa-Zzap Gun or Soopagun. Or add to a Gunfortress or Battlefortress for D3+1 powerfields."
+        },
+        {
+          "id": "ork_nobz",
+          "name": "Ork Nobz",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Shootas",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "2 x Big Shootas",
+              "range": "30cm",
+              "firepower": "AP6+/AT6+"
+            },
+            {
+              "name": "Big Choppas",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +1A"
+            }
+          ],
+          "notes": [
+            "Leader"
+          ],
+          "raw_notes": "Leader"
+        },
+        {
+          "id": "ork_boyz",
+          "name": "Ork Boyz",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "6+",
+          "cc": "4+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Shootas",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Big Shootas",
+              "range": "30cm",
+              "firepower": "AP6+/AT6+"
+            },
+            {
+              "name": "Choppas",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "grotz",
+          "name": "Grotz",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Shootas",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "No blast markers for Grotz units that are killed; don't count Grotz units that are lost in assault."
+          ],
+          "raw_notes": "No blast markers for Grotz units that are killed; don't count Grotz units that are lost in assault."
+        },
+        {
+          "id": "ork_stormboyz",
+          "name": "Ork Stormboyz",
+          "type": "Inf",
+          "speed": "30cm",
+          "armour": "6+",
+          "cc": "4+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Shootas",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Choppas",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Jump Packs",
+            "Scouts"
+          ],
+          "raw_notes": "Jump Packs, Scouts"
+        },
+        {
+          "id": "ork_kommandos",
+          "name": "Ork Kommandos",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "6+",
+          "cc": "4+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Shootas",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Big Shootas",
+              "range": "30cm",
+              "firepower": "AP6+/AT6+"
+            },
+            {
+              "name": "Choppas",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "Scouts"
+          ],
+          "raw_notes": "Infiltrators, Scouts"
+        },
+        {
+          "id": "ork_big_gunz",
+          "name": "Ork Big Gunz",
+          "type": "Inf",
+          "speed": "10cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Big Gun",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "ork_warbikes",
+          "name": "Ork Warbikes",
+          "type": "Inf",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Twin Sawn-off Big Shootas",
+              "range": "15cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Mounted"
+          ],
+          "raw_notes": "Mounted"
+        },
+        {
+          "id": "ork_buggies_wartraks",
+          "name": "Ork Buggies / Wartraks",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Big Shootas",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "ork_skorcha",
+          "name": "Ork Skorcha",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Skorcha",
+              "range": "15cm",
+              "firepower": "AP4+, Ignore Cover"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "ork_deth_kopta",
+          "name": "Ork Deth Kopta",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Big Shootas",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "ork_battlewagonz",
+          "name": "Ork Battlewagonz",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "2 x Twin Big Shootas",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [
+            "Transport (up to two: Boyz, Kommandos, Nobz. One unit transported may be a Big Gunz. May carry one Grotz in addition to any other units)."
+          ],
+          "raw_notes": "Transport (up to two: Boyz, Kommandos, Nobz. One unit transported may be a Big Gunz. May carry one Grotz in addition to any other units)."
+        },
+        {
+          "id": "ork_gunwagonz",
+          "name": "Ork Gunwagonz",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Big Gun",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Transport (one: Boyz, Kommandos, Nobz, Big Gunz)."
+          ],
+          "raw_notes": "Transport (one: Boyz, Kommandos, Nobz, Big Gunz)."
+        },
+        {
+          "id": "ork_flakwagonz",
+          "name": "Ork Flakwagonz",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "2 x Flak Gun",
+              "range": "30cm",
+              "firepower": "AP6+/AT6+/AA6+"
+            }
+          ],
+          "notes": [
+            "Transport (one: Boyz, Kommandos, Nobz, Big Gunz)."
+          ],
+          "raw_notes": "Transport (one: Boyz, Kommandos, Nobz, Big Gunz)."
+        },
+        {
+          "id": "ork_killa_kan",
+          "name": "Ork Killa Kan",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Big Shootas",
+              "range": "30cm",
+              "firepower": "AP6+/AT6+"
+            },
+            {
+              "name": "Kombat Klaws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Walker"
+          ],
+          "raw_notes": "Walker"
+        },
+        {
+          "id": "ork_dreadnought",
+          "name": "Ork Dreadnought",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "2 x Big Shootas",
+              "range": "30cm",
+              "firepower": "AP6+/AT6+"
+            },
+            {
+              "name": "Kombat Klaws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Walker"
+          ],
+          "raw_notes": "Walker"
+        },
+        {
+          "id": "ork_stompa",
+          "name": "Ork Stompa",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "2-3 Big Gun",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+"
+            },
+            {
+              "name": "0-1 Kombat 'Ammer",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+",
+              "choice_group": "and"
+            },
+            {
+              "name": "0-1 Kombat 'Ammer",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Walker",
+            "May be armed with 3 Big Gun or 2 Big Gun and 1 Kombat 'Ammer."
+          ],
+          "raw_notes": "Reinforced Armour, Walker. May be armed with 3 Big Gun or 2 Big Gun and 1 Kombat 'Ammer."
+        },
+        {
+          "id": "ork_battlefortress",
+          "name": "Ork Battlefortress",
+          "type": "WE",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "4 x Twin Big Shootas",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Big Gun",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Transport (up to eight: Boyz, Kommandos, Nobz. One unit transported may be a Big Gunz. May carry four Grotz in addition to any other units).",
+            "Dam Cap: 3",
+            "Crit: Destroyed, flips D6cm in random direction hitting anything it lands on."
+          ],
+          "raw_notes": "Transport (up to eight: Boyz, Kommandos, Nobz. One unit transported may be a Big Gunz. May carry four Grotz in addition to any other units). Dam Cap: 3, Crit: Destroyed, flips D6cm in random direction hitting anything it lands on."
+        },
+        {
+          "id": "ork_gunfortress",
+          "name": "Ork Gunfortress",
+          "type": "WE",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "5 x Twin Big Shootas",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "3 x Big Gun",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Transport (up to four: Boyz, Kommandos, Nobz. One unit transported may be a Big Gunz. May carry four Grotz in addition to any other units).",
+            "Dam Cap: 3",
+            "Crit: Destroyed, flips D6cm in random direction hitting anything it lands on."
+          ],
+          "raw_notes": "Transport (up to four: Boyz, Kommandos, Nobz. One unit transported may be a Big Gunz. May carry four Grotz in addition to any other units). Dam Cap: 3, Crit: Destroyed, flips D6cm in random direction hitting anything it lands on."
+        },
+        {
+          "id": "ork_fighta_bommers",
+          "name": "Ork Fighta-Bommers",
+          "type": "AC",
+          "speed": "Fighter-Bomber",
+          "armour": "6+",
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Heavy Shootas",
+              "range": "15cm",
+              "firepower": "AP5+/AA5+"
+            },
+            {
+              "name": "Tankbusta Rokkits",
+              "range": "30cm",
+              "firepower": "AT4+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "ork_landa",
+          "name": "Ork Landa",
+          "type": "AC - WE",
+          "speed": "Bomber",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Gun Turrets",
+              "range": "15cm",
+              "firepower": "D6+3 x AP5+/AA6+"
+            },
+            {
+              "name": "2 x Tankbusta Rokkits",
+              "range": "30cm",
+              "firepower": "AT4+, FF Arc"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Transport (up to ten: Boyz, Kommandos, Stormboyz, Nobz, Warbikes, Buggies/Wartraks, Skorchas, Deth Koptas, Killa Kans, Dreadnoughts. Light vehicles and Dreadnoughts count as two units. May also carry four additional Grotz).",
+            "Dam Cap: 3",
+            "Crit: Destroyed, all onboard destroyed."
+          ],
+          "raw_notes": "Reinforced Armour Transport (up to ten: Boyz, Kommandos, Stormboyz, Nobz, Warbikes, Buggies/Wartraks, Skorchas, Deth Koptas, Killa Kans, Dreadnoughts. Light vehicles and Dreadnoughts count as two units. May also carry four additional Grotz). Dam Cap: 3, Crit: Destroyed, all onboard destroyed."
+        },
+        {
+          "id": "ork_kill_kroozer",
+          "name": "Ork Kill Kroozer",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "D6+1BP, MW"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "ork_battle_kroozer",
+          "name": "Ork Battle Kroozer",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "D6+3BP, MW"
+            }
+          ],
+          "notes": [
+            "Transport (up to twelve Ork Landas plus troops)",
+            "Slow and Steady may not be used on the first or second turn."
+          ],
+          "raw_notes": "Transport (up to twelve Ork Landas plus troops). Slow and Steady may not be used on the first or second turn."
+        },
+        {
+          "id": "ork_supa_stompa",
+          "name": "Ork Supa-Stompa",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Gaze of Mork",
+              "range": "30cm",
+              "firepower": "MW4+, TK (1)"
+            },
+            {
+              "name": "2-3 Soopagun",
+              "range": "60cm",
+              "firepower": "2BP, MW, FF Arc"
+            },
+            {
+              "name": "0-1 Mega-choppa",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+, FF Arc",
+              "choice_group": "and"
+            },
+            {
+              "name": "0-1 Mega-choppa",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(D3), +1A",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "May have 3 Soopagun or 2 Soopagun and 1 Mega-choppa.",
+            "Dam Cap: 4",
+            "Powerfields: D3",
+            "Crit: Head blown off. Suffers -1 on to hit rolls. Further criticals cause extra point of damage."
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker May have 3 Soopagun or 2 Soopagun and 1 Mega-choppa. Dam Cap: 4, Powerfields: D3, Crit: Head blown off. Suffers -1 on to hit rolls. Further criticals cause extra point of damage."
+        },
+        {
+          "id": "ork_gargant",
+          "name": "Ork Gargant",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Gaze of Mork",
+              "range": "30cm",
+              "firepower": "MW4+, TK (1)"
+            },
+            {
+              "name": "2-3 Soopagun",
+              "range": "60cm",
+              "firepower": "2BP, MW, FF Arc"
+            },
+            {
+              "name": "0-1 Supa-Zzap gun",
+              "range": "60cm",
+              "firepower": "MW3+, TK(D3), FF Arc"
+            },
+            {
+              "name": "0-1 Mega-choppa",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+, FF Arc",
+              "choice_group": "and"
+            },
+            {
+              "name": "0-1 Mega-choppa",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(D3), +1A",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "May have 3 Soopagun or 2 Soopagun and either 1 Supa-Zzap or 1 Mega-choppa.",
+            "Dam Cap: 8",
+            "Powerfields: D3+3",
+            "Crit: Fire. Roll D6 for each fire. On a 1 a second fire starts. On a 5+ the fire is put out. Any fire not put out causes one point of damage."
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker May have 3 Soopagun or 2 Soopagun and either 1 Supa-Zzap or 1 Mega-choppa. Dam Cap: 8, Powerfields: D3+3, Crit: Fire. Roll D6 for each fire. On a 1 a second fire starts. On a 5+ the fire is put out. Any fire not put out causes one point of damage."
+        },
+        {
+          "id": "ork_great_gargant",
+          "name": "Ork Great Gargant",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Gaze of Mork",
+              "range": "30cm",
+              "firepower": "MW4+, TK (1)"
+            },
+            {
+              "name": "2 x Big Gun",
+              "range": "45cm",
+              "firepower": "AP5+/AT5+"
+            },
+            {
+              "name": "Soopagun",
+              "range": "60cm",
+              "firepower": "2BP, MW, FF Arc"
+            },
+            {
+              "name": "1-2 Twin Soopaguns",
+              "range": "60cm",
+              "firepower": "3BP, MW, FF Arc"
+            },
+            {
+              "name": "0-1 Lifta-Droppa",
+              "range": "60cm",
+              "firepower": "MW3+, TK(D3), FF Arc",
+              "choice_group": "and"
+            },
+            {
+              "name": "0-1 Lifta-Droppa",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(D3), +1A",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "May have 2 Twin Soopaguns or 1 Twin Soopaguns and 1 Lifta-Droppa.",
+            "Dam Cap: 12",
+            "Powerfields: D6+6",
+            "Crit: Fire. Roll D6 for each fire. On a 1 a second fire starts. On a 5+ the fire is put out. Any fire not put out causes one point of damage."
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker May have 2 Twin Soopaguns or 1 Twin Soopaguns and 1 Lifta-Droppa. Dam Cap: 12, Powerfields: D6+6, Crit: Fire. Roll D6 for each fire. On a 1 a second fire starts. On a 5+ the fire is put out. Any fire not put out causes one point of damage."
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "mob_rule",
+          "name": "Mob Rule",
+          "text": "Orks believe that as long as there are a bunch of them still fighting together (slightly more than they can count up to is ideal!) then there's always a chance that they'll prevail, no matter the odds. To represent this, Ork formations with more than five units, not including Grotz or Big Gunz units, receive a +1 modifier to any rally rolls they make, and formations with more than ten such units receive a +2 modifier. For the purposes of this rule, war engines count each point of starting damage capacity as a unit."
+        },
+        {
+          "id": "power_of_the_waaagh",
+          "name": "Power of the Waaagh!",
+          "text": "Orks are not noted for their organizational abilities, and thus usually have a pretty low initiative rating. However, if there is one thing that will galvanize an Ork warband, it's the thought of a good punchup! Because of this, Ork formations that are attempting to take an engage or double action receive a +2 modifier to their action test roll. Ork flyboyz similarly relish the chance to shoot things up, and receive a +2 modifier to their action test roll when attempting to carry out interception or ground attack actions."
+        },
+        {
+          "id": "ork_warlord",
+          "name": "Ork Warlord",
+          "text": "Every Ork army must include a supreme commander character called a Warlord. The Warlord character is free; you don't have to pay any points for it. If the army includes any Great Gargants, then the Warlord must be placed in one of them. If there are no Great Gargants in the army then the Warlord will join a Nob unit or a Gargant. If there are no Great Gargants, Gargants or Nobz units in the army then the Warlord may be added to any unit."
+        },
+        {
+          "id": "powerfields",
+          "name": "Powerfields",
+          "text": "Some Ork vehicles and war engines are protected by banks of power fields. The number each vehicle or war engine has is noted on its datasheet. Each powerfield will automatically stop one point of damage and then go down. Do not make armour saves for damage stopped by powerfields, or allocate blast markers. Once all of the powerfields have been knocked down, the Ork vehicle or war engine may be damaged normally and you may make saving throws against any hits that are scored. Hits from close combat ignore powerfields but units using their firefight values must first knock down any powerfields before they can damage the Ork vehicle or war engine."
+        }
+      ]
+    }
+  }
+}

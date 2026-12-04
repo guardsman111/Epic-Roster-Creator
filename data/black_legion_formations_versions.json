@@ -1,0 +1,616 @@
+{
+  "codex": "Black Legion (Epic UK)",
+  "version_date": "210826",
+  "versions": {
+    "og": {
+      "label": "Black Legion (210826)",
+      "global_rules": [
+        "A maximum of up to a third of the points available to the army may be spent on Aircraft, Spacecraft, War Engines and Titans.",
+        "Up to one Elite Formation may be taken for each Black Legion Retinue taken.",
+        "Up to two Support Formations may be taken for each Black Legion core formation taken.",
+        "Up to four allowed upgrades may be taken by each formation, each different allowed upgrade may be taken once."
+      ],
+      "army_limits": {
+        "max_upgrades_per_formation": 4,
+        "max_support_per_core": 2,
+        "max_special_points_fraction": 0.3333333333333333
+      },
+      "categories": {
+        "black_legion_core_formations": {
+          "name": "Black Legion Core Formations",
+          "formations": [
+            {
+              "id": "black_legion_retinue",
+              "name": "Black Legion Retinue",
+              "points_cost": 275,
+              "base_units": [
+                {
+                  "unit": "Chaos Space Marine Lord",
+                  "count": 1
+                },
+                {
+                  "unit": "Chaos Space Marine",
+                  "count": 8
+                }
+              ],
+              "allowed_upgrades": [
+                "warlord",
+                "champion",
+                "land_raiders",
+                "land_raiders_pair",
+                "vindicators",
+                "cult_marines",
+                "daemon_prince",
+                "daemonic_pact",
+                "defilers",
+                "dreadclaws",
+                "dreadnoughts",
+                "havocs",
+                "icon_bearer",
+                "obliterators",
+                "rhinos"
+              ]
+            },
+            {
+              "id": "armoured_company",
+              "name": "Armoured Company",
+              "points_cost": 175,
+              "base_units": [
+                {
+                  "unit": "Chaos Space Marine Predator",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "vindicators",
+                "defilers",
+                "armoured_company_add_predators",
+                "armoured_company_replace_land_raiders"
+              ]
+            }
+          ]
+        },
+        "black_legion_elite_formations": {
+          "name": "Black Legion Elite Formations",
+          "notes": "Up to one for each Black Legion Retinue taken.",
+          "formations": [
+            {
+              "id": "chaos_space_marine_terminators",
+              "name": "Chaos Space Marine Terminators",
+              "points_cost": 225,
+              "base_units": [
+                {
+                  "unit": "Chaos Space Marine Lord",
+                  "count": 1
+                },
+                {
+                  "unit": "Chaos Space Marine Terminators",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "champion",
+                "daemonic_pact",
+                "daemon_prince",
+                "dreadnoughts",
+                "defilers",
+                "icon_bearer",
+                "land_raiders",
+                "land_raiders_pair",
+                "obliterators",
+                "warlord",
+                "terminator_add_terminators",
+                "terminator_teleport"
+              ]
+            },
+            {
+              "id": "chaos_space_marine_chosen",
+              "name": "Chaos Space Marine Chosen",
+              "points_cost": 125,
+              "base_units": [
+                {
+                  "unit": "Chaos Space Marine Chosen",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "daemonic_pact",
+                "dreadclaws",
+                "dreadnoughts",
+                "rhinos"
+              ]
+            }
+          ]
+        },
+        "black_legion_support_formations": {
+          "name": "Black Legion Support Formations",
+          "notes": "Up to two for each Black Legion core formation taken.",
+          "formations": [
+            {
+              "id": "bike_company",
+              "name": "Bike Company",
+              "points_cost": 300,
+              "base_units": [
+                {
+                  "unit": "Chaos Space Marine Lord",
+                  "count": 1
+                },
+                {
+                  "unit": "Chaos Space Marine Bikes",
+                  "count": 8
+                }
+              ],
+              "allowed_upgrades": [
+                "daemonic_pact",
+                "icon_bearer",
+                "warlord"
+              ]
+            },
+            {
+              "id": "chaos_space_marine_havocs",
+              "name": "Chaos Space Marine Havocs",
+              "points_cost": 225,
+              "base_units": [
+                {
+                  "unit": "Chaos Space Marine Lord",
+                  "count": 1
+                },
+                {
+                  "unit": "Chaos Space Marine Havocs",
+                  "count": 4
+                },
+                {
+                  "unit": "Chaos Space Marine Rhino",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": [
+                "champion",
+                "daemonic_pact",
+                "daemon_prince",
+                "dreadnoughts",
+                "icon_bearer",
+                "havocs_replace_rhinos_land_raiders"
+              ]
+            },
+            {
+              "id": "defiler_assault_pack",
+              "name": "Defiler Assault Pack",
+              "points_cost": 275,
+              "base_units": [
+                {
+                  "unit": "Chaos Defiler",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "raptor_cult",
+              "name": "Raptor Cult",
+              "points_cost": 175,
+              "base_units": [
+                {
+                  "unit": "Chaos Space Marine Lord",
+                  "count": 1
+                },
+                {
+                  "unit": "Chaos Raptors",
+                  "count": 4
+                }
+              ],
+              "allowed_upgrades": [
+                "daemonic_pact",
+                "warlord",
+                "raptor_add_raptors"
+              ]
+            }
+          ]
+        },
+        "aircraft_spacecraft_war_engines_and_titans": {
+          "name": "Aircraft, Spacecraft, War Engines and Titans",
+          "notes": "A maximum of up to a third of the points available to the army may be spent on Aircraft, Spacecraft, War Engines and Titans.",
+          "formations": [
+            {
+              "id": "hellblade_flight",
+              "name": "Hellblade Flight",
+              "points_cost": 200,
+              "base_units": [
+                {
+                  "unit": "Chaos Hellblade Fighter",
+                  "count": 3
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "helltalon_flight",
+              "name": "Helltalon Flight",
+              "points_cost": 225,
+              "base_units": [
+                {
+                  "unit": "Chaos Helltalon Fighter Bomber",
+                  "count": 2
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "spacecraft",
+              "name": "0-1 Spacecraft",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "options": [
+                {
+                  "description": "One Devastation Class Cruiser",
+                  "points_cost": 150,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Devastation Class Cruiser",
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "description": "One Despoiler Class Battleship",
+                  "points_cost": 250,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Despoiler Class Battleship",
+                      "count": 1
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "decimators",
+              "name": "Decimators",
+              "options": [
+                {
+                  "description": "One Chaos Decimator",
+                  "points_cost": 225,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Decimator",
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "description": "Two Chaos Decimators",
+                  "points_cost": 450,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Decimator",
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "description": "Three Chaos Decimators",
+                  "points_cost": 675,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Decimator",
+                      "count": 3
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "death_wheels",
+              "name": "Death Wheels",
+              "options": [
+                {
+                  "description": "One Chaos Death Wheel",
+                  "points_cost": 275,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Death Wheel",
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "description": "Two Chaos Death Wheels",
+                  "points_cost": 550,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Death Wheel",
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "description": "Three Chaos Death Wheels",
+                  "points_cost": 825,
+                  "base_units": [
+                    {
+                      "unit": "Chaos Death Wheel",
+                      "count": 3
+                    }
+                  ]
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "feral_titan",
+              "name": "Feral Titan",
+              "points_cost": 275,
+              "base_units": [
+                {
+                  "unit": "Chaos Feral Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "ravager_titan",
+              "name": "Ravager Titan",
+              "points_cost": 650,
+              "base_units": [
+                {
+                  "unit": "Chaos Ravager Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "banelord_titan",
+              "name": "Banelord Titan",
+              "points_cost": 800,
+              "base_units": [
+                {
+                  "unit": "Chaos Banelord Titan",
+                  "count": 1
+                }
+              ],
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "daemons_of_chaos": {
+          "name": "Daemons of Chaos",
+          "notes": "Daemonic summoning pool.",
+          "formations": [
+            {
+              "id": "lesser_daemon_pool",
+              "name": "Lesser Daemon Pool",
+              "points_cost": 15,
+              "base_units": [
+                {
+                  "unit": "Daemonic Beasts - Lesser Daemons",
+                  "count": 1
+                }
+              ],
+              "special_rules": "Add any number of Lesser Daemons at 15 points each",
+              "allowed_upgrades": []
+            },
+            {
+              "id": "greater_daemon_pool",
+              "name": "Greater Daemon Pool",
+              "points_cost": 50,
+              "base_units": [
+                {
+                  "unit": "Bloodthirster - Greater Daemon of Khorne",
+                  "count": 1
+                }
+              ],
+              "special_rules": "Add any number of Greater Daemons at 50 points each",
+              "allowed_upgrades": []
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "warlord": {
+          "name": "0-1 Warlord",
+          "unit": "Chaos Space Marine Warlord",
+          "replaces_unit": "Chaos Space Marine Lord",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Replace one Chaos Space Marine Lord character with a Chaos Space Marine Warlord character"
+        },
+        "champion": {
+          "name": "Champion",
+          "unit": "Chaos Space Marine Champion",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Add one Chaos Space Marine Champion character associated with the formations faction"
+        },
+        "land_raiders": {
+          "name": "Land Raiders",
+          "unit": "Chaos Space Marine Land Raider",
+          "min_count": 1,
+          "max_count": 8,
+          "points_per_unit": 75,
+          "total_points": null,
+          "description": "Add up to Eight Chaos Space Marine Land Raiders (75 each OR two for 125)"
+        },
+        "land_raiders_pair": {
+          "name": "Two Land Raiders",
+          "unit": "Chaos Space Marine Land Raider",
+          "min_count": 2,
+          "max_count": 2,
+          "points_per_unit": null,
+          "total_points": 125,
+          "description": "Add two Chaos Space Marine Land Raiders for 125 points"
+        },
+        "vindicators": {
+          "name": "Vindicators",
+          "unit": "Chaos Space Marine Vindicator",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add up to three Chaos Space Marine Vindicators"
+        },
+        "cult_marines": {
+          "name": "Cult Marines",
+          "unit": [
+            "Berzerkers",
+            "Noise Marines",
+            "Plague Marines",
+            "Thousand Sons"
+          ],
+          "min_count": 4,
+          "max_count": 4,
+          "points_per_unit": null,
+          "total_points": 150,
+          "description": "Add Four units belonging to the Cult associated with the Retinues faction as follows: Berzerkers (Khorne), Noise Marines (Slaanesh), Plague Marines (Nurgle), Thousand Sons (Tzeentch)"
+        },
+        "daemon_prince": {
+          "name": "Daemon Prince",
+          "unit": "Daemon Prince",
+          "replaces_unit": "Chaos Space Marine Lord",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Replace the unit in the formation that includes a Chaos Space Marine Lord or Chaos Space Marine Warlord character with a Daemon Prince unit. If a Warlord Character is replaced the Daemon Prince gains the Supreme Commander ability"
+        },
+        "daemonic_pact": {
+          "name": "Daemonic Pact",
+          "unit": "Daemonic Pact",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 25,
+          "description": "Allows the formation to summon daemons and adds 1 lesser daemon to the lesser daemon pool"
+        },
+        "defilers": {
+          "name": "Defilers",
+          "unit": "Chaos Defiler",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 65,
+          "total_points": null,
+          "description": "Add up to three Chaos Defilers"
+        },
+        "dreadclaws": {
+          "name": "Dreadclaws",
+          "unit": "Dreadclaws",
+          "min_count": 1,
+          "max_count": 20,
+          "points_per_unit": 5,
+          "total_points": null,
+          "description": "Transport the entire formation in Dreadclaws (5 each unit)"
+        },
+        "dreadnoughts": {
+          "name": "Dreadnoughts",
+          "unit": "Chaos Dreadnought",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to three Chaos Dreadnoughts"
+        },
+        "havocs": {
+          "name": "Havocs",
+          "unit": "Chaos Space Marine Havocs",
+          "min_count": 4,
+          "max_count": 4,
+          "points_per_unit": null,
+          "total_points": 150,
+          "description": "Add four Chaos Space Marine Havoc units"
+        },
+        "icon_bearer": {
+          "name": "Icon Bearer",
+          "unit": "Chaos Space Marine Icon Bearer",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 25,
+          "description": "Add one Icon Bearer character"
+        },
+        "obliterators": {
+          "name": "Obliterators",
+          "unit": "Chaos Obliterators",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 75,
+          "total_points": null,
+          "description": "Add up to three Chaos Obliterator units"
+        },
+        "rhinos": {
+          "name": "Rhinos",
+          "unit": "Chaos Space Marine Rhino",
+          "min_count": 1,
+          "max_count": 8,
+          "points_per_unit": 10,
+          "total_points": null,
+          "description": "Add up to eight Chaos Space Marine Rhinos. You must take exactly enough to carry all units in the formation after any upgrades have been added. No transport spaces may be left over if possible"
+        },
+        "armoured_company_add_predators": {
+          "name": "Additional Chaos Predators",
+          "unit": "Chaos Space Marine Predator",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "May add up to four Chaos Predators for 50 points each."
+        },
+        "armoured_company_replace_land_raiders": {
+          "name": "Chaos Land Raiders Swap",
+          "unit": "Chaos Space Marine Land Raider",
+          "replaces_unit": "Chaos Space Marine Predator",
+          "min_count": 1,
+          "max_count": 8,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "May replace any number of Chaos Predators with Chaos Land Raiders for +25 points each"
+        },
+        "terminator_add_terminators": {
+          "name": "Additional Chaos Terminators",
+          "unit": "Chaos Space Marine Terminators",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 60,
+          "total_points": null,
+          "description": "Add one or two Chaos Space Marine Terminator units for 60 points each."
+        },
+        "terminator_teleport": {
+          "name": "Teleport",
+          "unit": "Teleport",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "All Terminators may have Teleport for 50 points"
+        },
+        "havocs_replace_rhinos_land_raiders": {
+          "name": "Land Raiders Transport Swap",
+          "unit": "Chaos Space Marine Land Raider",
+          "replaces_unit": "Chaos Space Marine Rhino",
+          "min_count": 2,
+          "max_count": 2,
+          "points_per_unit": null,
+          "total_points": 125,
+          "description": "Replace two Chaos Space Marine Rhinos with two Chaos Space Marine Land Raiders for 125 points"
+        },
+        "raptor_add_raptors": {
+          "name": "Additional Chaos Raptors",
+          "unit": "Chaos Raptors",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 35,
+          "total_points": null,
+          "description": "Add one to four Chaos Raptor units for 35 points each"
+        }
+      }
+    }
+  }
+}

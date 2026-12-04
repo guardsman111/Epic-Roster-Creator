@@ -6,6 +6,21 @@ const $ = (s) => document.querySelector(s);
 const escapeHtml = (v) => String(v ?? '').replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
 
 const CODEX_CATALOGS = {
+  biel_tan: {
+    name: 'Biel-Tan Craftworld Eldar (Epic UK)',
+    formations: 'data/biel_tan_formations_versions.json',
+    units: 'data/biel_tan_units_versions.json'
+  },
+  black_legion: {
+    name: 'Black Legion (Epic UK)',
+    formations: 'data/black_legion_formations_versions.json',
+    units: 'data/black_legion_units_versions.json'
+  },
+  codex_astartes: {
+    name: 'Codex Astartes (Epic UK)',
+    formations: 'data/codex_astartes_formations_versions.json',
+    units: 'data/codex_astartes_units_versions.json'
+  },
   necrons: {
     name: 'Necrons (Epic UK)',
     formations: 'data/necron_formations_versions.json',
@@ -20,6 +35,16 @@ const CODEX_CATALOGS = {
     name: 'Tau Third Phase Expansion (Epic UK)',
     formations: 'data/tau_formations_versions.json',
     units: 'data/tau_units_versions.json'
+  },
+  tyranids: {
+    name: 'Tyranids (Epic UK)',
+    formations: 'data/tyranids_formations_versions.json',
+    units: 'data/tyranids_units_versions.json'
+  },
+  war_horde: {
+    name: "Ghazgkhull Mag Uruk Thraka's War Horde (Epic UK)",
+    formations: 'data/war_horde_formations_versions.json',
+    units: 'data/war_horde_units_versions.json'
   }
 };
 let activeCodex = 'necrons';
@@ -137,8 +162,12 @@ function findUnit(name) {
 function openFormationEye(id) {
   const f = findFormation(id);
   if (!f) return;
-  const units = (f.base_units?.length ? f.base_units : f.options?.[0]?.base_units) || [];
-  const matched = units.map(u => u.unit || u.unit_pool?.[0]).filter(Boolean).map(findUnit).filter(Boolean);
+  const names = getSelectableUnitNamesForFormation(f);
+  const matched = [];
+  names.forEach(name => {
+    const unit = findUnit(name);
+    if (unit && !matched.some(existing => existing.name === unit.name)) matched.push(unit);
+  });
   if (matched.length === 1) showUnitDialog(matched[0]);
   else showFormationDialog(f, matched);
 }
@@ -161,6 +190,11 @@ function showUnitDialog(unit) {
 
 function unitStatsHtml(unit) {
   const stats = [['Type',unit.type],['Speed',unit.speed],['Armour',unit.armour],['CC',unit.cc],['FF',unit.ff]];
+  if (unit.type === 'WE') {
+    const noteText = [unit.raw_notes, ...(unit.notes || [])].filter(Boolean).join(' ');
+    const damageMatch = noteText.match(/(?:Dam(?:age)?\s*Cap(?:acity)?|DC)\s*[:\s]*([0-9]+)/i);
+    if (damageMatch) stats.push(['DC', damageMatch[1]]);
+  }
   let weapons = '';
   if (unit.weapons?.length) {
     weapons = `<table class="weapon-table"><thead><tr><th>Weapon</th><th>Range</th><th>Firepower</th></tr></thead><tbody>${unit.weapons.map(w => `<tr><td>${escapeHtml(w.name)}</td><td>${escapeHtml(w.range || '—')}</td><td>${escapeHtml(w.firepower || '—')}</td></tr>`).join('')}</tbody></table>`;
@@ -192,7 +226,11 @@ function renderRoster() {
 
   const validation = getArmyValidation();
   const validationMessages = [];
-  if (validation.supportError) validationMessages.push(`Support formations exceed the limit: ${validation.supportCount} selected, ${validation.maxSupport} allowed.`);
+  if (validation.supportError) {
+    validationMessages.push(validation.coreCount === 0
+      ? `No core formations selected: ${validation.supportCount} support formation${validation.supportCount === 1 ? '' : 's'} requires at least one core formation (0 allowed).`
+      : `Support formations exceed the limit: ${validation.supportCount} selected, ${validation.maxSupport} allowed.`);
+  }
   if (validation.specialError) validationMessages.push(`Special formations exceed the points limit: ${validation.specialPoints} pts used, ${Math.floor(validation.maxSpecialPoints)} pts allowed.`);
   $('#armyValidation').innerHTML = validationMessages.length
     ? validationMessages.map(message => `<p class="validation-error">⚠ ${escapeHtml(message)}</p>`).join('')
@@ -240,7 +278,15 @@ function renderRoster() {
         ? `<select class="upgrade-count" data-upgrade-count="${id}" data-instance="${entry.instanceId}" aria-label="${escapeHtml(u.name)} quantity">${Array.from({length: normalized.range.max - normalized.range.min + 1}, (_, i) => normalized.range.min + i).map(quantity => `<option value="${quantity}" ${(entry.upgradeCounts?.[id] || normalized.range.min) === quantity ? 'selected' : ''}>${quantity} units</option>`).join('')}</select>`
         : '';
       const poolSelect = selected && normalized?.pool?.length
-        ? `<select class="upgrade-pool" data-upgrade-pool="${id}" data-instance="${entry.instanceId}" aria-label="${escapeHtml(u.name)} unit type">${normalized.pool.map(unitName => `<option value="${escapeHtml(unitName)}" ${(entry.upgradePoolChoices?.[id] || normalized.pool[0]) === unitName ? 'selected' : ''}>${escapeHtml(unitName)}</option>`).join('')}</select>`
+        ? (() => {
+            const maxCount = normalized.range?.max ?? normalized.quantity ?? 1;
+            const minCount = normalized.range?.min ?? 1;
+            const counts = getUpgradePoolCounts(entry, id, normalized.pool, minCount, maxCount);
+            return `<div class="pool-area upgrade-pool-area">${normalized.pool.map(name => {
+              const count = counts[name] || 0;
+              return `<div class="pool-control"><button type="button" class="pool-step" data-upgrade-pool-minus="${escapeHtml(id)}" data-pool-name="${escapeHtml(name)}" data-instance="${entry.instanceId}" aria-label="Decrease ${escapeHtml(name)}">−</button><span class="pool-value">${count}</span><button type="button" class="pool-step" data-upgrade-pool-plus="${escapeHtml(id)}" data-pool-name="${escapeHtml(name)}" data-instance="${entry.instanceId}" aria-label="Increase ${escapeHtml(name)}">＋</button><span class="pool-name">${escapeHtml(name)}</span></div>`;
+            }).join('')}</div>`;
+          })()
         : '';
       return `<div class="upgrade-row ${disabled ? 'upgrade-disabled' : ''}"><label><input type="checkbox" data-upgrade="${id}" data-instance="${entry.instanceId}" ${selected ? 'checked':''} ${disabled ? 'disabled':''}> ${escapeHtml(u.name)}</label><span>+${unitCost || 0} pts</span>${optionSelect}${quantitySelect}${poolSelect}</div>`;
     }).join('');
@@ -250,7 +296,21 @@ function renderRoster() {
     const unitChips = unitSummary.length
       ? `<div class="unit-summary" aria-label="Units in formation">${unitSummary.map(text => `<span>${escapeHtml(text)}</span>`).join('')}</div>`
       : '';
-    return `<article class="roster-card"><div class="roster-card-top"><input class="formation-name-input" data-name-instance="${entry.instanceId}" value="${escapeHtml(displayName)}" aria-label="Formation name"><span class="roster-cost">${escapeHtml(String(cost || 0))} pts</span><button class="remove-btn" data-remove="${entry.instanceId}" aria-label="Remove ${escapeHtml(displayName)}">×</button></div>${unitChips}${options}${upgrades}</article>`;
+
+    let basePools = '';
+    const poolObjects = getFormationPoolObjects(f, entry);
+    if (poolObjects.length) {
+      basePools = poolObjects.map(({ unit, key }) => {
+        const counts = getPoolCounts(entry, key, unit.unit_pool, unit.count);
+        const total = Object.values(counts).reduce((sum, value) => sum + (Number(value) || 0), 0);
+        const rows = unit.unit_pool.map(name => {
+          const count = counts[name] || 0;
+          return `<div class="pool-control"><button type="button" class="pool-step" data-pool-minus="${escapeHtml(key)}" data-pool-name="${escapeHtml(name)}" data-instance="${entry.instanceId}" aria-label="Decrease ${escapeHtml(name)}">−</button><span class="pool-value">${count}</span><button type="button" class="pool-step" data-pool-plus="${escapeHtml(key)}" data-pool-name="${escapeHtml(name)}" data-instance="${entry.instanceId}" aria-disabled="${total >= unit.count}" aria-label="Increase ${escapeHtml(name)}">＋</button><span class="pool-name">${escapeHtml(name)}</span></div>`;
+        }).join('');
+        return `<div class="pool-area"><div class="pool-heading">Choose ${unit.count} units (${total}/${unit.count})</div>${rows}</div>`;
+      }).join('');
+    }
+    return `<article class="roster-card"><div class="roster-card-top"><input class="formation-name-input" data-name-instance="${entry.instanceId}" value="${escapeHtml(displayName)}" aria-label="Formation name"><span class="roster-cost">${escapeHtml(String(cost || 0))} pts</span><button class="remove-btn" data-remove="${entry.instanceId}" aria-label="Remove ${escapeHtml(displayName)}">×</button></div>${unitChips}${basePools}${options}${upgrades}</article>`;
   }).join('');
 }
 
@@ -326,6 +386,48 @@ $('#catalog').addEventListener('click', e => {
 $('#roster').addEventListener('click', e => {
   const remove = e.target.closest('[data-remove]');
   if (remove) { roster.formations = roster.formations.filter(x => x.instanceId !== remove.dataset.remove); renderRoster(); saveState(); }
+  const minus = e.target.closest('[data-pool-minus]');
+  const plus = e.target.closest('[data-pool-plus]');
+  if (minus || plus) {
+    const control = minus || plus;
+    const entry = roster.formations.find(x => x.instanceId === control.dataset.instance);
+    if (!entry) return;
+    const f = findFormation(entry.formationId);
+    const poolKey = control.dataset.poolMinus || control.dataset.poolPlus;
+    const poolObject = getFormationPoolObjects(f, entry).find(x => x.key === poolKey);
+    if (!poolObject) return;
+    const counts = getPoolCounts(entry, poolObject.key, poolObject.unit.unit_pool, poolObject.unit.count);
+    const name = control.dataset.poolName;
+    if (minus) counts[name] = Math.max(0, (counts[name] || 0) - 1);
+    if (plus) {
+      const total = Object.values(counts).reduce((sum, value) => sum + (Number(value) || 0), 0);
+      if (total < poolObject.unit.count) counts[name] = (counts[name] || 0) + 1;
+    }
+    renderRoster();
+    saveState();
+  }
+  const upgradeMinus = e.target.closest('[data-upgrade-pool-minus]');
+  const upgradePlus = e.target.closest('[data-upgrade-pool-plus]');
+  if (upgradeMinus || upgradePlus) {
+    const control = upgradeMinus || upgradePlus;
+    const entry = roster.formations.find(x => x.instanceId === control.dataset.instance);
+    if (!entry) return;
+    const upgradeId = control.dataset.upgradePoolMinus || control.dataset.upgradePoolPlus;
+    const upgrade = getFormationVersion().upgrades?.[upgradeId];
+    if (!upgrade) return;
+    const normalized = normalizeUpgrade({ ...upgrade, id: upgradeId }, entry);
+    if (!normalized?.pool?.length) return;
+    const maxCount = normalized.range?.max ?? normalized.quantity ?? 1;
+    const counts = getUpgradePoolCounts(entry, upgradeId, normalized.pool, normalized.range?.min ?? 1, maxCount);
+    const name = control.dataset.poolName;
+    if (upgradeMinus) counts[name] = Math.max(0, (counts[name] || 0) - 1);
+    if (upgradePlus) {
+      const total = Object.values(counts).reduce((sum, value) => sum + (Number(value) || 0), 0);
+      if (total < maxCount) counts[name] = (counts[name] || 0) + 1;
+    }
+    renderRoster();
+    saveState();
+  }
 });
 $('#roster').addEventListener('change', e => {
   if (e.target.dataset.upgrade) {
@@ -422,22 +524,7 @@ function openBattleView() {
 
       const unitNames = [];
       entries.forEach(entry => {
-        const entryBaseUnits = f.base_units?.length
-          ? f.base_units
-          : f.options?.[entry.optionIndex || 0]?.base_units || [];
-        entryBaseUnits.forEach(u => {
-          if (u.unit) unitNames.push(u.unit);
-          if (u.unit_pool) unitNames.push(...u.unit_pool);
-        });
-        Object.entries(entry.upgrades || {}).forEach(([id, selected]) => {
-          if (!selected) return;
-          const upgrade = getFormationVersion().upgrades?.[id];
-          if (!upgrade) return;
-          const normalized = normalizeUpgrade({ ...upgrade, id }, entry);
-          normalized?.unitEntries.forEach(unit => {
-            for (let i = 0; i < unit.count; i++) unitNames.push(unit.unit);
-          });
-        });
+        getSelectedUnitNamesForEntry(entry).forEach(name => unitNames.push(name));
       });
 
       const uniqueNames = [...new Set(unitNames)];
@@ -468,9 +555,18 @@ function getArmyValidation() {
   const version = getFormationVersion();
   const limits = version.army_limits || {};
   const entries = roster.formations.map(entry => ({ entry, formation: findFormation(entry.formationId), category: getFormationCategory(entry.formationId) })).filter(x => x.formation);
-  const coreCategories = new Set(['phalanxes', 'companies', 'core_formations']);
+  const coreCategories = new Set([
+    'phalanxes', 'companies', 'core_formations',
+    'biel_tan_warhosts', 'black_legion_core_formations',
+    'tyranid_core_formations', 'space_marine_detachments',
+    'war_horde_formations'
+  ]);
+  const supportCategories = new Set([
+    'support_formations', 'biel_tan_troupes',
+    'black_legion_support_formations', 'tyranid_support_formations'
+  ]);
   const coreCount = entries.filter(x => coreCategories.has(x.category)).length;
-  const supportCount = entries.filter(x => x.category === 'support_formations').length;
+  const supportCount = entries.filter(x => supportCategories.has(x.category)).length;
   const maxSupport = coreCount * (limits.max_support_per_core || 2);
   const specialCategories = new Set(['harvesters', 'harvesters_and_aircraft', 'imperial_navy', 'titan_legion_battlegroups', 'air_caste_formations']);
   const specialEntries = entries.filter(x => specialCategories.has(x.category));
@@ -479,9 +575,10 @@ function getArmyValidation() {
   const maxSpecialPoints = armyPoints * (limits.max_special_points_fraction ?? 1 / 3);
   return {
     upgradeLimit: limits.max_upgrades_per_formation || 0,
+    coreCount,
     supportCount,
     maxSupport,
-    supportError: coreCount > 0 && supportCount > maxSupport,
+    supportError: supportCount > maxSupport,
     specialPoints,
     maxSpecialPoints,
     specialError: armyPoints > 0 && specialPoints > maxSpecialPoints
@@ -498,15 +595,19 @@ function getEntryUnitSummary(entry) {
 
   const add = (name, count, countLabel) => {
     if (!name) return;
+    const normalizedCount = Number(count);
+    if (Number.isFinite(normalizedCount) && normalizedCount <= 0) return;
     const key = countLabel ? `${name}|${countLabel}` : name;
-    counts.set(key, (counts.get(key) || 0) + (count || 1));
+    counts.set(key, (counts.get(key) || 0) + (Number.isFinite(normalizedCount) ? normalizedCount : 1));
   };
 
   units.forEach(u => {
     if (u.unit) add(u.unit, u.count);
     if (u.unit_pool?.length) {
-      const label = u.unit_pool.join(' / ');
-      add(label, u.count, 'pool');
+      const poolIndex = units.indexOf(u);
+      const poolKey = `base:${entry.optionIndex || 0}:${poolIndex}`;
+      const counts = getPoolCounts(entry, poolKey, u.unit_pool, u.count);
+      u.unit_pool.forEach(name => add(name, counts[name] || 0));
     }
   });
   if (f.options?.length) {
@@ -639,14 +740,19 @@ function normalizeUpgrade(upgrade, entry) {
     option.units.forEach(unit => {
       if (unit.count != null) addUnitEntry(unit.unit, unit.count);
       else if (unit.min_count != null || unit.max_count != null) {
-        const poolName = entry?.upgradePoolChoices?.[upgrade.id]
-          || unit.unit
-          || pool?.[0];
-        addUnitEntry(poolName, quantity);
+        const poolCounts = entry?.upgradePoolCounts?.[upgrade.id];
+        if (pool && poolCounts) {
+          pool.forEach(poolName => addUnitEntry(poolName, poolCounts[poolName] || 0));
+        } else {
+          const poolName = entry?.upgradePoolChoices?.[upgrade.id] || unit.unit || pool?.[0];
+          addUnitEntry(poolName, quantity);
+        }
       } else if (unit.unit) addUnitEntry(unit.unit, quantity);
     });
   } else if (pool?.length) {
-    addUnitEntry(entry?.upgradePoolChoices?.[upgrade.id] || pool[0], quantity);
+    const poolCounts = entry?.upgradePoolCounts?.[upgrade.id];
+    if (poolCounts) pool.forEach(poolName => addUnitEntry(poolName, poolCounts[poolName] || 0));
+    else addUnitEntry(entry?.upgradePoolChoices?.[upgrade.id] || pool[0], quantity);
   } else if (upgrade.bundled_units?.length) {
     upgrade.bundled_units.forEach(unit => addUnitEntry(unit.unit, unit.count));
   } else if (upgrade.unit) {
@@ -654,4 +760,104 @@ function normalizeUpgrade(upgrade, entry) {
   }
 
   return { upgrade, option, quantity, range, pool, unitEntries };
+}
+
+function getPoolCounts(entry, key, pool, targetTotal) {
+  entry.poolChoices ||= {};
+  if (!entry.poolChoices[key]) {
+    entry.poolChoices[key] = {};
+    pool.forEach((name, index) => entry.poolChoices[key][name] = index === 0 ? targetTotal : 0);
+  }
+  const counts = entry.poolChoices[key];
+  pool.forEach(name => { if (!Number.isFinite(counts[name])) counts[name] = 0; });
+  return counts;
+}
+
+function getUpgradePoolCounts(entry, upgradeId, pool, minCount, maxCount) {
+  entry.upgradePoolCounts ||= {};
+  if (!entry.upgradePoolCounts[upgradeId]) {
+    entry.upgradePoolCounts[upgradeId] = {};
+    let remaining = minCount;
+    pool.forEach((name, index) => {
+      const count = index === 0 ? Math.min(remaining, maxCount) : 0;
+      entry.upgradePoolCounts[upgradeId][name] = count;
+      remaining -= count;
+    });
+  }
+  const counts = entry.upgradePoolCounts[upgradeId];
+  pool.forEach(name => { if (!Number.isFinite(counts[name])) counts[name] = 0; });
+  return counts;
+}
+
+function getFormationPoolObjects(f, entry) {
+  const optionIndex = entry.optionIndex || 0;
+  const units = f.options?.length
+    ? f.options[optionIndex]?.base_units || []
+    : f.base_units || [];
+  return units.map((unit, index) => ({ unit, index, key: `base:${optionIndex}:${index}` })).filter(x => x.unit.unit_pool?.length);
+}
+
+function getSelectedPoolUnitNames(entry, pool, counts) {
+  return pool.flatMap(name => Array.from({ length: counts[name] || 0 }, () => name));
+}
+
+function getSelectableUnitNamesForFormation(f) {
+  const names = [];
+  const addUnits = units => (units || []).forEach(unit => {
+    unit.unit_pool?.forEach(name => names.push(name));
+    if (unit.unit) names.push(unit.unit);
+  });
+  addUnits(f.base_units);
+  (f.options || []).forEach(option => {
+    addUnits(option.base_units);
+    addUnits(option.units);
+    if (option.replacement?.target) names.push(option.replacement.target);
+    if (option.replacement?.with) names.push(option.replacement.with);
+  });
+  (f.allowed_upgrades || []).forEach(id => {
+    const upgrade = getFormationVersion().upgrades?.[id];
+    if (!upgrade) return;
+    if (upgrade.unit) names.push(upgrade.unit);
+    upgrade.bundled_units?.forEach(unit => names.push(unit.unit));
+    upgrade.options?.forEach(option => {
+      option.unit_pool?.forEach(name => names.push(name));
+      option.units?.forEach(unit => {
+        unit.unit_pool?.forEach(name => names.push(name));
+        if (unit.unit) names.push(unit.unit);
+      });
+    });
+  });
+  return [...new Set(names.filter(Boolean))];
+}
+
+function getSelectedUnitNamesForEntry(entry) {
+  const f = findFormation(entry.formationId);
+  if (!f) return [];
+  const names = [];
+  getFormationPoolObjects(f, entry).forEach(({ unit, key }) => {
+    const counts = getPoolCounts(entry, key, unit.unit_pool, unit.count);
+    names.push(...getSelectedPoolUnitNames(entry, unit.unit_pool, counts));
+  });
+  const units = f.options?.length
+    ? f.options[entry.optionIndex || 0]?.base_units || []
+    : f.base_units || [];
+  units.forEach(unit => {
+    if (unit.unit) names.push(...Array.from({ length: unit.count || 1 }, () => unit.unit));
+  });
+  if (f.options?.length) {
+    const option = f.options[entry.optionIndex || 0];
+    option.units?.forEach(unit => {
+      if (unit.unit) names.push(...Array.from({ length: unit.count || 1 }, () => unit.unit));
+    });
+  }
+  Object.entries(entry.upgrades || {}).forEach(([id, selected]) => {
+    if (!selected) return;
+    const upgrade = getFormationVersion().upgrades?.[id];
+    if (!upgrade) return;
+    const normalized = normalizeUpgrade({ ...upgrade, id }, entry);
+    normalized?.unitEntries.forEach(unit => {
+      names.push(...Array.from({ length: unit.count || 1 }, () => unit.unit));
+    });
+  });
+  return names;
 }
