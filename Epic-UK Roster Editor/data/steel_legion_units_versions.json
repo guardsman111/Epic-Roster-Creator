@@ -1,0 +1,886 @@
+{
+  "codex": "Imperial Guard - Steel Legion (Epic UK)",
+  "version_date": "090625",
+  "versions": {
+    "v090625": {
+      "label": "Steel Legion Imperial Guard (090625)",
+      "strategy_rating": 2,
+      "initiative": "2+ (Titans: 1+, Navy: 2+)",
+      "units": [
+        {
+          "id": "imperial_guard_supreme_commander",
+          "name": "Imperial Guard Supreme Commander",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Lasguns",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Autocannon",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Power Weapon",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Supreme Commander"
+          ],
+          "raw_notes": "Supreme Commander"
+        },
+        {
+          "id": "imperial_guard_commander",
+          "name": "Imperial Guard Commander",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "6+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Lasguns",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Autocannon",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Chainswords",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Commander"
+          ],
+          "raw_notes": "Commander"
+        },
+        {
+          "id": "imperial_guard_commissar",
+          "name": "Imperial Guard Commissar",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Power Weapon",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Inspiring",
+            "Leader"
+          ],
+          "raw_notes": "Fearless, Inspiring, Leader"
+        },
+        {
+          "id": "imperial_guard_infantry",
+          "name": "Imperial Guard Infantry",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Lasguns",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Autocannon",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [
+            "One unit in every two has an autocannon, halve units (round up) for number of shots."
+          ],
+          "raw_notes": "One unit in every two has an autocannon, halve units (round up) for number of shots."
+        },
+        {
+          "id": "imperial_guard_fire_support",
+          "name": "Imperial Guard Fire Support",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "2 x Autocannon",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_storm_troopers",
+          "name": "Imperial Guard Storm Troopers",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Hellguns",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Plasma guns",
+              "range": "15cm",
+              "firepower": "AP5+/AT5+"
+            }
+          ],
+          "notes": [
+            "Scout"
+          ],
+          "raw_notes": "Scout"
+        },
+        {
+          "id": "imperial_guard_ogryns",
+          "name": "Imperial Guard Ogryns",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "3+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Ripper guns",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Ogryn Combat Weapons",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_snipers",
+          "name": "Imperial Guard Snipers",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": null,
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Sniper Rifles",
+              "range": "30cm",
+              "firepower": "AP5+, Sniper"
+            }
+          ],
+          "notes": [
+            "Scout"
+          ],
+          "raw_notes": "Scout"
+        },
+        {
+          "id": "imperial_guard_rough_riders",
+          "name": "Imperial Guard Rough Riders",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "4+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Laspistols",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            },
+            {
+              "name": "Power Lances",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, First Strike, +1A"
+            },
+            {
+              "name": "Chainswords",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "Mounted",
+            "Scout"
+          ],
+          "raw_notes": "Infiltrators, Mounted, Scout"
+        },
+        {
+          "id": "imperial_guard_sentinel",
+          "name": "Imperial Guard Sentinel",
+          "type": "LV",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Multi Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [
+            "Scout",
+            "Walker"
+          ],
+          "raw_notes": "Scout, Walker"
+        },
+        {
+          "id": "imperial_guard_valkyrie",
+          "name": "Imperial Guard Valkyrie",
+          "type": "AV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Multi Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "2 x Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            },
+            {
+              "name": "2 x Rocket Pods",
+              "range": "30cm",
+              "firepower": "1BP, Disrupt, One Shot"
+            }
+          ],
+          "notes": [
+            "Scout",
+            "Skimmer",
+            "Transport: up to two Storm Trooper units"
+          ],
+          "raw_notes": "Scout, Skimmer, Transport: up to two Storm Trooper units."
+        },
+        {
+          "id": "imperial_guard_vulture",
+          "name": "Imperial Guard Vulture",
+          "type": "AV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            },
+            {
+              "name": "Twin Autocannon",
+              "range": "45cm",
+              "firepower": "AP4+/AT5+"
+            },
+            {
+              "name": "2 x Hellstrike Missiles",
+              "range": "120cm",
+              "firepower": "AT2+, One Shot"
+            }
+          ],
+          "notes": [
+            "Scout",
+            "Skimmer"
+          ],
+          "raw_notes": "Scout, Skimmer"
+        },
+        {
+          "id": "imperial_guard_chimera",
+          "name": "Imperial Guard Chimera",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Multi Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Transport: one Ogryn unit or up to two Supreme Commander, Commander, Infantry, Storm Troopers, Fire Support, Sniper units"
+          ],
+          "raw_notes": "Transport: one Ogryn unit or up to two Supreme Commander, Commander, Infantry, Storm Troopers, Fire Support, Sniper units"
+        },
+        {
+          "id": "imperial_guard_hellhound",
+          "name": "Imperial Guard Hellhound",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Inferno Cannon",
+              "range": "30cm",
+              "firepower": "AP3+, Ignore Cover"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_leman_russ_battle_tank",
+          "name": "Imperial Guard Leman Russ Battle Tank",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Battle Cannon",
+              "range": "75cm",
+              "firepower": "AP4+/AT4+"
+            },
+            {
+              "name": "Lascannon",
+              "range": "45cm",
+              "firepower": "AT5+"
+            },
+            {
+              "name": "2 x Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Reinforced Armour"
+        },
+        {
+          "id": "imperial_guard_leman_russ_demolisher_tank",
+          "name": "Imperial Guard Leman Russ Demolisher Tank",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Demolisher Cannon",
+              "range": "30cm",
+              "firepower": "AP3+/AT4+, Ignore Cover"
+            },
+            {
+              "name": "Lascannon",
+              "range": "45cm",
+              "firepower": "AT5+"
+            },
+            {
+              "name": "2 x Plasma Cannon",
+              "range": "30cm",
+              "firepower": "AP4+/AT4+, Slow Firing"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Reinforced Armour"
+        },
+        {
+          "id": "imperial_guard_leman_russ_vanquisher_tank",
+          "name": "Imperial Guard Leman Russ Vanquisher Tank",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Vanquisher",
+              "range": "75cm",
+              "firepower": "AP4+/AT2+"
+            },
+            {
+              "name": "Lascannon",
+              "range": "45cm",
+              "firepower": "AT5+"
+            },
+            {
+              "name": "2 x Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour"
+          ],
+          "raw_notes": "Reinforced Armour"
+        },
+        {
+          "id": "imperial_guard_griffon",
+          "name": "Imperial Guard Griffon",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "6+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Heavy Mortar",
+              "range": "30cm",
+              "firepower": "1BP, Indirect Fire"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_basilisk",
+          "name": "Imperial Guard Basilisk",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Earthshaker",
+              "range": "120cm",
+              "firepower": "AP4+/AT4+",
+              "choice_group": "or"
+            },
+            {
+              "name": "Earthshaker",
+              "range": "120cm",
+              "firepower": "1BP, Indirect Fire",
+              "choice_group": "or"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "May either shoot normally or fire a barrage. May only use the indirect fire when firing a barrage."
+          ],
+          "raw_notes": "May either shoot normally or fire a barrage. May only use the indirect fire when firing a barrage."
+        },
+        {
+          "id": "imperial_guard_bombard",
+          "name": "Imperial Guard Bombard",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Siege Mortar",
+              "range": "45cm",
+              "firepower": "2BP, Ignore Cover, Indirect Fire"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_manticore",
+          "name": "Imperial Guard Manticore",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Rocket Launcher",
+              "range": "150cm",
+              "firepower": "2BP, Disrupt, Indirect Fire, Slow Firing"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_deathstrike",
+          "name": "Imperial Guard Deathstrike",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "6+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Deathstrike Missile",
+              "range": "Unlimited",
+              "firepower": "MW2+, TK (D6), Indirect Fire, One Shot"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_hydra",
+          "name": "Imperial Guard Hydra",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "6+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "2 x Twin Hydra Autocannons",
+              "range": "45cm",
+              "firepower": "AP4+/AT5+/AA5+"
+            },
+            {
+              "name": "Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "imperial_guard_baneblade",
+          "name": "Imperial Guard Baneblade",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Bane Battle Cannon",
+              "range": "75cm",
+              "firepower": "2 x AP3+/AT3+"
+            },
+            {
+              "name": "Autocannon",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Demolisher Cannon",
+              "range": "30cm",
+              "firepower": "AP3+/AT4+, Ignore Cover, FFA"
+            },
+            {
+              "name": "Twin Heavy Bolters",
+              "range": "30cm",
+              "firepower": "AP4+, FF Arc"
+            },
+            {
+              "name": "2 x Twin Heavy Bolters",
+              "range": "30cm",
+              "firepower": "AP4+"
+            },
+            {
+              "name": "2 x Lascannons",
+              "range": "45cm",
+              "firepower": "AT5+"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Dam Cap: 3",
+            "Crit: Additional point of damage"
+          ],
+          "raw_notes": "Reinforced Armour. Dam Cap: 3, Crit: Additional point of damage."
+        },
+        {
+          "id": "imperial_guard_shadowsword",
+          "name": "Imperial Guard Shadowsword",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Volcano Cannon",
+              "range": "90cm",
+              "firepower": "MW2+, TK (D3), FF Arc"
+            },
+            {
+              "name": "2 x Heavy Bolter",
+              "range": "30cm",
+              "firepower": "AP5+"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Dam Cap: 3",
+            "Crit: Destroyed, units within 5cm hit on D6 roll of 6"
+          ],
+          "raw_notes": "Reinforced Armour. Dam Cap: 3, Crit: Destroyed, units within 5cm hit on D6 roll of 6."
+        },
+        {
+          "id": "marauder_bomber",
+          "name": "Marauder Bomber",
+          "type": "AC",
+          "speed": "Bomber",
+          "armour": "4+",
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "2 x Twin Heavy Bolters",
+              "range": "15cm",
+              "firepower": "AA5+"
+            },
+            {
+              "name": "Twin Lascannons",
+              "range": "45cm",
+              "firepower": "AT4+/AA4+, FF Arc"
+            },
+            {
+              "name": "Bomb Racks",
+              "range": "15cm",
+              "firepower": "3BP, FF Arc"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "thunderbolt",
+          "name": "Thunderbolt",
+          "type": "AC",
+          "speed": "Fighter Bomber",
+          "armour": "6+",
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Storm Bolters",
+              "range": "15cm",
+              "firepower": "AP4+/AA5+, FF Arc"
+            },
+            {
+              "name": "Multi Laser",
+              "range": "30cm",
+              "firepower": "AP5+/AT6+/AA5+, FF Arc"
+            },
+            {
+              "name": "Underwing Rockets",
+              "range": "30cm",
+              "firepower": "AT4+, FF Arc"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "lunar_class_cruiser",
+          "name": "Lunar Class Cruiser",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "3BP, MW"
+            },
+            {
+              "name": "Pin-point attack",
+              "range": null,
+              "firepower": "MW2+, TK (D3)"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "emperor_class_battleship",
+          "name": "Emperor Class Battleship",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Orbital Bombardment",
+              "range": null,
+              "firepower": "8BP, MW"
+            }
+          ],
+          "notes": [
+            "Slow and Steady - may not be used on turns one and two."
+          ],
+          "raw_notes": "Slow and Steady - may not be used on turns one and two."
+        },
+        {
+          "id": "warhound_scout_titan",
+          "name": "Warhound Scout Titan",
+          "type": "WE",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Vulcan Mega Bolter",
+              "range": "45cm",
+              "firepower": "4 x AP3+/AT5+, Fwd Arc"
+            },
+            {
+              "name": "Plasma Blastgun",
+              "range": "45cm",
+              "firepower": "2 x MW2+, Slow Firing, Fwd Arc"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "May step over units and impassable or dangerous terrain lower than knees and up to 2cm wide",
+            "Dam Cap: 3",
+            "Void: 2",
+            "Crit: Stagger D6cm in random direction and take 1 Dam"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker. May step over units and impassable or dangerous terrain lower than knees and up to 2cm wide. Dam Cap: 3, Void: 2, Crit: Stagger D6cm in random direction and take 1 Dam."
+        },
+        {
+          "id": "reaver_titan",
+          "name": "Reaver Titan",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "2 x Turbo Laser Destructors",
+              "range": "60cm",
+              "firepower": "4 x AP5+/AT3+, Fwd Arc"
+            },
+            {
+              "name": "Rocket Launcher",
+              "range": "60cm",
+              "firepower": "3BP, FF Arc"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Walker",
+            "May step over units and impassable or dangerous terrain lower than knees and up to 2cm wide",
+            "Dam Cap: 6",
+            "Void: 4",
+            "Crit: Roll D6 at end of each turn (1 Destroyed and units within 5cm take hit on D6 roll of 5+, 2-3 Take point of Damage, 4-6 Repaired)"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Walker. May step over units and impassable or dangerous terrain lower than knees and up to 2cm wide. Dam Cap: 6, Void: 4, Crit: Roll D6 at end of each turn (1 Destroyed and units within 5cm take hit on D6 roll of 5+, 2-3 Take point of Damage, 4-6 Repaired)"
+        },
+        {
+          "id": "warlord_titan",
+          "name": "Warlord Titan",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "2+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "2 x Turbo Laser Destructors",
+              "range": "60cm",
+              "firepower": "4 x AP5+/AT3+, FF Arc"
+            },
+            {
+              "name": "Gatling Blaster",
+              "range": "60cm",
+              "firepower": "4 x AP4+/AT4+, Fwd Arc"
+            },
+            {
+              "name": "Volcano Cannon",
+              "range": "90cm",
+              "firepower": "MW2+, TK (D3), Fwd Arc"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Thick Rear Armour",
+            "Walker",
+            "May step over units and impassable or dangerous terrain lower than knees and up to 2cm wide",
+            "Dam Cap: 8",
+            "Void: 6",
+            "Crit: Roll D6 at end of each turn (1 Destroyed and units within 5cm take hit on D6 roll of 4+, 2-3 Take point of Damage, 4-6 Repaired)"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Thick Rear Armour, Walker. May step over units and impassable or dangerous terrain lower than knees and up to 2cm wide. Dam Cap: 8, Void: 6, Crit: Roll D6 at end of each turn (1 Destroyed and units within 5cm take hit on D6 roll of 4+, 2-3 Take point of Damage, 4-6 Repaired)"
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "commissars",
+          "name": "Commissars",
+          "text": "An Imperial Guard army may include up to one Commissar Character for each full five hundred points. The Commissar characters are a free upgrade; however they must be appropriately modelled to be included in the army.\nIf the army includes a Supreme Commander then the first Commissar must be attached to the Supreme Commander's formation. Any further Commissars may be attached to any other formations. You may not include more than one Commissar per formation. If you have more Commissars than formations any excess are lost.\nCommissars may not be attached to Titan or Imperial Navy units."
+        }
+      ]
+    }
+  }
+}

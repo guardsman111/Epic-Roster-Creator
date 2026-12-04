@@ -1,0 +1,1332 @@
+{
+  "codex": "Necrons (Epic UK)",
+  "version_date": "28072016",
+  "versions": {
+    "og": {
+      "label": "Original (OG) Codex",
+      "strategy_rating": 2,
+      "initiative": "1+",
+      "units": [
+        {
+          "id": "necron_overlord",
+          "name": "Necron Overlord",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Staff of Light",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Staff of Light",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Invulnerable Save",
+            "Supreme Commander"
+          ],
+          "raw_notes": "Invulnerable Save, Supreme Commander"
+        },
+        {
+          "id": "necron_lord",
+          "name": "Necron Lord",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Staff of Light",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Staff of Light",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Invulnerable Save",
+            "Leader"
+          ],
+          "raw_notes": "Invulnerable Save, Leader"
+        },
+        {
+          "id": "necron_warriors",
+          "name": "Necron Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "5+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Gauss Flayers",
+              "range": "15cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [
+            "Reanimate"
+          ],
+          "raw_notes": "Reanimate"
+        },
+        {
+          "id": "necron_immortals",
+          "name": "Necron Immortals",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Gauss Blasters",
+              "range": "15cm",
+              "firepower": "AP4+/AT6+"
+            }
+          ],
+          "notes": [
+            "Reanimate"
+          ],
+          "raw_notes": "Reanimate"
+        },
+        {
+          "id": "necron_flayed_ones",
+          "name": "Necron Flayed Ones",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Infiltrator",
+            "Reanimate",
+            "Scout",
+            "Teleport"
+          ],
+          "raw_notes": "Infiltrator, Reanimate, Scout, Teleport"
+        },
+        {
+          "id": "necron_pariahs",
+          "name": "Necron Pariahs",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "War Scythe",
+              "range": "15cm",
+              "firepower": "AP4+/AT6+",
+              "choice_group": "and"
+            },
+            {
+              "name": "War Scythe",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Inspiring"
+          ],
+          "raw_notes": "Inspiring"
+        },
+        {
+          "id": "necron_destroyers",
+          "name": "Necron Destroyers",
+          "type": "Inf",
+          "speed": "25cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "2 x Gauss Cannon",
+              "range": "30cm",
+              "firepower": "AP4+/AT6+"
+            }
+          ],
+          "notes": [
+            "Mounted",
+            "Reanimate",
+            "Skimmer"
+          ],
+          "raw_notes": "Mounted, Reanimate, Skimmer"
+        },
+        {
+          "id": "necron_heavy_destroyers",
+          "name": "Necron Heavy Destroyers",
+          "type": "Inf",
+          "speed": "25cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Heavy Gauss Cannon",
+              "range": "30cm",
+              "firepower": "AT3+"
+            }
+          ],
+          "notes": [
+            "Mounted",
+            "Reanimate",
+            "Skimmer"
+          ],
+          "raw_notes": "Mounted, Reanimate, Skimmer"
+        },
+        {
+          "id": "necron_wraiths",
+          "name": "Necron Wraiths",
+          "type": "Inf",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Wraith Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +1A"
+            }
+          ],
+          "notes": [
+            "First Strike",
+            "Invulnerable Save",
+            "Jump Pack",
+            "Reanimate"
+          ],
+          "raw_notes": "First Strike, Invulnerable Save, Jump Pack, Reanimate"
+        },
+        {
+          "id": "necron_tomb_spyder",
+          "name": "Necron Tomb Spyder",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Scarab Swarms",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+, Ignore Cover",
+              "choice_group": "and"
+            },
+            {
+              "name": "Scarab Swarms",
+              "range": "(15cm)",
+              "firepower": "Small Arms, Ignore Cover, +1A",
+              "choice_group": "and_or"
+            },
+            {
+              "name": "Scarab Swarms",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, Ignore Cover, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Big Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Leader",
+            "Skimmer",
+            "Walker"
+          ],
+          "raw_notes": "Fearless, Leader, Skimmer, Walker"
+        },
+        {
+          "id": "necron_monolith",
+          "name": "Necron Monolith",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Particle Whip",
+              "range": "30cm",
+              "firepower": "AP4+/AT4+"
+            },
+            {
+              "name": "Gauss Flux Arc",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Living Metal",
+            "Portal",
+            "Skimmer",
+            "Teleport",
+            "Thick Rear Armour"
+          ],
+          "raw_notes": "Fearless, Living Metal, Portal, Skimmer, Teleport, Thick Rear Armour"
+        },
+        {
+          "id": "necron_obelisk",
+          "name": "Necron Obelisk",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Particle Flail",
+              "range": "45cm",
+              "firepower": "AP4+/AT4+"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Skimmer",
+            "Teleport",
+            "Thick Rear Armour"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Skimmer, Teleport, Thick Rear Armour"
+        },
+        {
+          "id": "necron_pylon",
+          "name": "Necron Pylon",
+          "type": "WE",
+          "speed": "0cm",
+          "armour": "4+",
+          "cc": null,
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Particle Accelerator",
+              "range": "120cm",
+              "firepower": "MW4+, TK(D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Particle Accelerator",
+              "range": "90cm",
+              "firepower": "AA4+, TK(D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Gauss Flux Arc",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Living Metal",
+            "Teleport",
+            "Thick Rear Armour",
+            "Dam Cap: 2",
+            "Crit: Destroyed, units within 5cm hit on D6 roll of 5+"
+          ],
+          "raw_notes": "Fearless, Living Metal, Teleport, Thick Rear Armour. Dam Cap: 2, Crit: Destroyed, units within 5cm hit on D6 roll of 5+."
+        },
+        {
+          "id": "necron_warbarque",
+          "name": "Necron Warbarque",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "2 x Particle Cannon",
+              "range": "60cm",
+              "firepower": "AP5+/AT3+"
+            },
+            {
+              "name": "2 x War Cannon",
+              "range": "30cm",
+              "firepower": "AT4+"
+            },
+            {
+              "name": "2 x Gauss Cannon",
+              "range": "30cm",
+              "firepower": "AP4+/AT6+"
+            },
+            {
+              "name": "Gauss Flux Arc",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +2A"
+            }
+          ],
+          "notes": [
+            "Commander",
+            "Fearless",
+            "Living Metal",
+            "Portal",
+            "Skimmer",
+            "Teleport",
+            "Thick Rear Armour",
+            "Dam Cap: 3",
+            "Crit: Lose Portal, Further critical destroyed"
+          ],
+          "raw_notes": "Commander, Fearless, Living Metal, Portal, Skimmer, Teleport, Thick Rear Armour. Dam Cap: 3, Crit: Lose Portal, Further critical destroyed."
+        },
+        {
+          "id": "necron_abattoir",
+          "name": "Necron Abattoir",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "2+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "3 x Scarab Swarms",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+, Ignore Cover",
+              "choice_group": "and"
+            },
+            {
+              "name": "3 x Scarab Swarms",
+              "range": "(15cm)",
+              "firepower": "Small Arms, Ignore Cover, +1A",
+              "choice_group": "and_or"
+            },
+            {
+              "name": "3 x Scarab Swarms",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, Ignore Cover, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Harvesters",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(D3), +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Infiltrator",
+            "Living Metal",
+            "Portal",
+            "Skimmer",
+            "Thick Rear Armour",
+            "Dam Cap: 8",
+            "Crit: Abattoir Auto Hit, units within 5cm hit on D6 roll of 5+"
+          ],
+          "raw_notes": "Fearless, Infiltrator, Living Metal, Portal, Skimmer, Thick Rear Armour. Dam Cap: 8, Crit: Abattoir Auto Hit, units within 5cm hit on D6 roll of 5+."
+        },
+        {
+          "id": "necron_aeonic_orb",
+          "name": "Necron Æonic Orb",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": null,
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Solar Flare",
+              "range": "90cm",
+              "firepower": "MW3+, TK(2D3)",
+              "choice_group": "or"
+            },
+            {
+              "name": "Solar Flare",
+              "range": "90cm",
+              "firepower": "12BP",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Living Metal",
+            "Skimmer",
+            "Thick Rear Armour",
+            "Dam Cap: 6",
+            "Crit: Orb Auto Hit, units within 5cm hit on D6 roll of 5+"
+          ],
+          "raw_notes": "Fearless, Living Metal, Skimmer, Thick Rear Armour. Dam Cap: 6, Crit: Orb Auto Hit, units within 5cm hit on D6 roll of 5+."
+        },
+        {
+          "id": "ctan_nightbringer",
+          "name": "C'tan (The Nightbringer)",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Lightning Arc",
+              "range": "30cm",
+              "firepower": "MW4+"
+            },
+            {
+              "name": "Gaze of Death",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +2A"
+            },
+            {
+              "name": "Scythe",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(D3), +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Inspiring",
+            "Living Metal",
+            "Skimmer",
+            "Supreme Commander",
+            "Teleport",
+            "Walker",
+            "Dam Cap: 3",
+            "Crit: C'tan hit, units within 5cm hit on D6 roll of 6"
+          ],
+          "raw_notes": "Fearless, Inspiring, Living Metal, Skimmer, Supreme Commander, Teleport, Walker. Dam Cap: 3, Crit: C'tan hit, units within 5cm hit on D6 roll of 6."
+        },
+        {
+          "id": "ctan_deceiver",
+          "name": "C'tan (The Deceiver)",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Despair",
+              "range": "45cm",
+              "firepower": "4BP, Disrupt"
+            },
+            {
+              "name": "Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(1), +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Inspiring",
+            "Living Metal",
+            "Skimmer",
+            "Supreme Commander",
+            "Teleport",
+            "Walker",
+            "Dam Cap: 3",
+            "Crit: C'tan hit, units within 5cm hit on D6 roll of 6"
+          ],
+          "raw_notes": "Fearless, Inspiring, Living Metal, Skimmer, Supreme Commander, Teleport, Walker. Dam Cap: 3, Crit: C'tan hit, units within 5cm hit on D6 roll of 6."
+        },
+        {
+          "id": "necron_scythe_class_cruiser",
+          "name": "Necron Scythe Class Cruiser",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "2 x Pin-point Attack",
+              "range": null,
+              "firepower": "MW2+, TK(D3)"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "reanimation_protocols",
+          "name": "Reanimation Protocols",
+          "text": "Units with the Reanimate ability that have been destroyed can regenerate. Formations can return one previously destroyed unit with the Reanimate ability to play in the end phase of each turn, either on or off the board. In addition, if a formation regroups on the board it can use the dice rolls to either return units with the Reanimate ability to play or to remove blast markers or both (e.g. if you rolled a two you could return two units to play, remove two blast markers or return one unit and remove one blast marker). Units reanimated on the board must be set up within 5 cm of an unreturned unit in their formation. Formations off board are restricted to using their regroup function to remove blast markers only."
+        },
+        {
+          "id": "implacable_advance",
+          "name": "Implacable Advance",
+          "text": "All formations in the army receive a +1 modifier to their action test roll when attempting a marshal action. Due to their steady, deliberate nature no formations in the army can take a march action."
+        },
+        {
+          "id": "phase_out",
+          "name": "Phase Out",
+          "text": "In the end phase of the turn, before any rallying, remove broken formations in the army from the board and into the reserves. Keep these formations separate from any destroyed units. All broken formations in reserve will then roll to rally (1.14.1). Formations that rally may re-enter the table the following turn through a portal, or with their teleport ability (2.1.17). If any formation fails to rally then it must remain in the reserves until it does rally. Formations in the army in reserve are considered destroyed for the Break Their Spirit goal and for the purpose of calculating tiebreaker victory points. With the exception of the C'tan, no War Engines in the army may phase out."
+        },
+        {
+          "id": "portals",
+          "name": "Portals",
+          "text": "Any formations in the army other than the Æonic Orb or the Abattoir may begin the game in reserve. Formations in reserve may enter play using their teleport ability, or via a portal using an action that allows movement. Measure the movement of any units in the formation using the portal as the starting point. Additionally, formations in the army may leave the board. Units in a formation that move into base contact with a portal may be placed into the reserves. Once in reserve units in a formation may either re-enter play immediately via another portal, provided they have movement available, or remain in reserve. If at the end of any move, a unit is out of formation it is destroyed (1.7.4). Portals can only be used by armoured vehicles with the Walker ability, Infantry, or light vehicles. Each portal can be used only once per turn for either entering or exiting the battlefield, not for both."
+        },
+        {
+          "id": "living_metal",
+          "name": "Living Metal",
+          "text": "Living metal works like an invulnerable save (2.1.6) in all respects, except that this invulnerable save is at 4+. Against Titan Killer attacks a war engine makes an invulnerable save against each point of damage."
+        },
+        {
+          "id": "may_not_garrison",
+          "name": "May Not Garrison",
+          "text": "No formations in a Necron army may be set up using the tournament game scenario garrison rule (6.1.5)."
+        }
+      ]
+    },
+    "wip_v1": {
+      "label": "Testing (WIP v1.0) Codex",
+      "strategy_rating": 2,
+      "initiative": "1+",
+      "units": [
+        {
+          "id": "necron_overlord",
+          "name": "Necron Overlord",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Staff of Light",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Staff of Light",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Invulnerable Save",
+            "Supreme Commander"
+          ],
+          "raw_notes": "Invulnerable Save, Supreme Commander"
+        },
+        {
+          "id": "necron_lord",
+          "name": "Necron Lord",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Staff of Light",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Staff of Light",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Invulnerable Save",
+            "Leader"
+          ],
+          "raw_notes": "Invulnerable Save, Leader"
+        },
+        {
+          "id": "necron_warriors",
+          "name": "Necron Warriors",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Gauss Flayers",
+              "range": "15cm",
+              "firepower": "AP5+/AT6+"
+            }
+          ],
+          "notes": [
+            "Reanimate"
+          ],
+          "raw_notes": "Reanimate"
+        },
+        {
+          "id": "necron_immortals",
+          "name": "Necron Immortals",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "Gauss Blasters",
+              "range": "15cm",
+              "firepower": "AP4+/AT6+"
+            }
+          ],
+          "notes": [
+            "Reanimate"
+          ],
+          "raw_notes": "Reanimate"
+        },
+        {
+          "id": "necron_flayed_ones",
+          "name": "Necron Flayed Ones",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn"
+            }
+          ],
+          "notes": [
+            "Infiltrator",
+            "Reanimate",
+            "Scout",
+            "Teleport"
+          ],
+          "raw_notes": "Infiltrator, Reanimate, Scout, Teleport"
+        },
+        {
+          "id": "necron_pariahs",
+          "name": "Necron Pariahs",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "War Scythe",
+              "range": "15cm",
+              "firepower": "AP4+/AT6+",
+              "choice_group": "and"
+            },
+            {
+              "name": "War Scythe",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +1A",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Inspiring"
+          ],
+          "raw_notes": "Inspiring"
+        },
+        {
+          "id": "necron_destroyers",
+          "name": "Necron Destroyers",
+          "type": "Inf",
+          "speed": "25cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "3+",
+          "weapons": [
+            {
+              "name": "2 x Gauss Cannon",
+              "range": "30cm",
+              "firepower": "AP4+/AT6+"
+            }
+          ],
+          "notes": [
+            "Mounted",
+            "Reanimate",
+            "Skimmer"
+          ],
+          "raw_notes": "Mounted, Reanimate, Skimmer"
+        },
+        {
+          "id": "necron_heavy_destroyers",
+          "name": "Necron Heavy Destroyers",
+          "type": "Inf",
+          "speed": "25cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Heavy Gauss Cannon",
+              "range": "30cm",
+              "firepower": "AT3+"
+            }
+          ],
+          "notes": [
+            "Mounted",
+            "Reanimate",
+            "Skimmer"
+          ],
+          "raw_notes": "Mounted, Reanimate, Skimmer"
+        },
+        {
+          "id": "necron_wraiths",
+          "name": "Necron Wraiths",
+          "type": "Inf",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Wraith Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, +1A"
+            }
+          ],
+          "notes": [
+            "First Strike",
+            "Invulnerable Save",
+            "Jump Pack",
+            "Reanimate"
+          ],
+          "raw_notes": "First Strike, Invulnerable Save, Jump Pack, Reanimate"
+        },
+        {
+          "id": "necron_tomb_spyder",
+          "name": "Necron Tomb Spyder",
+          "type": "AV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Scarab Swarms",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+, Ignore Cover",
+              "choice_group": "and"
+            },
+            {
+              "name": "Scarab Swarms",
+              "range": "(15cm)",
+              "firepower": "Small Arms, Ignore Cover, +1A",
+              "choice_group": "and_or"
+            },
+            {
+              "name": "Scarab Swarms",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, Ignore Cover, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Big Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Leader",
+            "Skimmer",
+            "Walker"
+          ],
+          "raw_notes": "Fearless, Leader, Skimmer, Walker"
+        },
+        {
+          "id": "ghost_ark",
+          "name": "Ghost Ark",
+          "type": "AV",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Gauss Flayer Array",
+              "range": "15cm",
+              "firepower": "2x AP5+/AT6+"
+            }
+          ],
+          "notes": [
+            "Leader",
+            "Reinforced armour",
+            "Skimmer",
+            "Transport: 2 Warriors"
+          ],
+          "raw_notes": "Leader, Reinforced armour, Skimmer, Transport: 2 Warriors"
+        },
+        {
+          "id": "doomsday_ark",
+          "name": "Doomsday Ark",
+          "type": "AV",
+          "speed": "25cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Gauss Flayer Array",
+              "range": "15cm",
+              "firepower": "2x AP5+/AT6+"
+            },
+            {
+              "name": "Doomsday Cannons",
+              "range": "75cm",
+              "firepower": "AP3+/AT3+"
+            }
+          ],
+          "notes": [
+            "Reinforced armour",
+            "Skimmer"
+          ],
+          "raw_notes": "Reinforced armour, Skimmer"
+        },
+        {
+          "id": "triarch_stalker",
+          "name": "Triarch Stalker",
+          "type": "AV",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Heat ray",
+              "range": "30cm",
+              "firepower": "MW4+",
+              "choice_group": "and"
+            },
+            {
+              "name": "Heat ray",
+              "range": "(small arms)",
+              "firepower": "MW",
+              "choice_group": "and"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Walker",
+            "Infiltrate"
+          ],
+          "raw_notes": "Reinforced Armour, Walker, Infiltrate"
+        },
+        {
+          "id": "necron_pillar",
+          "name": "Necron Pillar",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Particle Flail",
+              "range": "45cm",
+              "firepower": "AP4+/AT4+"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Reinforced Armour",
+            "Skimmer",
+            "Teleport",
+            "Thick Rear Armour"
+          ],
+          "raw_notes": "Fearless, Reinforced Armour, Skimmer, Teleport, Thick Rear Armour"
+        },
+        {
+          "id": "necron_monolith",
+          "name": "Necron Monolith",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Particle Whip",
+              "range": "30cm",
+              "firepower": "AP3+/AT4+"
+            },
+            {
+              "name": "Gauss Flux Arc",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +1A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Living Metal",
+            "2 Portals",
+            "Skimmer",
+            "Teleport",
+            "Thick Rear Armour DC2",
+            "Critical: Destroyed"
+          ],
+          "raw_notes": "Fearless, Living Metal, 2 Portals, Skimmer, Teleport, Thick Rear Armour DC2. Critical: Destroyed"
+        },
+        {
+          "id": "necron_obelisk",
+          "name": "Necron Obelisk",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Gravitic Pulse",
+              "range": "60cm",
+              "firepower": "AP3+/AT4+"
+            },
+            {
+              "name": "Tesla Spheres",
+              "range": "45cm",
+              "firepower": "AA5+"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Living Metal",
+            "Skimmer",
+            "Teleport",
+            "Thick Rear Armour DC2",
+            "Critical: Destroyed"
+          ],
+          "raw_notes": "Fearless, Living Metal, Skimmer, Teleport, Thick Rear Armour DC2. Critical: Destroyed"
+        },
+        {
+          "id": "necron_pylon",
+          "name": "Necron Pylon",
+          "type": "WE",
+          "speed": "0cm",
+          "armour": "4+",
+          "cc": null,
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Particle Accelerator",
+              "range": "120cm",
+              "firepower": "MW4+, TK(D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Particle Accelerator",
+              "range": "90cm",
+              "firepower": "AA4+, TK(D3)",
+              "choice_group": "and"
+            },
+            {
+              "name": "Gauss Flux Arc",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Living Metal",
+            "Teleport",
+            "Thick Rear Armour",
+            "Leader",
+            "Dam Cap: 2",
+            "Crit: Destroyed, units within 5cm hit on D6 roll of 5+"
+          ],
+          "raw_notes": "Fearless, Living Metal, Teleport, Thick Rear Armour, Leader. Dam Cap: 2, Crit: Destroyed, units within 5cm hit on D6 roll of 5+."
+        },
+        {
+          "id": "necron_warbarque",
+          "name": "Necron Warbarque",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "2 x Particle Cannon",
+              "range": "60cm",
+              "firepower": "AP5+/AT3+"
+            },
+            {
+              "name": "2 x War Cannon",
+              "range": "30cm",
+              "firepower": "AT4+"
+            },
+            {
+              "name": "2 x Gauss Cannon",
+              "range": "30cm",
+              "firepower": "AP4+/AT6+"
+            },
+            {
+              "name": "Gauss Flux Arc",
+              "range": "(15cm)",
+              "firepower": "Small Arms, +2A"
+            }
+          ],
+          "notes": [
+            "Commander",
+            "Fearless",
+            "Living Metal",
+            "3 Portals",
+            "Skimmer",
+            "Teleport",
+            "Thick Rear Armour",
+            "Dam Cap: 3",
+            "Crit: Lose Portals, Further critical destroyed"
+          ],
+          "raw_notes": "Commander, Fearless, Living Metal, 3 Portals, Skimmer, Teleport, Thick Rear Armour. Dam Cap: 3, Crit: Lose Portals, Further critical destroyed."
+        },
+        {
+          "id": "necron_abattoir",
+          "name": "Necron Abattoir",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": "2+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "3 x Scarab Swarms",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+, Ignore Cover",
+              "choice_group": "and"
+            },
+            {
+              "name": "3 x Scarab Swarms",
+              "range": "(15cm)",
+              "firepower": "Small Arms, Ignore Cover, +1A",
+              "choice_group": "and_or"
+            },
+            {
+              "name": "3 x Scarab Swarms",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, Ignore Cover, +1A",
+              "choice_group": "or"
+            },
+            {
+              "name": "Harvesters",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(D3), +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Infiltrator",
+            "Living Metal",
+            "8 Portals",
+            "Skimmer",
+            "Thick Rear Armour",
+            "Dam Cap: 8",
+            "Crit: Abattoir Auto Hit, units within 5cm hit on D6 roll of 5+"
+          ],
+          "raw_notes": "Fearless, Infiltrator, Living Metal, 8 Portals, Skimmer, Thick Rear Armour. Dam Cap: 8, Crit: Abattoir Auto Hit, units within 5cm hit on D6 roll of 5+."
+        },
+        {
+          "id": "necron_aeonic_orb",
+          "name": "Necron Æonic Orb",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "4+",
+          "cc": null,
+          "ff": "3+",
+          "initiative": "1+",
+          "weapons": [
+            {
+              "name": "Solar Flare",
+              "range": "90cm",
+              "firepower": "MW3+, TK(2D3)",
+              "choice_group": "or"
+            },
+            {
+              "name": "Solar Flare",
+              "range": "90cm",
+              "firepower": "12BP",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Living Metal",
+            "Skimmer",
+            "Thick Rear Armour",
+            "Initiative: 1+",
+            "Dam Cap: 6",
+            "Crit: Orb Auto Hit, units within 5cm hit on D6 roll of 5+"
+          ],
+          "raw_notes": "Fearless, Living Metal, Skimmer, Thick Rear Armour. Initiative: 1+. Dam Cap: 6, Crit: Orb Auto Hit, units within 5cm hit on D6 roll of 5+."
+        },
+        {
+          "id": "ctan_nightbringer",
+          "name": "C'tan (The Nightbringer)",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "3+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Lightning Arc",
+              "range": "30cm",
+              "firepower": "MW4+"
+            },
+            {
+              "name": "Gaze of Death",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, MW, +2A"
+            },
+            {
+              "name": "Scythe",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(D3), +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Inspiring",
+            "Living Metal",
+            "Skimmer",
+            "Supreme Commander",
+            "Teleport",
+            "Walker",
+            "Dam Cap: 3",
+            "Crit: C'tan hit, units within 5cm hit on D6 roll of 6"
+          ],
+          "raw_notes": "Fearless, Inspiring, Living Metal, Skimmer, Supreme Commander, Teleport, Walker. Dam Cap: 3, Crit: C'tan hit, units within 5cm hit on D6 roll of 6."
+        },
+        {
+          "id": "ctan_deceiver",
+          "name": "C'tan (The Deceiver)",
+          "type": "WE",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "4+",
+          "weapons": [
+            {
+              "name": "Despair",
+              "range": "45cm",
+              "firepower": "4BP, Disrupt"
+            },
+            {
+              "name": "Claws",
+              "range": "Base Contact",
+              "firepower": "Assault Wpn, TK(1), +2A"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Inspiring",
+            "Living Metal",
+            "Skimmer",
+            "Supreme Commander",
+            "Teleport",
+            "Walker",
+            "Dam Cap: 3",
+            "Crit: C'tan hit, units within 5cm hit on D6 roll of 6"
+          ],
+          "raw_notes": "Fearless, Inspiring, Living Metal, Skimmer, Supreme Commander, Teleport, Walker. Dam Cap: 3, Crit: C'tan hit, units within 5cm hit on D6 roll of 6."
+        },
+        {
+          "id": "necron_scythe_class_cruiser",
+          "name": "Necron Scythe Class Cruiser",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "2 x Pin-point Attack",
+              "range": null,
+              "firepower": "MW2+, TK(D3)"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "doom_scythe",
+          "name": "Doom Scythe",
+          "type": "AC",
+          "speed": "Fighter Bomber",
+          "armour": "4+",
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "2x Tesla Destructors",
+              "range": "30cm",
+              "firepower": "AP5+/AT5+/AA5+ FFA"
+            },
+            {
+              "name": "Death Ray",
+              "range": "15cm",
+              "firepower": "MW4+ FFA"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "eternity_gate",
+          "name": "Eternity Gate",
+          "text": "The Eternity Gate counts as a portal with unlimited uses."
+        },
+        {
+          "id": "reanimation_protocols",
+          "name": "Reanimation Protocols",
+          "text": "Units with the Reanimate ability that have been destroyed can regenerate. Formations can return one previously destroyed unit with the Reanimate ability to play in the end phase of each turn, either on or off the board. In addition, if a formation regroups on the board it can use the dice rolls to either return units with the Reanimate ability to play or to remove blast markers or both (e.g. if you rolled a two you could return two units to play, remove two blast markers or return one unit and remove one blast marker). Leader may be used to either remove an extra blast marker as normal, or may be used to return an extra unit with the Reanimate ability that has previously been destroyed. Units reanimated on the board must be set up within 5 cm of an unreturned unit in their formation. Formations off board are restricted to using their regroup function to remove blast markers only."
+        },
+        {
+          "id": "implacable_advance",
+          "name": "Implacable Advance",
+          "text": "All formations in the army receive a +1 modifier to their action test roll when attempting a marshal action. Due to their steady, deliberate nature no formations in the army can take a march action."
+        },
+        {
+          "id": "phase_out",
+          "name": "Phase Out",
+          "text": "When a formation breaks, it can either fallback using all normal rules, or it may choose to Phase Out. A formation choosing to phase out is removed from the board immediately and re-enters the table immediately via an available portal, moving up to it's M value out of the portal. Any models unable to be set up are instead destroyed (1.7.4). After being set up on the board, the formation is still broken and will need to roll to rally in the end phase (1.14.1).\nA formation with Teleport that chooses to Phase Out may opt to be moved into the reserves instead of immediately re-entering via a portal. Keep these formations separate from any destroyed units. All broken formations in reserve will then roll to rally (1.14.1). Formations that rally may re-enter the table the following turn through a portal, or with their teleport ability (2.1.17). If any formation fails to rally then it must remain in the reserves until it does rally. Formations in the army in reserve are considered destroyed for the Break Their Spirit goal and for the purpose of calculating tiebreaker victory points.\nWith the exception of the C'tan, no War Engines in the army may phase out."
+        },
+        {
+          "id": "portals",
+          "name": "Portals",
+          "text": "Any formations in the army other than the Æonic Orb or the Abattoir may begin the game in reserve. Formations in reserve other than spaceship and aircraft may enter play using their teleport ability, or via a portal using an action that allows movement. Measure the movement of any units in the formation using the portal as the starting point. Additionally, formations in the army may move from one portal to another. Units in a formation that move into base contact with a portal may be removed from the board. Once removed from the board, units in a formation re-enter play immediately via another portal, provided they have movement available. If at the end of any move, a unit is out of formation it is destroyed (1.7.4). Portals can only be used by armoured vehicles with the Walker ability, Infantry, or light vehicles with the Walker ability. Each portal can be used only once per turn for either entering or exiting the battlefield, not for both.\nA formation using a portal belonging to a broken formation receives one blast marker."
+        },
+        {
+          "id": "living_metal",
+          "name": "Living Metal",
+          "text": "Living metal works like an invulnerable save (2.1.6) in all respects, except that this invulnerable save is at 4+. Against Titan Killer attacks a war engine makes an invulnerable save against each point of damage."
+        },
+        {
+          "id": "may_not_garrison",
+          "name": "May Not Garrison",
+          "text": "No formations in a Necron army may be set up using the tournament game scenario garrison rule (6.1.5)."
+        }
+      ]
+    }
+  }
+}

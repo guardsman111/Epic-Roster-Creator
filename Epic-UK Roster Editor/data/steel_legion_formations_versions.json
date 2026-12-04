@@ -1,0 +1,694 @@
+{
+  "codex": "Imperial Guard - Steel Legion (Epic UK)",
+  "version_date": "090625",
+  "versions": {
+    "v090625": {
+      "label": "Steel Legion Imperial Guard (090625)",
+      "global_rules": [
+        "Up to two support formations may be taken for each Steel Legion Imperial Guard Company taken.",
+        "Up to three upgrades may be added to each Steel Legion Imperial Guard Company.",
+        "Each allowed Steel Legion Imperial Guard upgrade can be taken once per company.",
+        "A maximum of up to a third of the points available to the army may be spent on Imperial Navy and Titan formations."
+      ],
+      "categories": {
+        "companies": {
+          "name": "Steel Legion Imperial Guard Companies",
+          "notes": "Core formations; each Company unlocks up to two Support Formations and may take up to three Company Upgrades.",
+          "formations": [
+            {
+              "id": "regimental_hq",
+              "name": "Regimental HQ",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Supreme Commander",
+                  "count": 1
+                },
+                {
+                  "unit": "Imperial Guard Infantry",
+                  "count": 12
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 7
+                }
+              ],
+              "points_cost": 450,
+              "allowed_upgrades": [
+                "fire_support_platoon",
+                "flak",
+                "griffon_battery",
+                "hellhound_squadron",
+                "infantry_platoon",
+                "ogryns",
+                "snipers",
+                "tank_squadron"
+              ]
+            },
+            {
+              "id": "infantry_company",
+              "name": "Infantry Company",
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Commander",
+                  "count": 1
+                },
+                {
+                  "unit": "Imperial Guard Infantry",
+                  "count": 12
+                }
+              ],
+              "points_cost": 250,
+              "allowed_upgrades": [
+                "fire_support_platoon",
+                "flak",
+                "griffon_battery",
+                "hellhound_squadron",
+                "infantry_platoon",
+                "ogryns",
+                "snipers",
+                "tank_squadron"
+              ]
+            },
+            {
+              "id": "mechanised_infantry_company",
+              "name": "Mechanised Infantry Company",
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Commander",
+                  "count": 1
+                },
+                {
+                  "unit": "Imperial Guard Infantry",
+                  "count": 12
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 7
+                }
+              ],
+              "points_cost": 400,
+              "allowed_upgrades": [
+                "fire_support_platoon",
+                "flak",
+                "griffon_battery",
+                "hellhound_squadron",
+                "infantry_platoon",
+                "ogryns",
+                "snipers",
+                "tank_squadron"
+              ]
+            },
+            {
+              "id": "tank_company",
+              "name": "Tank Company",
+              "options": [
+                {
+                  "description": "Ten Imperial Guard Leman Russ Battle Tanks",
+                  "base_units": [
+                    {
+                      "unit": "Imperial Guard Leman Russ Battle Tank",
+                      "count": 10
+                    }
+                  ],
+                  "points_cost": 650
+                },
+                {
+                  "description": "Nine Imperial Guard Leman Russ Battle Tanks and one Leman Russ Vanquisher Tank",
+                  "base_units": [
+                    {
+                      "unit": "Imperial Guard Leman Russ Battle Tank",
+                      "count": 9
+                    },
+                    {
+                      "unit": "Imperial Guard Leman Russ Vanquisher Tank",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 650
+                }
+              ],
+              "allowed_upgrades": [
+                "fire_support_platoon",
+                "flak",
+                "griffon_battery",
+                "hellhound_squadron",
+                "infantry_platoon",
+                "ogryns",
+                "snipers",
+                "tank_squadron"
+              ]
+            },
+            {
+              "id": "super_heavy_tank_company",
+              "name": "Super Heavy Tank Company",
+              "base_units": [
+                {
+                  "unit_pool": [
+                    "Imperial Guard Baneblade",
+                    "Imperial Guard Shadowsword"
+                  ],
+                  "count": 3,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "points_cost": 500,
+              "allowed_upgrades": [
+                "fire_support_platoon",
+                "flak",
+                "griffon_battery",
+                "hellhound_squadron",
+                "infantry_platoon",
+                "ogryns",
+                "snipers",
+                "tank_squadron"
+              ]
+            },
+            {
+              "id": "artillery_company",
+              "name": "Artillery Company",
+              "base_units": [
+                {
+                  "unit_pool": [
+                    "Imperial Guard Basilisk",
+                    "Imperial Guard Manticore"
+                  ],
+                  "count": 9,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "points_cost": 550,
+              "allowed_upgrades": [
+                "fire_support_platoon",
+                "flak",
+                "griffon_battery",
+                "hellhound_squadron",
+                "infantry_platoon",
+                "ogryns",
+                "snipers",
+                "tank_squadron"
+              ]
+            }
+          ]
+        },
+        "support_formations": {
+          "name": "Steel Legion Imperial Guard Support Formations",
+          "restriction": "Up to two for each Steel Legion Imperial Guard Company taken.",
+          "formations": [
+            {
+              "id": "artillery_battery",
+              "name": "Artillery Battery",
+              "options": [
+                {
+                  "description": "Three Imperial Guard Basilisk or Bombard units of the same type",
+                  "unit_pool": [
+                    "Imperial Guard Basilisk",
+                    "Imperial Guard Bombard"
+                  ],
+                  "count": 3,
+                  "selection_type": "same_type",
+                  "points_cost": 225
+                },
+                {
+                  "description": "Three Imperial Guard Manticores",
+                  "base_units": [
+                    {
+                      "unit": "Imperial Guard Manticore",
+                      "count": 3
+                    }
+                  ],
+                  "points_cost": 250
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "deathstrike_battery",
+              "name": "Deathstrike Battery",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Deathstrike",
+                  "count": 2
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "flak_battery",
+              "name": "Flak Battery",
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Hydra",
+                  "count": 3
+                }
+              ],
+              "points_cost": 150,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "rough_rider_platoon",
+              "name": "Rough Rider Platoon",
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Rough Riders",
+                  "count": 6
+                }
+              ],
+              "points_cost": 150,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "sentinel_squadron",
+              "name": "Sentinel Squadron",
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Sentinel",
+                  "count": 4
+                }
+              ],
+              "points_cost": 100,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "storm_trooper_platoon",
+              "name": "Storm Trooper Platoon",
+              "options": [
+                {
+                  "description": "Eight Imperial Guard Storm Trooper units",
+                  "base_units": [
+                    {
+                      "unit": "Imperial Guard Storm Troopers",
+                      "count": 8
+                    }
+                  ],
+                  "points_cost": 200
+                },
+                {
+                  "description": "Eight Imperial Guard Storm Trooper units and four Imperial Guard Valkyries",
+                  "base_units": [
+                    {
+                      "unit": "Imperial Guard Storm Troopers",
+                      "count": 8
+                    },
+                    {
+                      "unit": "Imperial Guard Valkyrie",
+                      "count": 4
+                    }
+                  ],
+                  "points_cost": 350
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "super_heavy_tank_platoon",
+              "name": "Super Heavy Tank Platoon",
+              "base_units": [
+                {
+                  "unit_pool": [
+                    "Imperial Guard Baneblade",
+                    "Imperial Guard Shadowsword"
+                  ],
+                  "count": 1,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "vulture_squadron",
+              "name": "Vulture Squadron",
+              "base_units": [
+                {
+                  "unit": "Imperial Guard Vulture",
+                  "count": 4
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "imperial_navy": {
+          "name": "Imperial Navy",
+          "restriction": "A maximum of up to a third of the points available to the army may be spent on Imperial Navy and Titan formations.",
+          "formations": [
+            {
+              "id": "thunderbolt_fighters",
+              "name": "Thunderbolt Fighters",
+              "base_units": [
+                {
+                  "unit": "Thunderbolt",
+                  "count": 2
+                }
+              ],
+              "points_cost": 150,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "marauder_bombers",
+              "name": "Marauder Bombers",
+              "base_units": [
+                {
+                  "unit": "Marauder Bomber",
+                  "count": 2
+                }
+              ],
+              "points_cost": 250,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "orbital_support",
+              "name": "Orbital Support",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "options": [
+                {
+                  "description": "Lunar Class Cruiser",
+                  "base_units": [
+                    {
+                      "unit": "Lunar Class Cruiser",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 150
+                },
+                {
+                  "description": "Emperor Class Battleship",
+                  "base_units": [
+                    {
+                      "unit": "Emperor Class Battleship",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 200
+                }
+              ],
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "titan_legion_battlegroups": {
+          "name": "Titan Legion Battlegroups",
+          "restriction": "A maximum of up to a third of the points available to the army may be spent on Imperial Navy and Titan formations.",
+          "formations": [
+            {
+              "id": "warlord_titan",
+              "name": "Warlord Class Battle Titan",
+              "base_units": [
+                {
+                  "unit": "Warlord Titan",
+                  "count": 1
+                }
+              ],
+              "points_cost": 850,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "reaver_titan",
+              "name": "Reaver Class Battle Titan",
+              "base_units": [
+                {
+                  "unit": "Reaver Titan",
+                  "count": 1
+                }
+              ],
+              "points_cost": 650,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "warhound_titan_pack",
+              "name": "Warhound Class Scout Titan Pack",
+              "base_units": [
+                {
+                  "unit": "Warhound Scout Titan",
+                  "count": 2
+                }
+              ],
+              "points_cost": 500,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "warhound_titan",
+              "name": "Warhound Class Scout Titan",
+              "base_units": [
+                {
+                  "unit": "Warhound Scout Titan",
+                  "count": 1
+                }
+              ],
+              "points_cost": 275,
+              "allowed_upgrades": []
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "fire_support_platoon": {
+          "name": "Fire Support Platoon",
+          "unit": "Imperial Guard Fire Support",
+          "min_count": 4,
+          "max_count": 4,
+          "points_per_unit": null,
+          "total_points": 100,
+          "options": [
+            {
+              "description": "Four Imperial Guard Fire Support units",
+              "units": [
+                {
+                  "unit": "Imperial Guard Fire Support",
+                  "count": 4
+                }
+              ],
+              "total_points": 100
+            },
+            {
+              "description": "Four Imperial Guard Fire Support units and two Imperial Guard Chimeras",
+              "units": [
+                {
+                  "unit": "Imperial Guard Fire Support",
+                  "count": 4
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 2
+                }
+              ],
+              "total_points": 150
+            }
+          ],
+          "description": "Four Imperial Guard Fire Support units or Four Imperial Guard Fire Support units and two Imperial Guard Chimeras"
+        },
+        "flak": {
+          "name": "Flak",
+          "unit": "Imperial Guard Hydra",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 50,
+          "total_points": 50,
+          "description": "One Imperial Guard Hydra"
+        },
+        "griffon_battery": {
+          "name": "Griffon Battery",
+          "unit": "Imperial Guard Griffon",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Three Imperial Guard Griffons"
+        },
+        "hellhound_squadron": {
+          "name": "Hellhound Squadron",
+          "unit": "Imperial Guard Hellhound",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 100,
+          "description": "Three Imperial Guard Hellhounds"
+        },
+        "infantry_platoon": {
+          "name": "Infantry Platoon",
+          "unit": "Imperial Guard Infantry",
+          "min_count": 6,
+          "max_count": 6,
+          "points_per_unit": null,
+          "total_points": 100,
+          "options": [
+            {
+              "description": "Six Imperial Guard Infantry units",
+              "units": [
+                {
+                  "unit": "Imperial Guard Infantry",
+                  "count": 6
+                }
+              ],
+              "total_points": 100
+            },
+            {
+              "description": "Six Imperial Guard Infantry units and three Imperial Guard Chimeras",
+              "units": [
+                {
+                  "unit": "Imperial Guard Infantry",
+                  "count": 6
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 3
+                }
+              ],
+              "total_points": 175
+            }
+          ],
+          "description": "Six Imperial Guard Infantry units or Six Imperial Guard Infantry units and three Imperial Guard Chimeras"
+        },
+        "ogryns": {
+          "name": "Ogryns",
+          "unit": "Imperial Guard Ogryns",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 25,
+          "total_points": null,
+          "options": [
+            {
+              "description": "One or two Imperial Guard Ogryn units",
+              "units": [
+                {
+                  "unit": "Imperial Guard Ogryns",
+                  "min_count": 1,
+                  "max_count": 2
+                }
+              ],
+              "points_per_unit": 25
+            },
+            {
+              "description": "One Imperial Guard Ogryn unit and one Imperial Guard Chimera",
+              "units": [
+                {
+                  "unit": "Imperial Guard Ogryns",
+                  "count": 1
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 1
+                }
+              ],
+              "total_points": 50
+            },
+            {
+              "description": "Two Imperial Guard Ogryn units and two Imperial Guard Chimeras",
+              "units": [
+                {
+                  "unit": "Imperial Guard Ogryns",
+                  "count": 2
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 2
+                }
+              ],
+              "total_points": 100
+            }
+          ],
+          "description": "One or two Imperial Guard Ogryn units or One Imperial Guard Ogryn unit and one Imperial Guard Chimera or Two Imperial Guard Ogryn units and two Imperial Guard Chimeras"
+        },
+        "snipers": {
+          "name": "Snipers",
+          "unit": "Imperial Guard Snipers",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 25,
+          "total_points": null,
+          "options": [
+            {
+              "description": "One or two Imperial Guard Sniper units",
+              "units": [
+                {
+                  "unit": "Imperial Guard Snipers",
+                  "min_count": 1,
+                  "max_count": 2
+                }
+              ],
+              "points_per_unit": 25
+            },
+            {
+              "description": "One Imperial Guard Sniper unit and one Imperial Guard Chimera",
+              "units": [
+                {
+                  "unit": "Imperial Guard Snipers",
+                  "count": 1
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 1
+                }
+              ],
+              "total_points": 75
+            },
+            {
+              "description": "Two Imperial Guard Sniper units and one Imperial Guard Chimera",
+              "units": [
+                {
+                  "unit": "Imperial Guard Snipers",
+                  "count": 2
+                },
+                {
+                  "unit": "Imperial Guard Chimera",
+                  "count": 1
+                }
+              ],
+              "total_points": 100
+            }
+          ],
+          "description": "One or two Imperial Guard Sniper units or One Imperial Guard Sniper unit and one Imperial Guard Chimera or Two Imperial Guard Sniper units and one Imperial Guard Chimera"
+        },
+        "tank_squadron": {
+          "name": "Tank Squadron",
+          "unit": "Imperial Guard Leman Russ Battle Tank",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 175,
+          "options": [
+            {
+              "description": "Three Imperial Guard Leman Russ Battle Tanks",
+              "units": [
+                {
+                  "unit": "Imperial Guard Leman Russ Battle Tank",
+                  "count": 3
+                }
+              ],
+              "total_points": 175
+            },
+            {
+              "description": "Three Imperial Guard Leman Russ Demolisher Tanks",
+              "units": [
+                {
+                  "unit": "Imperial Guard Leman Russ Demolisher Tank",
+                  "count": 3
+                }
+              ],
+              "total_points": 175
+            }
+          ],
+          "description": "Three Imperial Guard Leman Russ Battle Tanks or three Imperial Guard Leman Russ Demolisher Tanks"
+        }
+      },
+      "army_limits": {
+        "max_upgrades_per_formation": 3,
+        "max_support_per_core": 2,
+        "max_special_points_fraction": 0.3333333333333333
+      }
+    }
+  }
+}

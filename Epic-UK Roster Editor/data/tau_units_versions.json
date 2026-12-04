@@ -1,0 +1,781 @@
+{
+  "codex": "Tau Third Phase Expansion (Epic UK)",
+  "version_date": "200824",
+  "versions": {
+    "v6_8": {
+      "label": "Tau Third Phase Expansion (vs 6.8)",
+      "strategy_rating": 3,
+      "initiative": "2+ (Crisis Battlesuit Cadres and Manta Dropship: 1+)",
+      "units": [
+        {
+          "id": "ethereal",
+          "name": "Ethereal",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Honour Blade",
+              "range": "(base contact)",
+              "firepower": "Assault Weapon, Extra Attacks (+1)"
+            }
+          ],
+          "notes": [
+            "Character",
+            "Invulnerable Save",
+            "Leader",
+            "Formation with an Ethereal becomes fearless. Lose fearless and take extra D3 blast markers if he is killed."
+          ],
+          "raw_notes": "Character, Invulnerable Save, Leader. formation with an Ethereal becomes fearless. Lose fearless and take extra D3 blast markers if he is killed."
+        },
+        {
+          "id": "shaso_commander",
+          "name": "Shas'o Commander",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Experimental Weapons",
+              "range": "30cm",
+              "firepower": "AP4+"
+            }
+          ],
+          "notes": [
+            "Character",
+            "Coordinated Fire",
+            "Leader",
+            "May re-roll one failed initiative test of any type per turn",
+            "May only be added to XV8 unit"
+          ],
+          "raw_notes": "Character, Coordinated Fire, Leader. May re-roll one failed initiative test of any type per turn. May only be added to XV8 unit"
+        },
+        {
+          "id": "shasel_commander",
+          "name": "Shas'el Commander",
+          "type": "Ch",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Experimental Weapons",
+              "range": "30cm",
+              "firepower": "AP4+"
+            }
+          ],
+          "notes": [
+            "Character",
+            "Coordinated Fire",
+            "Leader",
+            "May only be added to XV8 unit"
+          ],
+          "raw_notes": "Character, Coordinated Fire, Leader. May only be added to XV8 unit"
+        },
+        {
+          "id": "fire_warrior_unit",
+          "name": "Fire Warrior unit",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Pulse Rifles",
+              "range": "30cm",
+              "firepower": "AP5+",
+              "choice_group": "or"
+            },
+            {
+              "name": "Pulse Carbines",
+              "range": "15cm",
+              "firepower": "AP5+, Disrupt",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "gun_drone_unit",
+          "name": "Gun Drone unit",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Pulse Carbines",
+              "range": "15cm",
+              "firepower": "AP4+, Disrupt"
+            }
+          ],
+          "notes": [
+            "Tau Jet Packs"
+          ],
+          "raw_notes": "Tau Jet Packs"
+        },
+        {
+          "id": "pathfinder_unit",
+          "name": "Pathfinder unit",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Rail Rifles",
+              "range": "30cm",
+              "firepower": "AP5+, Sniper"
+            },
+            {
+              "name": "Pulse Carbines",
+              "range": "15cm",
+              "firepower": "AP5+, Disrupt"
+            }
+          ],
+          "notes": [
+            "Coordinated Fire",
+            "Markerlights",
+            "Scouts"
+          ],
+          "raw_notes": "Coordinated Fire, Markerlights, Scouts"
+        },
+        {
+          "id": "kroot_master_shaper_unit",
+          "name": "Kroot Master Shaper unit",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "6+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Mercenary Weapons",
+              "range": "base (contact)",
+              "firepower": "Assault Weapons, Extra Attacks (+1)"
+            },
+            {
+              "name": "Kroot Rifles",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "Leader",
+            "Scouts"
+          ],
+          "raw_notes": "Infiltrators, Leader, Scouts"
+        },
+        {
+          "id": "kroot_warrior_unit",
+          "name": "Kroot Warrior unit",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "6+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Kroot Rifles",
+              "range": "(15cm)",
+              "firepower": "Small Arms"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "Scouts"
+          ],
+          "raw_notes": "Infiltrators, Scouts"
+        },
+        {
+          "id": "kroot_hound_unit",
+          "name": "Kroot Hound unit",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": null,
+          "cc": "3+",
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Fangs",
+              "range": "(base contact)",
+              "firepower": "Assault Weapons"
+            }
+          ],
+          "notes": [
+            "Infiltrators",
+            "Scouts"
+          ],
+          "raw_notes": "Infiltrators, Scouts"
+        },
+        {
+          "id": "krootox_herd_unit",
+          "name": "Krootox Herd unit",
+          "type": "Inf",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "4+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Kroot Guns",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Claws",
+              "range": "(base contact)",
+              "firepower": "Assault Weapons, Extra Attacks (+1)"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "xv8_crisis_battlesuit_unit",
+          "name": "XV8 Crisis Battlesuit unit",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "3+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Missile Pods",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Twin Plasma Rifles",
+              "range": "30cm",
+              "firepower": "AP4+"
+            },
+            {
+              "name": "Twin Fusion Blasters",
+              "range": "15cm",
+              "firepower": "MW4+"
+            }
+          ],
+          "notes": [
+            "Invulnerable Save",
+            "Tau Jet Packs"
+          ],
+          "raw_notes": "Invulnerable Save, Tau Jet Packs"
+        },
+        {
+          "id": "xv15_stealth_battlesuit_unit",
+          "name": "XV15 Stealth Battlesuit unit",
+          "type": "Inf",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "5+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Silenced Burst Cannons",
+              "range": "15cm",
+              "firepower": "AP4+, Disrupt"
+            }
+          ],
+          "notes": [
+            "First Strike",
+            "Markerlights",
+            "Reinforced Armour",
+            "Scouts",
+            "Tau Jet Packs",
+            "Teleport"
+          ],
+          "raw_notes": "First Strike, Markerlights, Reinforced Armour, Scouts, Tau Jet Packs, Teleport."
+        },
+        {
+          "id": "xv88_broadside_battlesuit",
+          "name": "XV88 Broadside Battlesuit",
+          "type": "LV",
+          "speed": "15cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Twin Railguns",
+              "range": "60cm",
+              "firepower": "AT3+"
+            },
+            {
+              "name": "Smart Missile System",
+              "range": "30cm",
+              "firepower": "AP5+, Ignore Cover"
+            }
+          ],
+          "notes": [
+            "Reinforced Armour",
+            "Walker"
+          ],
+          "raw_notes": "Reinforced Armour, Walker"
+        },
+        {
+          "id": "tetra_light_skimmer",
+          "name": "Tetra Light Skimmer",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Tetra Pulse Rifles",
+              "range": "30cm",
+              "firepower": "AP6+"
+            }
+          ],
+          "notes": [
+            "Coordinated Fire",
+            "Markerlights",
+            "Scouts",
+            "Skimmer"
+          ],
+          "raw_notes": "Coordinated Fire, Markerlights, Scouts, Skimmer"
+        },
+        {
+          "id": "piranha_light_skimmer",
+          "name": "Piranha Light Skimmer",
+          "type": "LV",
+          "speed": "35cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Burst Cannon & Gun Drones",
+              "range": "15cm",
+              "firepower": "AP5+"
+            },
+            {
+              "name": "Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "devilfish_troop_carrier",
+          "name": "Devilfish Troop Carrier",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Burst Cannon & Gun Drones",
+              "range": "15cm",
+              "firepower": "AP5+"
+            },
+            {
+              "name": "Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            }
+          ],
+          "notes": [
+            "Skimmer",
+            "Transport (Two Fire Warrior or Pathfinder units)"
+          ],
+          "raw_notes": "Skimmer, Transport (Two Fire Warrior or Pathfinder units)"
+        },
+        {
+          "id": "hammerhead_gunship_ionhead",
+          "name": "Hammerhead Gunship (Ionhead)",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Smart Missile System",
+              "range": "30cm",
+              "firepower": "AP5+, Ignore Cover"
+            },
+            {
+              "name": "Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            },
+            {
+              "name": "Ion Cannon",
+              "range": "60cm",
+              "firepower": "AP4+/AT5+"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "hammerhead_gunship_fusionhead",
+          "name": "Hammerhead Gunship (Fusionhead)",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "5+",
+          "weapons": [
+            {
+              "name": "Smart Missile System",
+              "range": "30cm",
+              "firepower": "AP5+, Ignore Cover"
+            },
+            {
+              "name": "Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            },
+            {
+              "name": "Twin Fusion Cannon",
+              "range": "30cm",
+              "firepower": "MW4+"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer"
+        },
+        {
+          "id": "hammerhead_gunship_railhead",
+          "name": "Hammerhead Gunship (Railhead)",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Burst Cannons",
+              "range": "15cm",
+              "firepower": "AP5+"
+            },
+            {
+              "name": "Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            },
+            {
+              "name": "Hammerhead Railgun",
+              "range": "75cm",
+              "firepower": "AP5+",
+              "choice_group": "or"
+            },
+            {
+              "name": "Hammerhead Railgun",
+              "range": "75cm",
+              "firepower": "AT4+, Lance",
+              "choice_group": "or"
+            }
+          ],
+          "notes": [
+            "Skimmer"
+          ],
+          "raw_notes": "Skimmer."
+        },
+        {
+          "id": "skyray_air_defence_gunship",
+          "name": "Skyray Air Defence Gunship",
+          "type": "AV",
+          "speed": "30cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Smart Missile System",
+              "range": "30cm",
+              "firepower": "AP5+, Ignore Cover"
+            },
+            {
+              "name": "2 x Hunter Missiles",
+              "range": "60cm",
+              "firepower": "AA5+"
+            },
+            {
+              "name": "2 x Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            }
+          ],
+          "notes": [
+            "Markerlights",
+            "Skimmer"
+          ],
+          "raw_notes": "Markerlights, Skimmer"
+        },
+        {
+          "id": "orca_dropship",
+          "name": "Orca Dropship",
+          "type": "WE, Aircraft",
+          "speed": "Bomber",
+          "armour": "4+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Twin Burst Cannons",
+              "range": "15cm",
+              "firepower": "AA6+"
+            },
+            {
+              "name": "Twin Missile Pods",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+"
+            },
+            {
+              "name": "Aircraft Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            }
+          ],
+          "notes": [
+            "Planetfall",
+            "Damage Capacity 2",
+            "Critical: Orca and all units aboard are destroyed",
+            "Transport (Up to twelve: Fire Warriors, Pathfinders, Stealth, Crisis, Gun Drones, Broadsides, Kroot, Kroot Master Shaper and Kroot Hounds. Crisis take two slots each)"
+          ],
+          "raw_notes": "Planetfall. Damage Capacity 2. Critical: Orca and all units aboard are destroyed. Transport (Up to twelve: Fire Warriors, Pathfinders, Stealth, Crisis, Gun Drones, Broadsides, Kroot, Kroot Master Shaper and Kroot Hounds. Crisis take two slots each)."
+        },
+        {
+          "id": "manta_dropship",
+          "name": "Manta Dropship",
+          "type": "WE",
+          "speed": "20cm",
+          "armour": "5+",
+          "cc": "6+",
+          "ff": "6+",
+          "weapons": [
+            {
+              "name": "Twin Heavy Railcannons",
+              "range": "75cm",
+              "firepower": "MW2+, Titan Killer (D3), Fixed Forward Arc"
+            },
+            {
+              "name": "3 x Heavy Ion Phalanx",
+              "range": "30cm",
+              "firepower": "AP3+/AT4+, Fixed Forward Arc"
+            },
+            {
+              "name": "4 x Twin Manta Burst Cannons",
+              "range": "15cm",
+              "firepower": "AP5+/AA6+"
+            },
+            {
+              "name": "Twin Missile Pods",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+, Fixed Forward Arc"
+            },
+            {
+              "name": "2 x Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            }
+          ],
+          "notes": [
+            "Fearless",
+            "Markerlights",
+            "Planetfall",
+            "Reinforced Armour",
+            "Support Craft",
+            "Tau Deflector Shield",
+            "Damage Capacity 8",
+            "Critical: Tau Deflector Shield is destroyed further critical hits cause a point of damage",
+            "Transport (Up to twenty: Fire Warriors, Pathfinders, Stealth, Gun Drones, Crisis, Broadsides, Kroot, Kroot Master Shaper, Kroot Hounds and Krootox. Crisis units take up two slots each. The Manta may also carry four vehicles of the following types: Devilfish, Hammerhead, Skyray, Piranha or Tetra. Three Tetras may be carried in each vehicle slot)"
+          ],
+          "raw_notes": "Fearless, Markerlights, Planetfall, Reinforced Armour, Support Craft, Tau Deflector Shield. Damage Capacity 8. Critical: Tau Deflector Shield is destroyed further critical hits cause a point of damage. Transport (Up to twenty: Fire Warriors, Pathfinders, Stealth, Gun Drones, Crisis, Broadsides, Kroot, Kroot Master Shaper, Kroot Hounds and Krootox. Crisis units take up two slots each. The Manta may also carry four vehicles of the following types: Devilfish, Hammerhead, Skyray, Piranha or Tetra. Three Tetras may be carried in each vehicle slot)"
+        },
+        {
+          "id": "barracuda_fighter",
+          "name": "Barracuda Fighter",
+          "type": "AC",
+          "speed": "Fighter",
+          "armour": "6+",
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Ion Cannon",
+              "range": "30cm",
+              "firepower": "AP4+/AT5+/AA5+, Fixed Forward Arc"
+            },
+            {
+              "name": "Twin Burst Cannons",
+              "range": "15cm",
+              "firepower": "AA6+"
+            },
+            {
+              "name": "Twin Missile Pods",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+, Fixed Forward Arc"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "tiger_shark",
+          "name": "Tiger Shark",
+          "type": "AC",
+          "speed": "Bomber",
+          "armour": "4+",
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Twin Ion Cannons",
+              "range": "30cm",
+              "firepower": "AP3+/AT4+/AA4+, Fixed Forward Arc"
+            },
+            {
+              "name": "Twin Burst Cannons",
+              "range": "15cm",
+              "firepower": "AA6+"
+            },
+            {
+              "name": "Twin Missile Pods",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+, Fixed Forward Arc"
+            }
+          ],
+          "notes": [
+            "Transport (Three Gun Drone units). Transported Gun Drone formations may be split across multiple Tiger Sharks as an exception to the normal aircraft transport rules. The Tiger Shark cannot land, make an Engagement, or embark units, but can disembark transported Drones after an approach move. The Drone formation may shoot when it disembarks as normal (see 4.2.5), and counts as having activated for that turn. After this initial deployment the Gun Drones are a completely independent formation. Transported Drones do not generate blast markers for being destroyed until after they are disembarked."
+          ],
+          "raw_notes": "Transport (Three Gun Drone units). Transported Gun Drone formations may be split across multiple Tiger Sharks as an exception to the normal aircraft transport rules. The Tiger Shark cannot land, make an Engagement, or embark units, but can disembark transported Drones after an approach move. The Drone formation may shoot when it disembarks as normal (see 4.2.5), and counts as having activated for that turn. After this initial deployment the Gun Drones are a completely independent formation. Transported Drones do not generate blast markers for being destroyed until after they are disembarked."
+        },
+        {
+          "id": "tiger_shark_ax_1_0",
+          "name": "Tiger Shark AX-1-0",
+          "type": "AC",
+          "speed": "Bomber",
+          "armour": "4+",
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Twin Railcannons",
+              "range": "45cm",
+              "firepower": "MW3+, Titan Killer (D3), Fixed Forward Arc"
+            },
+            {
+              "name": "Twin Burst Cannons",
+              "range": "15cm",
+              "firepower": "AA6+"
+            },
+            {
+              "name": "Twin Missile Pods",
+              "range": "45cm",
+              "firepower": "AP5+/AT6+, Fixed Forward Arc"
+            },
+            {
+              "name": "Aircraft Seeker Missiles",
+              "range": "90cm",
+              "firepower": "AT6+, Guided Missiles"
+            }
+          ],
+          "notes": [],
+          "raw_notes": ""
+        },
+        {
+          "id": "protector_class_cruiser",
+          "name": "Protector Class Cruiser",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "2 x Pin-Point Attack",
+              "range": null,
+              "firepower": "MW2+, Titan Killer (D3)"
+            }
+          ],
+          "notes": [
+            "Transport (may carry up to 3 Orcas plus any troops carried in them. Mantas and any embarked troops can also be carried but count as 3 Orcas for transport purposes)."
+          ],
+          "raw_notes": "Transport (may carry up to 3 Orcas plus any troops carried in them. Mantas and any embarked troops can also be carried but count as 3 Orcas for transport purposes)."
+        },
+        {
+          "id": "custodian_class_battleship",
+          "name": "Custodian Class Battleship",
+          "type": "SC",
+          "speed": null,
+          "armour": null,
+          "cc": null,
+          "ff": null,
+          "weapons": [
+            {
+              "name": "Pin-Point Attack",
+              "range": null,
+              "firepower": "MW2+, Titan Killer (D3)"
+            },
+            {
+              "name": "Gravitic Tracer Salvo",
+              "range": null,
+              "firepower": "3x MW4+, Ignore Cover, Guided Missiles"
+            }
+          ],
+          "notes": [
+            "Transport (may carry up to 18 Orcas plus any troops carried in them. Mantas and any embarked troops can also be carried but count as 3 Orcas for transport purposes).",
+            "A Gravitic Tracer Salvo may be fired at a marked formation of any type."
+          ],
+          "raw_notes": "Transport (may carry up to 18 Orcas plus any troops carried in them. Mantas and any embarked troops can also be carried but count as 3 Orcas for transport purposes). A Gravitic Tracer Salvo may be fired at a marked formation of any type."
+        }
+      ],
+      "army_rules": [
+        {
+          "id": "coordinated_fire",
+          "name": "Coordinated Fire",
+          "text": "Some units are noted as being able to call in coordinated fire. These units can order up to two other formations within 15cm that have not taken an action this turn, and which are not broken, to follow their own formation when they take an advance, double or sustained fire action.\nMake a single initiative roll for all formations, counting a single -1 modifier if any have blast markers. If the test is failed then the original formation (containing the unit calling for coordinated fire) receives a Blast marker and must take a hold action, but the other formations are unaffected (and may take an action later in the turn). If the test is passed then all formations concerned are allowed to take either an advance, double or sustained fire action.\nThere is no obligation for all formations to take the same action, and these actions may be resolved in any order, but they must all fire at the same target formation. The formations don't have to stay within a given distance of each other and will complete their actions one after the other. Each formations action is declared and resolved (including testing to see if the target formation is broken) before moving on to the next Tau formation.\nNote that units with this ability confer the Coordinated Fire ability to any formation that they join. For example, a Pathfinder upgrade purchased to be added to a Fire Warrior Cadre, adds the Coordinated Fire ability to all units in the Cadre."
+        },
+        {
+          "id": "markerlights",
+          "name": "Markerlights",
+          "text": "All enemy formations with at least one unit within 30cm range and Line of Fire (LOF) of at least one Tau unit with the markerlights ability is considered to be marked. When shooting at a marked formation, all ranged firepower attacks add +1 to their to-hit roll.\nGuided Missiles may only be fired at a target formation that is marked, but Guided Missiles may be fired without LOF if the target is marked. A Tau formation may not mark an enemy formation if it has used the March order during the turn, or if it is broken. This bonus for shooting at a marked enemy may not be used when making Anti-Aircraft attacks."
+        },
+        {
+          "id": "tau_jet_packs",
+          "name": "Tau Jet Packs",
+          "text": "Tau Jet Packs follow all the rules for Jump Packs. Additionally, units with Tau Jet Packs are allowed to make an additional move of 10cm at the end of an advance, double or march order. The extra move is allowed whether or not the unit fires and takes place after any firing. This extra move may be in any direction and follows all the normal movement rules, so unit coherency and zones of control must be adhered to as usual. No extra movement is allowed on any orders other than advance, double or march.\nIn formations where only some of the units have Tau Jet Packs, the units without Tau Jet Packs are not allowed the extra move."
+        },
+        {
+          "id": "tau_deflector_shields",
+          "name": "Tau Deflector Shields",
+          "text": "Tau deflector shields work like an invulnerable save in all respects, except that this invulnerable save is always at 5+."
+        },
+        {
+          "id": "support_craft",
+          "name": "Support Craft",
+          "text": "Support craft are skimmers, which for all line of sight and terrain purposes count as 'popped up' at all times. If the Support Craft has a transport option, it may embark and disembark units as normal, embarked units are allowed a save (see 1.7.5) if the Support Craft is destroyed.\nSupport Craft do not block line of sight, must always use their Skimmer ability to force a firefight in engagements and Infantry in base contact with a Support Craft may not use it to count as being in cover."
+        },
+        {
+          "id": "lance",
+          "name": "Lance",
+          "text": "When units with reinforced armour are hit by a weapon with the lance ability they do not get to re-roll failed armour saves."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "codex": "Tau Third Phase Expansion (Epic UK)",
+  "version_date": "200824",
+  "versions": {
+    "v6_8": {
+      "label": "Tau Third Phase Expansion (vs 6.8)",
+      "global_rules": [
+        "Any amount of core formations may be selected.",
+        "Up to three support formations may be selected per core formation.",
+        "Up to three upgrades may be selected to be added to each formation.",
+        "No upgrade may be taken by a formation more than once.",
+        "1/3rd of your army list may be Air Caste formations."
+      ],
+      "categories": {
+        "core_formations": {
+          "name": "Tau Core Formations",
+          "notes": "Any amount of core formations may be selected; each unlocks up to three Support Formations.",
+          "formations": [
+            {
+              "id": "crisis_battlesuit_cadre",
+              "name": "Crisis Battlesuit Cadre",
+              "base_units": [
+                {
+                  "unit": "Shas'el Commander",
+                  "count": 1
+                },
+                {
+                  "unit": "XV8 Crisis Battlesuit unit",
+                  "count": 4
+                }
+              ],
+              "points_cost": 250,
+              "allowed_upgrades": [
+                "shaso",
+                "crisis_suits",
+                "gun_drones"
+              ]
+            },
+            {
+              "id": "fire_warrior_cadre",
+              "name": "Fire Warrior Cadre",
+              "options": [
+                {
+                  "description": "Eight Tau Fire Warrior units",
+                  "base_units": [
+                    {
+                      "unit": "Fire Warrior unit",
+                      "count": 8
+                    }
+                  ],
+                  "points_cost": 225
+                },
+                {
+                  "description": "Six Tau Fire Warrior units and three Devilfish",
+                  "base_units": [
+                    {
+                      "unit": "Fire Warrior unit",
+                      "count": 6
+                    },
+                    {
+                      "unit": "Devilfish Troop Carrier",
+                      "count": 3
+                    }
+                  ],
+                  "points_cost": 225
+                }
+              ],
+              "allowed_upgrades": [
+                "bonded_teams",
+                "broadsides",
+                "ethereal",
+                "fire_warriors",
+                "gun_drones",
+                "hammerheads",
+                "pathfinders",
+                "piranhas",
+                "skyray"
+              ]
+            }
+          ]
+        },
+        "support_formations": {
+          "name": "Tau Support Formations",
+          "restriction": "Up to three may be selected per core formation.",
+          "formations": [
+            {
+              "id": "armour_group",
+              "name": "Armour Group",
+              "options": [
+                {
+                  "description": "Four Hammerhead (Ionhead) or (Fusionhead) Gunships",
+                  "base_units": [
+                    {
+                      "unit_pool": [
+                        "Hammerhead Gunship (Ionhead)",
+                        "Hammerhead Gunship (Fusionhead)"
+                      ],
+                      "count": 4,
+                      "selection_type": "any_mix"
+                    }
+                  ],
+                  "points_cost": 200
+                },
+                {
+                  "description": "Four Hammerhead (Railhead) Gunships",
+                  "base_units": [
+                    {
+                      "unit": "Hammerhead Gunship (Railhead)",
+                      "count": 4
+                    }
+                  ],
+                  "points_cost": 225
+                }
+              ],
+              "allowed_upgrades": [
+                "hammerheads",
+                "skyray"
+              ]
+            },
+            {
+              "id": "broadside_group",
+              "name": "Broadside Group",
+              "base_units": [
+                {
+                  "unit": "XV88 Broadside Battlesuit",
+                  "count": 6
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": [
+                "gun_drones"
+              ]
+            },
+            {
+              "id": "kroot_kindred",
+              "name": "Kroot Kindred",
+              "base_units": [
+                {
+                  "unit": "Kroot Master Shaper unit",
+                  "count": 1
+                },
+                {
+                  "unit": "Kroot Warrior unit",
+                  "count": 9
+                }
+              ],
+              "points_cost": 175,
+              "allowed_upgrades": [
+                "kroot",
+                "kroot_hounds",
+                "krootox"
+              ]
+            },
+            {
+              "id": "pathfinder_group",
+              "name": "Pathfinder Group",
+              "base_units": [
+                {
+                  "unit": "Pathfinder unit",
+                  "count": 4
+                },
+                {
+                  "unit": "Devilfish Troop Carrier",
+                  "count": 2
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": [
+                "gun_drones",
+                "piranhas"
+              ]
+            },
+            {
+              "id": "recon_group",
+              "name": "Recon Group",
+              "base_units": [
+                {
+                  "unit_pool": [
+                    "Tetra Light Skimmer",
+                    "Piranha Light Skimmer"
+                  ],
+                  "count": 6,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "points_cost": 175,
+              "allowed_upgrades": [
+                "gun_drones",
+                "piranhas"
+              ]
+            },
+            {
+              "id": "skysweep_group",
+              "name": "Skysweep Group",
+              "base_units": [
+                {
+                  "unit": "Skyray Air Defence Gunship",
+                  "count": 3
+                }
+              ],
+              "points_cost": 250,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "stealth_group",
+              "name": "Stealth Group",
+              "base_units": [
+                {
+                  "unit": "XV15 Stealth Battlesuit unit",
+                  "count": 6
+                }
+              ],
+              "points_cost": 225,
+              "allowed_upgrades": [
+                "gun_drones"
+              ]
+            }
+          ]
+        },
+        "air_caste_formations": {
+          "name": "Air Caste Formations",
+          "restriction": "1/3rd of your army list may be Air Caste formations.",
+          "formations": [
+            {
+              "id": "barracuda_squadron",
+              "name": "Barracuda Squadron",
+              "base_units": [
+                {
+                  "unit": "Barracuda Fighter",
+                  "count": 2
+                }
+              ],
+              "points_cost": 150,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "manta_dropship",
+              "name": "Manta Dropship",
+              "base_units": [
+                {
+                  "unit": "Manta Dropship",
+                  "count": 1
+                }
+              ],
+              "points_cost": 650,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "orca_dropship",
+              "name": "Orca Dropship",
+              "base_units": [
+                {
+                  "unit": "Orca Dropship",
+                  "count": 1
+                }
+              ],
+              "points_cost": 150,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "spacecraft",
+              "name": "Spacecraft",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "options": [
+                {
+                  "description": "One Protector Class Cruiser",
+                  "base_units": [
+                    {
+                      "unit": "Protector Class Cruiser",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 200
+                },
+                {
+                  "description": "One Custodian Class Battleship",
+                  "base_units": [
+                    {
+                      "unit": "Custodian Class Battleship",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 225
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "tiger_shark_squadron",
+              "name": "Tiger Shark Squadron",
+              "options": [
+                {
+                  "description": "Two Tiger Sharks",
+                  "base_units": [
+                    {
+                      "unit": "Tiger Shark",
+                      "count": 2
+                    }
+                  ],
+                  "points_cost": 175
+                },
+                {
+                  "description": "Two Tiger Sharks transporting a formation of six Gun Drone units",
+                  "base_units": [
+                    {
+                      "unit": "Tiger Shark",
+                      "count": 2
+                    },
+                    {
+                      "unit": "Gun Drone unit",
+                      "count": 6
+                    }
+                  ],
+                  "points_cost": 275
+                }
+              ],
+              "allowed_upgrades": []
+            },
+            {
+              "id": "tiger_shark_ax_1_0_squadron",
+              "name": "Tiger Shark AX-1-0 Squadron",
+              "base_units": [
+                {
+                  "unit": "Tiger Shark AX-1-0",
+                  "count": 2
+                }
+              ],
+              "points_cost": 350,
+              "allowed_upgrades": []
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "bonded_teams": {
+          "name": "Bonded Teams",
+          "unit": "Bonded Teams",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": null,
+          "total_points": 25,
+          "description": "The formation counts as containing an additional Leader and removes an extra blast marker when rallying or regrouping. This is not tied to any one unit in the formation"
+        },
+        "broadsides": {
+          "name": "Broadsides",
+          "unit": "XV88 Broadside Battlesuit",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 150,
+          "description": "Add three XV88 Broadside Battlesuits"
+        },
+        "shaso": {
+          "name": "Shas'o",
+          "unit": "Shas'o Commander",
+          "replaces_unit": "Shas'el Commander",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 50,
+          "total_points": 50,
+          "army_limit": {
+            "min": 0,
+            "max": 1
+          },
+          "description": "Replace a Shas'el Commander character with a Shas'o Commander character (Max One Per Army)"
+        },
+        "crisis_suits": {
+          "name": "Crisis Suits",
+          "unit": "XV8 Crisis Battlesuit unit",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 50,
+          "total_points": null,
+          "pricing_notes": "50pts each or 75pts a pair",
+          "description": "Add one to four XV8 Crisis Battlesuit units"
+        },
+        "ethereal": {
+          "name": "Ethereal",
+          "unit": "Ethereal",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 50,
+          "total_points": 50,
+          "army_limit": {
+            "min": 0,
+            "max": 1
+          },
+          "description": "Add one Ethereal character to a Fire Warrior unit (Max One Per Army)"
+        },
+        "fire_warriors": {
+          "name": "Fire Warriors",
+          "unit": "Fire Warrior unit",
+          "min_count": 4,
+          "max_count": 4,
+          "points_per_unit": null,
+          "total_points": 100,
+          "options": [
+            {
+              "description": "Add four Fire Warrior units",
+              "units": [
+                {
+                  "unit": "Fire Warrior unit",
+                  "count": 4
+                }
+              ],
+              "total_points": 100
+            },
+            {
+              "description": "Add four Fire Warrior units and two Devilfish",
+              "units": [
+                {
+                  "unit": "Fire Warrior unit",
+                  "count": 4
+                },
+                {
+                  "unit": "Devilfish Troop Carrier",
+                  "count": 2
+                }
+              ],
+              "total_points": 125
+            }
+          ],
+          "description": "Add four Fire Warrior units or Add four Fire Warrior units and two Devilfish"
+        },
+        "gun_drones": {
+          "name": "Gun Drones",
+          "unit": "Gun Drone unit",
+          "min_count": 2,
+          "max_count": 2,
+          "points_per_unit": null,
+          "total_points": 25,
+          "description": "Add two Gun Drone units"
+        },
+        "hammerheads": {
+          "name": "Hammerheads",
+          "unit": "Hammerhead Gunship",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 50,
+          "total_points": null,
+          "options": [
+            {
+              "description": "Add two Hammerhead (Ionhead) Gunships",
+              "units": [
+                {
+                  "unit": "Hammerhead Gunship (Ionhead)",
+                  "count": 2
+                }
+              ],
+              "total_points": 75
+            },
+            {
+              "description": "Add one or two Hammerhead (Railhead) Gunships or Hammerhead (Fusionhead) Gunships",
+              "unit_pool": [
+                "Hammerhead Gunship (Railhead)",
+                "Hammerhead Gunship (Fusionhead)"
+              ],
+              "min_count": 1,
+              "max_count": 2,
+              "points_per_unit": 50
+            }
+          ],
+          "description": "Add two Hammerhead (Ionhead) Gunships or Add one or two Hammerhead (Railhead) Gunships or Hammerhead (Fusionhead) Gunships"
+        },
+        "kroot": {
+          "name": "Kroot",
+          "unit": "Kroot Warrior unit",
+          "min_count": 5,
+          "max_count": 5,
+          "points_per_unit": null,
+          "total_points": 75,
+          "description": "Add five Kroot Warrior units"
+        },
+        "kroot_hounds": {
+          "name": "Kroot Hounds",
+          "unit": "Kroot Hound unit",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Add three Kroot Hound packs"
+        },
+        "krootox": {
+          "name": "Krootox",
+          "unit": "Krootox Herd unit",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 50,
+          "description": "Add three Krootox Herds"
+        },
+        "pathfinders": {
+          "name": "Pathfinders",
+          "unit": "Pathfinder unit",
+          "min_count": 2,
+          "max_count": 2,
+          "points_per_unit": null,
+          "total_points": 100,
+          "bundled_units": [
+            {
+              "unit": "Pathfinder unit",
+              "count": 2
+            },
+            {
+              "unit": "Devilfish Troop Carrier",
+              "count": 1
+            }
+          ],
+          "description": "Add two Pathfinder units and one Devilfish"
+        },
+        "piranhas": {
+          "name": "Piranhas",
+          "unit": "Piranha Light Skimmer",
+          "min_count": 3,
+          "max_count": 3,
+          "points_per_unit": null,
+          "total_points": 75,
+          "description": "Add three Piranhas"
+        },
+        "skyray": {
+          "name": "Skyray",
+          "unit": "Skyray Air Defence Gunship",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 100,
+          "total_points": 100,
+          "description": "Add one Skyray Air Defence Gunship"
+        }
+      },
+      "army_limits": {
+        "max_upgrades_per_formation": 3,
+        "max_support_per_core": 3,
+        "max_special_points_fraction": 0.3333333333333333
+      }
+    }
+  }
+}

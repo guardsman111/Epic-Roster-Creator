@@ -1,0 +1,694 @@
+{
+  "codex": "Necrons (Epic UK)",
+  "version_date": "28072016",
+  "versions": {
+    "og": {
+      "label": "Original (OG) Codex",
+      "global_rules": [
+        "Each allowed Necron upgrade can be taken once per formation.",
+        "Up to two Necron Support Formations may be taken for each Necron Phalanx in the army.",
+        "A maximum of up to a third of the points available to the army may be spent on Necron Harvesters."
+      ],
+      "categories": {
+        "characters": {
+          "name": "Necron Characters",
+          "formations": [
+            {
+              "id": "tomb_complex",
+              "name": "Tomb Complex",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "base_units": [],
+              "special_rules": "Replace the Blitzkrieg objective on your side of the table with a Tomb Complex, this counts as an objective and a portal which may not be attacked or damaged in any way.",
+              "points_cost": 75,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "supreme_commander",
+              "name": "Supreme Commander",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "options": [
+                {
+                  "description": "Replace one Necron Lord character in the army with a Necron Overlord character",
+                  "replacement": {
+                    "target": "Necron Lord",
+                    "with": "Necron Overlord"
+                  },
+                  "points_cost": 50
+                },
+                {
+                  "description": "One C'tan",
+                  "units": [
+                    {
+                      "unit": "C'tan",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 300
+                }
+              ],
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "phalanxes": {
+          "name": "Necron Phalanxes",
+          "notes": "Core formations; each Phalanx unlocks up to two Support Formations.",
+          "formations": [
+            {
+              "id": "infantry_phalanx",
+              "name": "Infantry Phalanx",
+              "base_units": [
+                {
+                  "unit": "Necron Warriors",
+                  "count": 6
+                },
+                {
+                  "unit": "Necron Lord",
+                  "count": 1
+                }
+              ],
+              "points_cost": 225,
+              "allowed_upgrades": [
+                "immortals",
+                "pariahs",
+                "tomb_spyders"
+              ]
+            }
+          ]
+        },
+        "support_formations": {
+          "name": "Necron Support Formations",
+          "restriction": "Up to two may be taken for each Necron Phalanx in the army",
+          "formations": [
+            {
+              "id": "destroyer_maniple",
+              "name": "Destroyer Maniple",
+              "base_units": [
+                {
+                  "unit_pool": [
+                    "Necron Destroyer",
+                    "Necron Heavy Destroyer"
+                  ],
+                  "count": 6,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": [
+                "necron_lord"
+              ]
+            },
+            {
+              "id": "flayer_maniple",
+              "name": "Flayer Maniple",
+              "base_units": [
+                {
+                  "unit": "Necron Flayed Ones",
+                  "count": 6
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": [
+                "necron_lord",
+                "pariahs",
+                "tomb_spyders"
+              ]
+            },
+            {
+              "id": "monolith_maniple",
+              "name": "Monolith Maniple",
+              "base_units": [
+                {
+                  "unit": "Necron Monolith",
+                  "count": 1
+                },
+                {
+                  "unit": "Necron Obelisk",
+                  "count": 2
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": [
+                "monoliths"
+              ]
+            },
+            {
+              "id": "obelisk_maniple",
+              "name": "Obelisk Maniple",
+              "base_units": [
+                {
+                  "unit": "Necron Obelisk",
+                  "count": 6
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "wraith_maniple",
+              "name": "Wraith Maniple",
+              "base_units": [
+                {
+                  "unit": "Necron Wraiths",
+                  "count": 4
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "harvesters": {
+          "name": "Necron Harvesters",
+          "restriction": "A maximum of up to a third of the points available to the army may be spent on Necron Harvesters.",
+          "formations": [
+            {
+              "id": "necron_abattoir",
+              "name": "Necron Abattoir",
+              "base_units": [
+                {
+                  "unit": "Necron Abattoir",
+                  "count": 1
+                }
+              ],
+              "points_cost": 650,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "necron_aeonic_orb",
+              "name": "Necron Æonic Orb",
+              "base_units": [
+                {
+                  "unit": "Necron Æonic Orb",
+                  "count": 1
+                }
+              ],
+              "points_cost": 650,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "necron_pylon",
+              "name": "Necron Pylon",
+              "base_units": [
+                {
+                  "unit": "Necron Pylon",
+                  "count": 1
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "necron_warbarque",
+              "name": "Necron Warbarque",
+              "base_units": [
+                {
+                  "unit": "Necron Warbarque",
+                  "count": 1
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": [
+                "necron_lord"
+              ]
+            },
+            {
+              "id": "spacecraft",
+              "name": "Spacecraft",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "base_units": [
+                {
+                  "unit": "Necron Scythe Class Cruiser",
+                  "count": 1
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "immortals": {
+          "name": "Immortals",
+          "unit": "Necron Immortals",
+          "min_count": 2,
+          "max_count": 2,
+          "points_per_unit": null,
+          "total_points": 75,
+          "description": "Add two Necron Immortal units"
+        },
+        "necron_lord": {
+          "name": "Necron Lord",
+          "unit": "Necron Lord",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 25,
+          "total_points": 25,
+          "description": "Add one Necron Lord character"
+        },
+        "monoliths": {
+          "name": "Monoliths",
+          "unit": "Necron Monolith",
+          "replaces_unit": "Necron Obelisk",
+          "min_count": 1,
+          "max_count": 2,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Replace one or two Necron Obelisks with Necron Monoliths"
+        },
+        "pariahs": {
+          "name": "Pariahs",
+          "unit": "Necron Pariahs",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 50,
+          "total_points": 50,
+          "description": "Add one Necron Pariah unit"
+        },
+        "tomb_spyders": {
+          "name": "Tomb Spyders",
+          "unit": "Necron Tomb Spyder",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to three Necron Tomb Spyders"
+        }
+      },
+      "army_limits": {
+        "max_upgrades_per_formation": 3,
+        "max_support_per_core": 2,
+        "max_special_points_fraction": 0.3333333333333333
+      }
+    },
+    "wip_v1": {
+      "label": "Testing (WIP v1.0) Codex",
+      "global_rules": [
+        "Each allowed Necron upgrade can be taken once per formation.",
+        "Up to two Necron Support Formations may be taken for each Necron Phalanx in the army.",
+        "A maximum of up to a third of the points available to the army may be spent on Necron Harvesters and Aircraft."
+      ],
+      "categories": {
+        "characters": {
+          "name": "Necron Characters",
+          "formations": [
+            {
+              "id": "tomb_complex",
+              "name": "Tomb Complex",
+              "limit": {
+                "min": 1,
+                "max": 1
+              },
+              "base_units": [],
+              "special_rules": "Replace the Blitzkrieg objective on your side of the table with a Tomb Complex, this counts as an objective and an Eternity Gate which may not be attacked or damaged in any way.",
+              "points_cost": 0,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "supreme_commander",
+              "name": "Supreme Commander",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "options": [
+                {
+                  "description": "One C'tan",
+                  "units": [
+                    {
+                      "unit": "C'tan",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 300
+                },
+                {
+                  "description": "Replace one Necron Lord character in the army with a Necron Overlord character",
+                  "replacement": {
+                    "target": "Necron Lord",
+                    "with": "Necron Overlord"
+                  },
+                  "points_cost": 50
+                }
+              ],
+              "allowed_upgrades": []
+            }
+          ]
+        },
+        "phalanxes": {
+          "name": "Necron Phalanxes",
+          "notes": "Core formations; each Phalanx unlocks up to two Support Formations.",
+          "formations": [
+            {
+              "id": "infantry_phalanx",
+              "name": "Infantry Phalanx",
+              "base_units": [
+                {
+                  "unit": "Necron Warriors",
+                  "count": 6
+                },
+                {
+                  "unit": "Necron Lord",
+                  "count": 1
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": [
+                "immortals",
+                "pariahs",
+                "tomb_spyders",
+                "warriors",
+                "stalkers"
+              ]
+            },
+            {
+              "id": "ghost_ark_phalanx",
+              "name": "Ghost Ark Phalanx",
+              "base_units": [
+                {
+                  "unit": "Necron Warriors",
+                  "count": 6
+                },
+                {
+                  "unit": "Necron Lord",
+                  "count": 1
+                },
+                {
+                  "unit": "Ghost Ark",
+                  "count": 3
+                }
+              ],
+              "points_cost": 275,
+              "allowed_upgrades": [
+                "doomsday_arks"
+              ]
+            },
+            {
+              "id": "destroyer_phalanx",
+              "name": "Destroyer Phalanx",
+              "base_units": [
+                {
+                  "unit": "Necron Lord",
+                  "count": 1
+                },
+                {
+                  "unit_pool": [
+                    "Necron Destroyers",
+                    "Necron Heavy Destroyers"
+                  ],
+                  "count": 6,
+                  "selection_type": "any_mix"
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": [
+                "necron_lord",
+                "stalkers"
+              ]
+            }
+          ]
+        },
+        "support_formations": {
+          "name": "Necron Support Formations",
+          "restriction": "Up to two may be taken for each Necron Phalanx in the army",
+          "formations": [
+            {
+              "id": "doomsday_maniple",
+              "name": "Doomsday Maniple",
+              "base_units": [
+                {
+                  "unit": "Doomsday Ark",
+                  "count": 5
+                }
+              ],
+              "points_cost": 250,
+              "allowed_upgrades": [
+                "doomsday_arks"
+              ]
+            },
+            {
+              "id": "flayer_maniple",
+              "name": "Flayer Maniple",
+              "base_units": [
+                {
+                  "unit": "Necron Flayed Ones",
+                  "count": 6
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": [
+                "necron_lord",
+                "pariahs",
+                "tomb_spyders"
+              ]
+            },
+            {
+              "id": "monolith_maniple",
+              "name": "Monolith Maniple",
+              "options": [
+                {
+                  "description": "One Necron Monolith and One Necron Obelisk",
+                  "base_units": [
+                    {
+                      "unit": "Necron Monolith",
+                      "count": 1
+                    },
+                    {
+                      "unit": "Necron Obelisk",
+                      "count": 1
+                    }
+                  ],
+                  "points_cost": 250
+                },
+                {
+                  "description": "Two Necron Monoliths",
+                  "base_units": [
+                    {
+                      "unit": "Necron Monolith",
+                      "count": 2
+                    }
+                  ],
+                  "points_cost": 300
+                }
+              ],
+              "allowed_upgrades": [
+                "monoliths"
+              ]
+            },
+            {
+              "id": "pillar_maniple",
+              "name": "Pillar Maniple",
+              "base_units": [
+                {
+                  "unit": "Necron Pillar",
+                  "count": 6
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "wraith_maniple",
+              "name": "Wraith Maniple",
+              "base_units": [
+                {
+                  "unit": "Necron Wraiths",
+                  "count": 4
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "stalker_maniple",
+              "name": "Stalker Maniple",
+              "base_units": [
+                {
+                  "unit": "Triarch Stalker",
+                  "count": 4
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": [
+                "stalkers"
+              ]
+            }
+          ]
+        },
+        "harvesters_and_aircraft": {
+          "name": "Necron Harvesters and Aircraft",
+          "restriction": "A maximum of up to a third of the points available to the army may be spent on this category.",
+          "formations": [
+            {
+              "id": "necron_abattoir",
+              "name": "Necron Abattoir",
+              "base_units": [
+                {
+                  "unit": "Necron Abattoir",
+                  "count": 1
+                }
+              ],
+              "points_cost": 600,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "necron_aeonic_orb",
+              "name": "Necron Æonic Orb",
+              "base_units": [
+                {
+                  "unit": "Necron Æonic Orb",
+                  "count": 1
+                }
+              ],
+              "points_cost": 550,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "necron_pylon",
+              "name": "Necron Pylon",
+              "base_units": [
+                {
+                  "unit": "Necron Pylon",
+                  "count": 1
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "necron_warbarque",
+              "name": "Necron Warbarque",
+              "base_units": [
+                {
+                  "unit": "Necron Warbarque",
+                  "count": 1
+                }
+              ],
+              "points_cost": 300,
+              "allowed_upgrades": [
+                "necron_lord"
+              ]
+            },
+            {
+              "id": "spacecraft",
+              "name": "Spacecraft",
+              "limit": {
+                "min": 0,
+                "max": 1
+              },
+              "base_units": [
+                {
+                  "unit": "Necron Scythe Class Cruiser",
+                  "count": 1
+                }
+              ],
+              "points_cost": 200,
+              "allowed_upgrades": []
+            },
+            {
+              "id": "doom_scythes",
+              "name": "Doom Scythes",
+              "base_units": [
+                {
+                  "unit": "Doom Scythe",
+                  "count": 2
+                }
+              ],
+              "points_cost": 225,
+              "allowed_upgrades": []
+            }
+          ]
+        }
+      },
+      "upgrades": {
+        "immortals": {
+          "name": "Immortals",
+          "unit": "Necron Immortals",
+          "min_count": 2,
+          "max_count": 2,
+          "points_per_unit": null,
+          "total_points": 75,
+          "description": "Add two Necron Immortal units"
+        },
+        "necron_lord": {
+          "name": "Necron Lord",
+          "unit": "Necron Lord",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 25,
+          "total_points": 25,
+          "description": "Add one Necron Lord character"
+        },
+        "monoliths": {
+          "name": "Monoliths",
+          "unit": "Necron Monolith",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 150,
+          "total_points": 150,
+          "description": "Add one Necron Monolith"
+        },
+        "pariahs": {
+          "name": "Pariahs",
+          "unit": "Necron Pariah",
+          "min_count": 1,
+          "max_count": 1,
+          "points_per_unit": 50,
+          "total_points": 50,
+          "description": "Add one Necron Pariah unit"
+        },
+        "tomb_spyders": {
+          "name": "Tomb Spyders",
+          "unit": "Necron Tomb Spyder",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to three Necron Tomb Spyders"
+        },
+        "warriors": {
+          "name": "Warriors",
+          "unit": "Necron Warriors",
+          "min_count": 1,
+          "max_count": 4,
+          "points_per_unit": 25,
+          "total_points": null,
+          "description": "Add up to four Necron Warriors"
+        },
+        "doomsday_arks": {
+          "name": "Doomsday Arks",
+          "unit": "Doomsday Ark",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to three Doomsday Arks"
+        },
+        "stalkers": {
+          "name": "Stalkers",
+          "unit": "Triarch Stalker",
+          "min_count": 1,
+          "max_count": 3,
+          "points_per_unit": 50,
+          "total_points": null,
+          "description": "Add up to three Triarch Stalkers"
+        }
+      },
+      "army_limits": {
+        "max_upgrades_per_formation": 3,
+        "max_support_per_core": 2,
+        "max_special_points_fraction": 0.3333333333333333
+      }
+    }
+  }
+}

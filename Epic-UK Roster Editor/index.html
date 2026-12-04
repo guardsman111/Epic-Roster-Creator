@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09110d">
+  <title>Epic UK Roster Editor</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="battle-extras.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">N</span><div><strong>Epic UK</strong><small>Roster Editor</small></div></div>
+    <div class="top-actions">
+      <label class="field compact">Army name<input id="armyName" value="Necron Detachment"></label>
+      <label class="field compact">Codex<select id="codexSelect"></select></label>
+      <label class="field compact">Version<select id="codexVersion"></select></label>
+      <label class="field compact">Army size<input id="armySize" type="text" inputmode="numeric" value="1500" aria-label="Army size in points"></label>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <aside class="catalog-panel">
+      <div class="panel-heading">
+        <div><p class="eyebrow">Army of the Silent King</p><h1>Formation Catalog</h1></div>
+        <div class="catalog-count"><strong id="formationCount">0</strong><span>formations</span></div>
+      </div>
+      <label class="search"><span>⌕</span><input id="formationSearch" type="search" placeholder="Search formations..."></label>
+      <div id="catalog" class="catalog"></div>
+    </aside>
+
+    <section class="roster-panel">
+      <div class="roster-heading">
+        <div><p class="eyebrow">Active Detachment</p><h2 id="rosterTitle">Necron Detachment</h2></div>
+        <div class="points"><span id="totalPoints">0</span><small>of <b id="pointsLimit">1500</b> pts</small></div>
+      </div>
+      <div class="points-track"><div id="pointsBar"></div></div>
+      <div id="armyValidation" class="army-validation" aria-live="polite"></div>
+      <div id="roster" class="roster-list"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-bar">
+    <button id="newRoster" class="btn ghost">New</button>
+    <span class="save-status" id="saveStatus">● Local autosave ready</span>
+    <div class="bottom-actions">
+      <button id="useForBattle" class="btn primary">Use for battle</button>
+      <button id="importRoster" class="btn ghost">Import</button>
+      <button id="exportJson" class="btn ghost">Export JSON</button>
+      <button id="exportXml" class="btn ghost">Export XML</button>
+    </div>
+  </nav>
+
+  <input id="rosterFile" type="file" accept=".json,.xml,application/json,text/xml" hidden>
+
+  <dialog id="unitDialog">
+    <div class="dialog-card">
+      <header class="dialog-header"><div><p class="eyebrow">Unit Datasheet</p><h2 id="dialogTitle"></h2></div><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></header>
+      <div id="dialogStats"></div>
+    </div>
+  </dialog>
+
+  <dialog id="battleViewDialog">
+    <div class="dialog-card">
+      <header class="dialog-header"><div><p class="eyebrow">Battlefield View</p><h2>Army Setup</h2></div><button id="closeBattleView" class="icon-btn" aria-label="Close">×</button></header>
+      <div id="battlefield" class="battlefield-view"></div>
+    </div>
+  </dialog>
+
+  <dialog id="battleDialog">
+    <div class="battle-card">
+      <header class="dialog-header"><div><p class="eyebrow">Battle reference</p><h2 id="battleTitle"></h2></div><button id="closeBattleDialog" class="icon-btn" aria-label="Close">×</button></header>
+      <div id="battleContent" class="battle-content"></div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
